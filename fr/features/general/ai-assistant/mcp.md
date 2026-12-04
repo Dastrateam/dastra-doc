@@ -22,7 +22,7 @@ Tout se configure dans **Paramètres de l'organisation > Clés d'API & MCP > MCP
 **Trois conditions doivent être réunies :**
 
 * Le serveur MCP fait partie de l'offre **Dastra AI Pro**. S'il n'est pas inclus dans votre abonnement, l'onglet reste visible mais verrouillé, et les appels d'outils sont refusés.
-* Seul un **propriétaire du compte** peut connecter un outil d'IA.
+* Seul un **propriétaire du compte** peut créer une clé d'API à brancher dans un connecteur (Claude ou un autre outil d'IA).
 * **Chaque connexion est limitée à un seul espace de travail** : celui choisi au moment d'approuver la connexion, ou celui auquel la clé d'API est liée. Pour travailler sur deux espaces de travail, créez deux connexions.
 {% endhint %}
 
@@ -44,17 +44,33 @@ Si votre organisation est hébergée sur l'infrastructure souveraine, l'adresse 
 
 ## Choisir sa méthode de connexion
 
-Deux méthodes fonctionnent, et le panneau vous présente les deux côte à côte pour chaque outil.
+Deux méthodes fonctionnent, et le panneau vous présente les deux côte à côte pour chaque outil. Dans les deux cas, l'accès repose sur une clé d'API, créée automatiquement lors de la connexion via le navigateur. Ses permissions fixent la limite de ce que l'outil d'IA peut lire, créer ou modifier dans Dastra. La méthode de connexion détermine au nom de qui il agit, et si les droits de l'utilisateur s'appliquent en plus.
+
+| | Connexion via le navigateur | Connexion avec une clé d'API |
+| --- | --- | --- |
+| Droits de l'outil | Les permissions de la clé d'API, dans la limite de vos propres droits Dastra | Les permissions de la clé d'API seules, partagées par tous ceux qui utilisent le connecteur |
+| Auteur des fiches créées ou modifiées | L'utilisateur connecté | Le nom donné à la clé d'API |
+| Connexion | Vous vous connectez à Dastra une fois | Aucune : la clé est saisie dans la configuration du connecteur |
+
+{% hint style="warning" %}
+Avec une connexion par clé d'API, les droits de l'outil d'IA sont ceux de la clé seule, et non ceux du compte Dastra de l'utilisateur. Un utilisateur peut donc obtenir via son outil d'IA des droits plus larges que ceux de son propre compte. Accordez à la clé uniquement les permissions nécessaires.
+{% endhint %}
 
 ### Connexion via le navigateur (recommandée)
 
 Votre outil s'enregistre tout seul auprès de Dastra et ouvre une fenêtre de navigateur où vous vous connectez et **choisissez l'espace de travail** auquel il aura accès.
 
+L'outil agit ensuite en votre nom : il accède aux données dans la limite des permissions de la clé d'API et de vos propres droits dans Dastra, et les fiches qu'il crée ou modifie apparaissent à votre nom.
+
 C'est la méthode à privilégier : il n'y a aucune clé à créer, à copier ni à stocker, et vous pouvez révoquer l'accès à tout moment.
 
 ### Connexion avec une clé d'API
 
-Réservée à l'automatisation et aux environnements sans navigateur. Vous ajoutez un en-tête HTTP à la configuration du connecteur :
+L'outil agit avec les permissions de la clé, quel que soit l'utilisateur qui l'interroge. Tous ceux qui utilisent le connecteur partagent donc le même accès, et les modifications apparaissent sous le nom donné à la clé, et non sous celui d'une personne.
+
+Cette méthode convient à l'automatisation et aux environnements sans navigateur. Elle permet aussi de donner un accès volontairement restreint : en répondant **Non** à **Donner toutes les permissions d'accès à cette clé d'api ?**, vous ne cochez que les permissions utiles, par exemple la lecture des tâches. L'outil d'IA reçoit alors un refus pour toute action que la clé n'autorise pas.
+
+Vous ajoutez un en-tête HTTP à la configuration du connecteur :
 
 | Nom de l'en-tête | Valeur |
 | --- | --- |
@@ -86,6 +102,8 @@ Les connecteurs se configurent sur votre compte Claude : la marche à suivre est
 Pour vérifier, ouvrez une nouvelle conversation et déroulez le menu des outils dans la zone de saisie : les outils Dastra doivent y figurer.
 
 Pour une connexion par clé d'API, suivez les mêmes étapes puis ouvrez les **paramètres avancés** du connecteur et ajoutez l'en-tête `X-API-Key`.
+
+Dastra attend la clé dans l'en-tête `X-API-Key` : une clé envoyée comme jeton `Bearer` dans l'en-tête `Authorization` est refusée.
 {% endtab %}
 
 {% tab title="Claude Code" %}
@@ -195,7 +213,7 @@ Le serveur MCP n'expose que des **outils**. Il ne publie ni *resources* ni *prom
 
 ## Sécurité
 
-**Votre outil n'a jamais plus de droits que vous.** Le serveur MCP ne dispose d'aucun compte de service : il relaie votre propre clé ou votre propre jeton à l'API Dastra. Chaque lecture et chaque écriture sont donc soumises aux permissions habituelles de l'utilisateur ou de la clé d'API.
+**Votre outil n'a jamais plus de droits que la clé d'API sur laquelle repose la connexion**, ni, avec la connexion via le navigateur, plus que l'utilisateur connecté. Le serveur MCP ne dispose d'aucun droit propre : il relaie à l'API Dastra le jeton obtenu lors de la connexion via le navigateur, ou la clé d'API configurée. Chaque lecture et chaque écriture sont donc soumises aux permissions de la clé d'API et, avec la connexion via le navigateur, à celles de l'utilisateur connecté.
 
 Quelques points à connaître :
 
@@ -207,7 +225,7 @@ Quelques points à connaître :
 Les outils du serveur MCP sont ceux de Dastra AI, avec des exceptions. La recherche web, l'analyse d'une fiche, la rédaction d'une fiche à partir d'une description, les [artefacts](artifacts.md), les exports, l'exécution de code, les sous-tâches, la création d'agents, les questions à l'utilisateur et la navigation n'existent pas côté MCP. Les liens vers les fiches et l'envoi de fichier n'existent que côté MCP. Les outils de modification sont disponibles sans le mode Question ou Édition du chat, et Dastra n'affiche pas de demande de confirmation. Activez la confirmation avant exécution dans votre client MCP si vous voulez valider chaque modification.
 
 {% hint style="warning" %}
-Une clé d'API utilisée pour MCP donne accès en lecture **et en écriture** à un espace de travail entier. Traitez-la comme un mot de passe : ne la publiez jamais, et révoquez-la au moindre doute.
+Une clé d'API utilisée pour MCP donne accès à un espace de travail entier, en lecture **et en écriture** si vous lui accordez toutes les permissions. Traitez-la comme un mot de passe : ne la publiez jamais, et révoquez-la au moindre doute.
 {% endhint %}
 
 ***
