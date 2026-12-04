@@ -22,7 +22,7 @@ Alles wordt geconfigureerd bij **Organisatie-instellingen** > **API-sleutels** >
 Aan drie voorwaarden moet zijn voldaan:
 
 * De MCP-server maakt deel uit van het abonnement Dastra AI Pro. Zit hij niet in uw abonnement, dan blijft het tabblad zichtbaar maar is het vergrendeld, en worden aanroepen van tools geweigerd.
-* Alleen een eigenaar van het account kan een AI-tool verbinden.
+* Alleen een **eigenaar van het account** kan een API-sleutel aanmaken om in een connector te gebruiken (Claude of een andere AI-tool).
 * Elke verbinding is beperkt tot één werkruimte: die welke u kiest wanneer de aanmelding wordt goedgekeurd, of die waaraan de API-sleutel is gekoppeld. Wilt u met twee werkruimten werken, maak dan twee verbindingen aan.
 {% endhint %}
 
@@ -44,17 +44,33 @@ Wordt uw organisatie gehost op de soevereine infrastructuur, dan is de URL `http
 
 ## Een verbindingsmethode kiezen
 
-Twee methoden werken, en het paneel toont ze voor elke tool naast elkaar.
+Twee methoden werken, en het paneel toont ze voor elke tool naast elkaar. In beide gevallen berust de toegang op een API-sleutel, die bij het aanmelden via de browser automatisch wordt aangemaakt. De machtigingen van die sleutel begrenzen wat de AI-tool in Dastra kan lezen, aanmaken of wijzigen. De verbindingsmethode bepaalt namens wie hij handelt, en of de rechten van de gebruiker daarbovenop gelden.
+
+| | Aanmelden via de browser | API-sleutel |
+| --- | --- | --- |
+| Rechten van de tool | De machtigingen van de API-sleutel, binnen de grenzen van uw eigen Dastra-rechten | Alleen de machtigingen van de API-sleutel, gedeeld door iedereen die de connector gebruikt |
+| Auteur van aangemaakte of gewijzigde fiches | De aangemelde gebruiker | De naam die aan de API-sleutel is gegeven |
+| Aanmelding | U meldt zich één keer aan bij Dastra | Geen: de sleutel wordt ingevoerd in de configuratie van de connector |
+
+{% hint style="warning" %}
+Bij een verbinding met een API-sleutel zijn de rechten van de AI-tool alleen die van de sleutel, niet die van het Dastra-account van de gebruiker. Een gebruiker kan via zijn AI-tool dus ruimere rechten krijgen dan zijn eigen account heeft. Ken de sleutel alleen de nodige machtigingen toe.
+{% endhint %}
 
 ### Aanmelden via de browser (aanbevolen)
 
 Uw tool registreert zichzelf bij Dastra en opent een browservenster waarin u zich aanmeldt en de werkruimte kiest waartoe hij toegang krijgt.
 
+De tool handelt daarna namens u: hij heeft toegang tot de gegevens binnen de grenzen van de machtigingen van de API-sleutel en van uw eigen rechten in Dastra, en de fiches die hij aanmaakt of wijzigt, verschijnen op uw naam.
+
 Dit is de methode die de voorkeur heeft: u hoeft geen sleutel aan te maken, te kopiëren of te bewaren, en u kunt de toegang op elk moment intrekken.
 
 ### API-sleutel
 
-Bedoeld voor automatisering en omgevingen zonder browser. U voegt een HTTP-header toe aan de configuratie van de connector:
+De tool handelt met de machtigingen van de sleutel, wie hem ook gebruikt. Iedereen die de connector gebruikt deelt dus dezelfde toegang, en wijzigingen verschijnen onder de naam van de sleutel, niet onder die van een persoon.
+
+Deze methode is geschikt voor automatisering en omgevingen zonder browser. U kunt er ook bewust beperkte toegang mee geven: door **Neen** te antwoorden bij **Deze API-sleutel volledige rechten geven?** vinkt u alleen de nodige machtigingen aan, bijvoorbeeld het lezen van taken. De AI-tool krijgt dan een weigering voor elke actie die de sleutel niet toestaat.
+
+U voegt een HTTP-header toe aan de configuratie van de connector:
 
 | Naam van de header | Waarde |
 | --- | --- |
@@ -86,6 +102,8 @@ Connectors worden ingesteld op uw Claude-account, dus de stappen zijn hetzelfde 
 Om te controleren of het gelukt is, start u een nieuw gesprek en opent u het hulpmiddelenmenu in het berichtveld: de Dastra-hulpmiddelen moeten in de lijst staan.
 
 Volg voor een verbinding met een API-sleutel dezelfde stappen, open daarna de **geavanceerde instellingen** van de connector en voeg de header `X-API-Key` toe.
+
+Dastra verwacht de sleutel in de header `X-API-Key`: een sleutel die als `Bearer`-token in de header `Authorization` wordt verstuurd, wordt geweigerd.
 {% endtab %}
 
 {% tab title="Claude Code" %}
@@ -195,7 +213,7 @@ De MCP-server biedt alleen hulpmiddelen (tools) aan. Hij publiceert geen resourc
 
 ## Beveiliging
 
-Uw tool heeft nooit meer rechten dan u. De MCP-server heeft geen serviceaccount: hij stuurt uw eigen sleutel of uw eigen token door naar de Dastra-API. Elke lees- en schrijfactie valt dus onder de gebruikelijke machtigingen van de gebruiker of van de API-sleutel.
+**Uw tool heeft nooit meer rechten dan de API-sleutel waarop de verbinding berust**, en bij aanmelden via de browser nooit meer dan de aangemelde gebruiker. De MCP-server heeft geen eigen rechten: hij stuurt het token dat bij het aanmelden via de browser is verkregen, of de geconfigureerde API-sleutel, door naar de Dastra-API. Elke lees- en schrijfactie valt dus onder de machtigingen van de API-sleutel en, bij aanmelden via de browser, onder die van de aangemelde gebruiker.
 
 Enkele punten om te weten:
 
@@ -207,7 +225,7 @@ Enkele punten om te weten:
 De tools van de MCP-server zijn die van Dastra AI, op enkele uitzonderingen na: het uitvoeren van code, het aanmaken van agents en het navigeren in de interface bestaan niet aan de MCP-kant. Omgekeerd zijn de bewerkingshulpmiddelen beschikbaar zonder de modus Ask of Edit van de chat, en toont Dastra geen bevestigingsverzoek. Schakel de bevestiging vóór uitvoering in in uw MCP-client als u elke wijziging wilt valideren.
 
 {% hint style="warning" %}
-Een API-sleutel die voor MCP wordt gebruikt, geeft lees- en schrijftoegang tot een hele werkruimte. Behandel hem als een wachtwoord: publiceer hem nooit en trek hem bij de minste twijfel in.
+Een API-sleutel die voor MCP wordt gebruikt, geeft toegang tot een hele werkruimte, met lees- en schrijfrechten als u hem volledige rechten geeft. Behandel hem als een wachtwoord: publiceer hem nooit en trek hem bij de minste twijfel in.
 {% endhint %}
 
 ***

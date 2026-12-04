@@ -22,7 +22,7 @@ Everything is configured in **Organization settings > Api keys & MCP > MCP Serve
 **Three conditions must be met:**
 
 * The MCP server is part of the **Dastra AI Pro** plan. If it is not included in your subscription, the tab stays visible but locked, and tool calls are refused.
-* Only an **account owner** can connect an AI tool.
+* Only an **account owner** can create an API key to plug into a connector (Claude or another AI tool).
 * **Each connection is scoped to a single workspace**: the one chosen when the sign-in is approved, or the one the API key is bound to. To work on two workspaces, create two connections.
 {% endhint %}
 
@@ -44,17 +44,33 @@ If your organization is hosted on the sovereign infrastructure, the URL is `http
 
 ## Choosing a connection method
 
-Two methods work, and the panel presents both side by side for every tool.
+Two methods work, and the panel presents both side by side for every tool. In both cases, access relies on an API key, created automatically during browser sign-in. Its permissions set the limit of what the AI tool can read, create or edit in Dastra. The connection method decides on whose behalf it acts, and whether the user's own rights also apply.
+
+| | Browser sign-in | API key |
+| --- | --- | --- |
+| Rights of the tool | The permissions of the API key, within the limits of your own Dastra rights | The permissions of the API key alone, shared by everyone who uses the connector |
+| Author of created or edited records | The signed-in user | The name given to the API key |
+| Sign-in | You sign in to Dastra once | None: the key is entered in the connector configuration |
+
+{% hint style="warning" %}
+With an API key connection, the rights of the AI tool are those of the key alone, not those of the user's Dastra account. A user can therefore get broader rights through their AI tool than their own account has. Grant the key only the permissions that are needed.
+{% endhint %}
 
 ### Browser sign-in (recommended)
 
 Your tool registers itself with Dastra and opens a browser window where you sign in and **choose the workspace** it may access.
 
+The tool then acts on your behalf: it accesses data within the limits of the API key's permissions and your own rights in Dastra, and the records it creates or edits appear under your name.
+
 This is the method to prefer: there is no key to create, copy or store, and you can revoke access at any time.
 
 ### API key
 
-Reserved for automation and environments without a browser. You add an HTTP header to the connector configuration:
+The tool acts with the permissions of the key, whoever is asking it. Everyone who uses the connector therefore shares the same access, and changes appear under the name given to the key, not under a person's name.
+
+This method suits automation and environments without a browser. It also lets you give deliberately restricted access: by answering **No** to **Give this api key full permissions?**, you tick only the permissions that are needed, for example reading tasks. The AI tool then gets a refusal for any action the key does not allow.
+
+You add an HTTP header to the connector configuration:
 
 | Header name | Value |
 | --- | --- |
@@ -86,6 +102,8 @@ Connectors are set up on your Claude account, so the steps are the same on claud
 To check it worked, start a new conversation and open the tool menu in the message box: the Dastra tools should be listed.
 
 For an API key connection, follow the same steps then open the connector's **advanced settings** and add the `X-API-Key` header.
+
+Dastra expects the key in the `X-API-Key` header: a key sent as a `Bearer` token in the `Authorization` header is refused.
 {% endtab %}
 
 {% tab title="Claude Code" %}
@@ -195,7 +213,7 @@ The MCP server exposes **tools only**. It publishes neither *resources* nor *pro
 
 ## Security
 
-**Your tool never has more rights than you do.** The MCP server has no service account: it forwards your own key or your own token to the Dastra API. Every read and every write is therefore subject to the usual permissions of the user or of the API key.
+**Your tool never has more rights than the API key the connection relies on**, nor, with browser sign-in, more than the signed-in user. The MCP server has no rights of its own: it forwards to the Dastra API the token obtained during browser sign-in, or the configured API key. Every read and every write is therefore subject to the permissions of the API key and, with browser sign-in, to those of the signed-in user.
 
 A few points worth knowing:
 
@@ -207,7 +225,7 @@ A few points worth knowing:
 The MCP server tools are those of Dastra AI, with exceptions. Web search, record analysis, drafting a record from a description, [artifacts](artifacts.md), exports, code execution, sub-tasks, agent creation, questions to the user and navigation do not exist on the MCP side. Record links and file upload exist only on the MCP side. The editing tools are available without the Ask or Edit mode of the chat, and Dastra does not display a confirmation request. Turn on confirmation before execution in your MCP client if you want to approve each change.
 
 {% hint style="warning" %}
-An API key used for MCP grants read **and write** access to an entire workspace. Treat it like a password: never publish it, and revoke it at the slightest doubt.
+An API key used for MCP grants access to an entire workspace, with read **and write** rights if you give it full permissions. Treat it like a password: never publish it, and revoke it at the slightest doubt.
 {% endhint %}
 
 ***
