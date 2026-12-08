@@ -10,7 +10,7 @@ Cette page explique à quoi servent les clés d'API de Dastra et comment les cr�
 
 ## Usages des clés d'API
 
-* **Créer un client de l'API** de Dastra pour récupérer ou modifier les données en dehors de l'application. Ce client peut être de serveur à serveur (Client credential) ou javascript (Authorization code). Pour en savoir plus, vous pouvez [lire la documentation relative à l'authentification de l'API Dastra](../../api/authentication.md).
+* **Créer un client de l'API** de Dastra pour récupérer ou modifier les données en dehors de l'application. Ce client peut être de serveur à serveur (Client credential) ou JavaScript (Authorization code). Pour en savoir plus, vous pouvez [lire la documentation relative à l'authentification de l'API Dastra](../../api/authentication.md).
 * **Configurer un widget d'exercice de droit** (clé publique uniquement). [Lire la documentation relative à la mise en place du widget d'exercice de droit](../requests/widget.md)
 * **Configurer un widget de consentement cookies** (clé publique uniquement). [Lire la documentation de mise en place du consentement aux cookies](../cookies/README.md)
 * **Connecter un outil d'IA au serveur MCP** de Dastra. [Lire la documentation du serveur MCP](../general/ai-assistant/mcp.md)
@@ -42,7 +42,7 @@ Le panneau **Détails de la clé API** s'ouvre. Il présente :
 * le bouton **Renouveller la clé privée**, qui génère une nouvelle clé privée sans supprimer la clé d'API ;
 * l'espace de travail, l'accès au serveur MCP, la dernière utilisation et l'expiration de la clé ;
 * les **Permissions** de la clé, que le bouton de modification permet d'ajuster ;
-* les origines CORS autorisées et les URI de redirection autorisées, à renseigner si vous utilisez l'API en javascript avec OAuth2 (Authorization code).
+* les origines CORS autorisées et les URI de redirection autorisées, à renseigner si vous utilisez l'API en JavaScript avec OAuth2 (Authorization code).
 
 <figure><img src="../../.gitbook/assets/settings-api-keys-2.png" alt="Le panneau Détails de la clé API avec la clé privée masquée"><figcaption><p>Les détails d'une clé d'API</p></figcaption></figure>
 
