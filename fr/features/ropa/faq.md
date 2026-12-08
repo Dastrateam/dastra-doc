@@ -80,8 +80,6 @@ Vous pouvez dupliquer un registre et ses traitements de plusieurs façons :
 
 ## Comment changer le type d'un traitement (passer d'un traitement créé en tant que responsable de traitement à un traitement créé en tant que sous-traitant, et inversement) ?
 
-Cette procédure change le rôle de votre organisation dans le traitement (responsable de traitement ou sous-traitant). Utilisez-la par exemple pour corriger un traitement créé par erreur en tant que sous-traitant, y compris par l'assistant IA.
-
 Ouvrez le traitement, cliquez sur la flèche à droite de **Enregistrer**, puis cliquez sur **Basculer en sous-traitant** ou **Basculer en responsable de traitement** :
 
 <figure><img src="../../.gitbook/assets/ropa-faq-7.png" alt="Menu du bouton Enregistrer avec l'entrée Basculer en sous-traitant"><figcaption><p>Changement du type d'un traitement</p></figcaption></figure>
