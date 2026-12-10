@@ -1,279 +1,137 @@
 ---
 description: >-
-  Dastra lets you create your own regulatory framework and adapt it to your
-  needs with the help of artificial intelligence
+  Create your own framework: chapters, requirements, key measures and control
+  linking, with AI help for references and controls.
 ---
 
 # Create a custom framework
 
-## Introduction
+A custom framework turns a framework specific to your organization into items you can use in Dastra: internal policy, sector standard, AI approach, security, quality or governance. This method depends on your plan. It consumes a framework credit, like an import.
 
-Creating a custom framework makes it possible to build a compliance framework **adapted to the organization's specific context**: internal policy, sector-specific framework, AI initiative, security, quality or governance.
-
-A custom framework can be:
-
-* built **entirely from scratch**,
-* or serve as a **common foundation** for several compliance projects.
-
-***
-
-## Step 1: Creating the framework
+## Create the framework
 
 {% columns %}
 {% column %}
-When creating a custom framework, the user defines:
+1. In **Compliance** > **Library** > **Frameworks**, click **Create a framework**, then **Personalized**.
+2. If you wish, add a logo, then fill in the **Framework label** (120 characters at most, for example _Custom AI_ or _AI-ISSP, Demo_) and the **Framework language**. The name and the language are required.
+3. Click **Create**.
 
-* **The framework name** (e.g. _Custom AI_, _AI ISSP, Demo_)
-* **The framework language**, which will determine the default language of the requirements and controls
-
-Once created, the framework is added to the Library, in a **draft** state.
+The framework is added to the library as a draft and its page opens. The language remains editable in the **Detail** tab.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-448.png" alt="Framework creation window with the name, the language and the logo"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-1.png" alt="Framework creation window with the logo, the name and the language"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+## Open the editor
 
-## Step 2: Viewing and available actions
+A newly created framework is empty and its page is read-only. Click **Edit**: the editor opens and shows **Your framework is empty**, with the **Create chapter** and **Create requirement** buttons. The **Go back to framework detail** link takes you back to the page.
 
-By default, a newly created framework is:
+From the page, **Publish** and the **Actions** menu remain available: **Export** (PDF, Word, Excel, JSON, HTML or Markdown), **Create a copy** and **Move to recycle bin**. **Restore** brings a framework back from the recycle bin, **Delete** removes it permanently.
 
-* **empty**
-* **read-only**
-
-### Actions available as long as the framework has not been modified
-
-* **Export**: retrieve the framework in JSON / Excel format
-* **Create a copy**: duplicate the framework
-* **Move to recycle bin**: remove the framework from the library (**Restore** brings it back, **Delete** removes it permanently)
-
-**No addition or modification is possible until the framework is in edit mode.**
-
-***
-
-## Step 3: Switching to edit mode
-
-{% columns %}
-{% column %}
-To enrich the framework (chapters, requirements, controls…), it is necessary to:
-
-1. Click on **Edit**
-2. Switch the framework to **edit mode**
-
-In edit mode, the user can:
-
-* Create **chapters**
-* Add **requirements**
-* Progressively structure the framework
+<figure><img src="../../../../.gitbook/assets/compliance-custom-2.png" alt="Editor of an empty framework with the Create chapter and Create requirement buttons"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-Edit mode is only available for a draft version. The requirements of a published version are locked and the **Edit** button is disabled: create a version of the framework to evolve them (see [Framework versions](versions.md)). The name, logo and description remain editable.
+The editor is only available for a draft version. The requirements of a published version are locked and **Edit** is disabled: create a version to evolve them (see [Framework versions](versions.md)). The name, the logo and the description remain editable, as do the **Framework language**, the **Website url** and, depending on your plan, the [scoring method](scoring.md).
 {% endhint %}
 
+## Structure with chapters
 
-{% endcolumn %}
-
-{% column %}
-
-
-<figure><img src="../../../../.gitbook/assets/image-449.png" alt="Page of a newly created framework, empty and read-only"><figcaption></figcaption></figure>
-
-
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Creating and structuring requirements
-
-Once the framework has been created and switched to **edit mode**, the user can begin structuring the framework using **chapters** and **requirements**.\
-This step makes it possible to translate a regulatory, normative or internal framework into elements that can be used in Dastra.
-
-***
-
-### Structuring by chapters
+Dastra accepts root chapters and sub-chapters, on two levels at most.
 
 {% columns %}
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-450.png" alt="Chapter creation window"><figcaption></figcaption></figure>
+Click **Create chapter** and fill in:
+
+* **Reference**: required, 50 characters at most. It must be unique in the framework, and Dastra checks its availability as you type;
+* **Name**: required, 200 characters at most.
+
+Use chapters to group by major themes, for example governance, security, operations or uses.
 {% endcolumn %}
 
 {% column %}
-Chapters make it possible to organize the framework in a readable and coherent way.
+<figure><img src="../../../../.gitbook/assets/compliance-custom-3.png" alt="Chapter creation window"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-#### Structuring rules
+## Create a requirement
 
-Dastra allows:
-
-* **root chapters**
-* **sub-chapters**
-
-The depth is intentionally limited to a **maximum of two levels** in order to:
-
-* guarantee the readability of the framework
-* avoid overly complex structures
-* make it easier to use the requirements in compliance projects
-
-#### Fields to fill in
-
-When creating a chapter:
-
-* **Reference**: internal identifier of the chapter
-* **Name**: functional title of the chapter
-
-&#x20;
-
-{% hint style="info" %}
-_Best practice_: use chapters to structure by major themes\
-(e.g. governance, security, operations, uses…).
-{% endhint %}
-
-***
-
-### Creating a requirement
+A requirement states what the organization must comply with. It links the framework to controls.
 
 {% columns %}
 {% column %}
-Requirements express the **compliance expectations** the organization must meet.\
-They constitute the direct link between the framework and the operational controls.
+Click **Create requirement** and fill in:
+
+* **Reference**: required, 50 characters at most;
+* **Name**: required, 200 characters at most;
+* **Description**: optional, 4,000 characters at most.
+
+Dastra can suggest a reference consistent with the name of the requirement, its parent chapter and the context of the framework. You can change it.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-451.png" alt="Requirement creation window"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-4.png" alt="Requirement creation window with the suggested reference"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-#### Available fields
+### Flag a requirement as a key measure
 
-* **Reference (required)**\
-  Unique identifier of the requirement within the framework
-* **Name (required)**\
-  Concise formulation of the requirement
-* **Description (optional)**\
-  Details of the expected content, scope and objectives of the requirement
-
-***
-
-### AI assistance for the requirement reference
+The **Key measure** switch does not appear in the creation window.
 
 {% columns %}
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-452.png" alt="Requirement creation window with the reference suggested by the AI"><figcaption></figcaption></figure>
+1. In the editor, click the requirement to display its card.
+2. Click **Edit** on the card.
+3. Turn on **Key measure**: a non-compliant key measure is a major non-conformity.
+4. Click **Save changes**.
+
+A **Key** badge then appears on the requirement in the tree. Only requirements can be key measures, not chapters. The effect in audits is described in [Scoring method](scoring.md).
 {% endcolumn %}
 
 {% column %}
-When creating a requirement, Dastra offers **AI assistance** to automatically generate a reference consistent with:
-
-* the name of the requirement
-* the parent chapter
-* the context of the framework
-
-
+<figure><img src="../../../../.gitbook/assets/compliance-custom-5.png" alt="Card of a requirement in edit mode with the Key measure switch"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-This feature makes it possible:
+## Organize chapters and requirements
 
-* to harmonize naming conventions
-* to avoid inconsistencies or duplicates
-* to save time when creating custom frameworks
+The menu of each item in the tree offers:
 
-The user remains free to modify the proposed reference.
+* **Rename**, for a chapter;
+* **Move to**, to choose another chapter or the **Framework's root**;
+* **Delete**.
 
-***
+You can also reorder items by drag and drop. Each requirement shows the number of linked controls, tests and risks, which gives its coverage level.
 
-### Organizing and managing requirements
+<figure><img src="../../../../.gitbook/assets/compliance-custom-6.png" alt="Move menu of a requirement in the framework tree" width="730"><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image-476.png" alt="Menu to move a requirement in the framework tree"><figcaption></figcaption></figure>
+## Link controls to a requirement
 
-Once created, requirements can be:
+Controls are the concrete measures that demonstrate compliance with a requirement. Open the requirement: the **Add controls** button opens a window with two options. Its menu also offers **Create a control**, to create a new one.
 
-* moved to another chapter
-* deleted
-* progressively enriched
+<figure><img src="../../../../.gitbook/assets/compliance-custom-7.png" alt="Choice between linking existing controls or creating or linking with AI"><figcaption></figcaption></figure>
 
-Each requirement also displays summary indicators (links with controls, risks, tests), making it easier to understand its level of coverage.
-
-***
-
-### Associating controls with a requirement
+### Link existing controls
 
 {% columns %}
 {% column %}
-Controls are the **operational** elements that make it possible to demonstrate compliance with one or more requirements.
-
-To associate controls with a requirement, two approaches are possible.
+Choose **Link controls**, select one or more controls already in the library and attach them to the requirement. A single control can answer several requirements: it is then shared between them.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-453.png" alt="Choice between associating existing controls or creating controls with the AI"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-8.png" alt="List of existing controls to link to a requirement"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
-
-#### Option 1: Associate existing controls
+### Create or link with AI
 
 {% columns %}
 {% column %}
-
-
-The user can select one or more controls already present in the Library and attach them to the requirement.
-
-
+<figure><img src="../../../../.gitbook/assets/compliance-custom-9.png" alt="Create or link with AI window with the existing controls and the proposed new controls"><figcaption></figcaption></figure>
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-454.png" alt="List of existing controls to associate with a requirement"><figcaption></figcaption></figure>
+Choose **Create or link with AI**. From the content of the requirement, the context of the framework and the controls of the library, the assistant spots the relevant existing controls and offers to create the missing ones. A control created this way takes its description, its link to the requirement and the associated tests.
 {% endcolumn %}
 {% endcolumns %}
-
-A single control can be associated with **several requirements**, promoting:
-
-* sharing
-* consistency of the framework
-* better traceability
-
-***
-
-#### Option 2: Create or associate controls with AI
-
-{% columns %}
-{% column %}
-<figure><img src="../../../../.gitbook/assets/image-455.png" alt="Creating or associating controls with the AI for a requirement"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-Dastra offers an AI assistance feature that makes it possible to:
-
-* automatically identify **relevant existing controls**
-* propose the **creation of new controls** when necessary
-
-The AI relies on:
-
-* the content of the requirement
-* the context of the framework
-* the controls already present in the Library
-{% endcolumn %}
-{% endcolumns %}
-
-Controls created via AI can automatically include:
-
-* their description
-* their attachment to the requirement
-* the associated tests
-
-***
-
-### Benefits of this approach
-
-This approach makes it possible to achieve:
-
-* a **progressive structuring** of the framework
-* **intentional overlaps** between requirements
-* the creation of cross-cutting controls covering several requirements
-* a solid basis for risk management and compliance projects

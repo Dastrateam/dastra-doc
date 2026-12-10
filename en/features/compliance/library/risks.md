@@ -1,156 +1,80 @@
 ---
 description: >-
-  The risk library helps identify, qualify and track the risks associated with
-  the requirements and controls defined in compliance frameworks.
+  Identify and assess the risks of the library, link controls and threats to
+  them, and merge duplicates.
 ---
 
 # Risks
 
-In Dastra, a risk represents a **feared event** that may have a negative impact on the organization, in relation to the use, development or operation of systems (e.g. AI systems).
+In Dastra, a risk is a feared event that may have a negative impact on the organization, related to the use, development or operation of systems, for example AI systems. Risks measure the exposure of the organization and the real effectiveness of the controls in place.
 
-Risks are a **key steering element**: they make it possible to measure the organization's exposure and to assess the actual effectiveness of the controls that are in place.
+A control can reduce one or more risks. Controls are the risk management measures: they reduce its probability, its impact, or both. A threat describes a possible cause of the risk (see [Threats](threats.md)).
 
-***
+## List of risks
 
-## Risks and controls: a central relationship
+**Compliance** > **Library** > **Risks** gives a global view of the identified risks. By default, the table shows the name, the internal reference, the tags, the creation date and the initial impact and probability levels. The description can be added with the column selector.
 
-**Risks are never isolated.**
+<figure><img src="../../../.gitbook/assets/compliance-risks-1.png" alt="Risk library with the list of risks and the filters"><figcaption></figcaption></figure>
 
-In Dastra:
+The filters are **Tags**, **Requirements**, **Has assessment**, **Unassessed risks**, **With linked controls**, **With linked threats** and **Framework**. They help you identify major risks, check their coverage by controls and prioritize efforts.
 
-* a **risk is covered by one or more controls**
-* a **control contributes to reducing one or more risks**
+* **Create a risk** creates a risk. Its arrow offers **Import** (see [Import your data](../../general/import.md)) and **Export**.
+* Select rows to display the bulk actions: **Edit fields...**, **Export**, **Merge** and **Delete**.
 
-Controls therefore constitute the **risk mitigation measures**.\
-They make it possible to reduce:
+## Risk sheet
 
-* the **likelihood** of the risk occurring,
-* and/or its **impact** on the organization.
+Click **Create a risk**, fill in the name and the reference, then confirm: the risk sheet opens. Click a row of the list to open the sheet of an existing risk.
 
-This relationship makes it possible to move from a declarative approach to **operational risk management**, based on concrete and verifiable actions.
+The sheet shows, on the left:
 
-***
+* the **Name** (240 characters at most), the **Internal reference** and the **Tags**;
+* the **Summary**, which describes the risk scenario;
+* the **Linked controls (n)** table, with the **Link controls** button;
+* the **Linked threats (n)** table, with the **Link threats** and **Create a threat** buttons.
 
-## Risk library view
+On the right, the **Risk assessment** card holds the **Initial risk**, the **Residual risk** and the risk grid. The **⋯** menu at the top of the sheet offers **Merge** and **Delete**.
 
-<figure><img src="../../../.gitbook/assets/image-497.png" alt="Risk library with the list of risks"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-2.png" alt="Risk sheet with the linked controls and threats tables and the assessment card"><figcaption></figcaption></figure>
 
-The risk library provides a global view of the identified risks, including in particular:
+## Assess a risk
 
-* their reference and description,
-* the associated tags (confidentiality, performance, robustness, etc.),
-* the initial impact and likelihood levels,
-* filters to facilitate cross-cutting analysis.
+A risk has three levels: two are entered, the third is calculated in a project.
 
-This view makes it possible to:
+| Level | Entered or calculated | What it measures | Where to see it |
+| --- | --- | --- | --- |
+| **Initial risk** | Entered: a probability and an impact | The level before controls are put in place | The **Risk assessment** card of the sheet |
+| **Residual risk** | Entered: a probability and an impact | The level after the linked controls are applied | The **Risk assessment** card of the sheet |
+| **Current risk** | Calculated, in a project only | The level at a given time, according to the actual state of remediation actions and controls. It moves between the initial risk and the residual risk. | The **Cartography** view of the **Risks** tab of a project, the **Risk details** panel and the **Current risk** column of the risk table in the sheet of a project control |
 
-* identify the major risks,
-* verify their coverage by controls,
-* prioritize compliance efforts.
+Probability and impact are placed on a risk grid. This grid is the same for all risks, which keeps assessments comparable. Comparing the initial risk and the residual risk lets you measure the effectiveness of controls and justify remediation choices. In a project, the residual risk cannot exceed the initial risk.
 
-***
+The current risk stays equal to the initial risk until the residual risk is assessed or as long as no control is linked to the risk. It then moves toward the residual risk as the tests of the linked controls pass. Only a risk whose **Risk response** is **Risk mitigation** can receive controls, and its card then shows the current risk. See [Project implementation](../projects/implement.md).
 
-## Creating and describing a risk
-
-{% columns %}
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-498.png" alt="Risk edit window with the name, the reference, the description and the assessment"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-When creating or editing a risk, the user provides:
-
-* **the name and reference of the risk**
-* a **description** used to qualify the risk scenario
-* **tags** to facilitate categorization
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Risk assessment
-
-Each risk is subject to two entered assessments, the initial risk and the residual risk, plus one calculated level, the current risk:
-
-### Initial risk
-
-The **initial risk** corresponds to the risk level **before the controls are implemented**.
-
-It is assessed according to:
-
-* a **likelihood**
-* an **impact**
-
-These two dimensions are positioned on a standardized **risk grid**.
-
-***
-
-### Residual risk
-
-The **residual risk** corresponds to the risk level **after the associated controls are applied**.
-
-Comparing the initial risk and the residual risk makes it possible to:
-
-* measure the effectiveness of the controls,
-* visualize the reduction of the risk,
-* justify remediation choices.
-
-At this stage, the **risk grid is fixed** and common to all risks, in order to guarantee a homogeneous and comparable assessment.
-
-***
-
-### Current risk
-
-In a project, Dastra also shows the **current risk**. It represents the level of risk at a given point in time, based on the actual progress of remediation actions and controls. It therefore evolves between the initial risk and the residual risk.
-
-The three levels are visible side by side in the **Cartography** view of the **Risks** tab of a project (see [Project implementation](../projects/implement.md)).
-
-***
-
-## Associating controls
+## Link controls
 
 {% columns %}
 {% column %}
-A risk must be associated with one or more **controls**, which represent the measures implemented to mitigate it.
+In the **Linked controls (n)** table, click **Link controls**, search and select the controls, then confirm. To remove a control, click the trash icon of its row (**Delete**): only the link is deleted.
 
-The association makes it possible to:
-
-* clearly identify the levers for reducing the risk,
-* track the impact of the controls on the residual risk,
-* ensure traceability between compliance and risk management.
+The link shows the levers that reduce the risk and lets you follow the effect of controls on the residual risk. In a project, controls can only be linked to a risk if its **Risk response** is **Risk mitigation**.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-499.png" alt="Search for controls to associate with a risk"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-3.png" alt="Search for controls to link to a risk"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+## Link threats
 
-## Associating threats
+In the **Linked threats (n)** table, click **Link threats** to link existing threats, or **Create a threat** to create one. A threat describes the event or cause that can trigger the risk.
 
-Risks can also be linked to **threats**, which represent the **events or causes** likely to trigger the risk.
+For example, the threat "no supervision of AI logs" can trigger the risk "information leak through AI requests". The link can also be managed from the sheet of a threat (see [Threats](threats.md)).
 
-Example:
+## Merge risks
 
-* **Threat**: lack of monitoring of AI logs
-* **Risk**: information leakage through AI queries
+The risk library may contain duplicates, like the control and test libraries.
 
-This distinction allows a finer and more structured analysis of risk scenarios.
+1. Select 2 to 29 risks, then click **Merge** in the bulk actions. The action only appears with fewer than 30 rows selected. In the sheet of a risk, use **⋯** > **Merge**.
+2. In the **Merging tool**, choose the **Reference version** and the fields to carry over. The merge carries over the ticked tags, controls and threats.
 
-***
-
-## Merging risks
-
-As with controls and tests, the risk library can contain duplicates. Select at least two risks, then click **Merge** in the bulk actions, or **Merge** in the edit window of a risk. The wizard is the same as for controls: choose the **reference version** and the fields to carry over (see [Controls](controls.md)). The merge is irreversible.
-
-***
-
-## Why include risks in the library
-
-Centralizing risks in the library makes it possible to have:
-
-* a cross-cutting view of risks across all frameworks
-* better consistency in their assessment
-* a direct link between risks, controls and requirements
-* more effective steering of compliance and security
+It works the same way as for controls (see [Controls](controls.md)). The merge is irreversible.

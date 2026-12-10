@@ -1,244 +1,119 @@
 ---
-description: Controls are the central element of the Dastra compliance model.
+description: >-
+  Create, document and link the controls of the library to requirements, tests
+  and risks, then merge duplicates.
 ---
 
 # Controls
 
-Controls translate the requirements of a framework into **concrete measures** that are measurable and auditable, making it possible to demonstrate the effectiveness of compliance over time.
+A control turns a requirement into a concrete measure that you can verify and audit over time. It can cover several requirements, be shared across several frameworks and be linked to tests and risks. Controls in the library have no status: the status of a control (for example **Not implemented**) only exists in a project.
 
-A control can:
+## Where to find controls
 
-* cover **one or more requirements**
-* be shared across **several frameworks**
-* be associated with **tests** and **risks**
+{% tabs %}
+{% tab title="From the framework" %}
+In the **Controls** tab of a framework page, you see the controls attached to the requirements of the framework, their remediation type and the requirements they cover. This view helps you understand the coverage of the framework.
 
-***
+The columns for associated tests and risks are not displayed by default: add them with the column selector.
 
-## Tracking and managing controls
+<figure><img src="../../../.gitbook/assets/compliance-controls-1.png" alt="Controls tab of a framework with the list of controls and their remediation type"><figcaption></figcaption></figure>
+{% endtab %}
 
-<figure><img src="../../../.gitbook/assets/image-480.png" alt="Controls tab of a framework with the list of controls and their remediation type"><figcaption></figcaption></figure>
+{% tab title="From the library" %}
+**Compliance** > **Library** > **Controls** lists all the controls of the organization, across all frameworks. The tiles at the top count the controls: **Total**, **Orphans**, **With tests**, **With risks** and the number of **Associations**. The filters are **Tags**, **Orphans**, **Requirements** and **Framework**.
 
-Controls can be tracked from two complementary entry points.
+* **Create a control** creates a control. Its arrow offers **Import** (see [Import your data](../../general/import.md)).
+* Select rows to display the bulk actions: **Edit fields...**, **Export**, **Merge** and **Delete**. The menu of a row also offers the export.
 
-***
+<figure><img src="../../../.gitbook/assets/compliance-controls-2.png" alt="Control library with the tiles, the filters and the list of all controls"><figcaption></figcaption></figure>
+{% endtab %}
+{% endtabs %}
 
-### 1. From the framework
+## Create a control
 
-In the **Controls** tab of a framework, the user can view:
+1. In the control library, click **Create a control**.
+2. Fill in the **Control name**. Dastra fills in the **Reference** with a suggested value, which you can change.
+3. Confirm: the **Edit control reference** sheet opens so you can complete the control. The suggestion button on the right of the **Reference** proposes another value there.
 
-* the controls attached to the framework's requirements
-* their remediation type
-* the requirements covered
-* the associated tests and risks
+The reference is the unique identifier of the control in the library. Dastra suggests it from the context of the control and naming conventions; you can change it.
 
-This view is useful for:
+<figure><img src="../../../.gitbook/assets/compliance-controls-4.png" alt="Control creation window with the suggested reference" width="700"><figcaption></figcaption></figure>
 
-* understanding the coverage of a framework
-* identifying key controls
-* steering compliance by framework
-
-***
-
-### 2. From the control library
-
-<figure><img src="../../../.gitbook/assets/image-481.png" alt="Control library with the filters and the list of all controls"><figcaption></figcaption></figure>
-
-The **control library** centralizes all of the organization's controls, across every framework.
-
-This view makes it possible to:
-
-* benefit from **global statistics** (controls with tests, risks, multiple associations, orphans)
-* identify controls reused across several frameworks
-* improve the **quality and consistency** of the control library
-
-
-***
-
-## Control editing window
+## Control sheet
 
 {% columns %}
 {% column %}
-The editing window makes it possible to precisely define the role of the control and its links with the rest of the framework repository.
+The **Edit control reference** sheet contains these fields:
+
+* **Control name** (required): the action or measure implemented;
+* **Reference** (required);
+* **Description** (optional);
+* **Remediation type** (required): **Preventive** if the control aims to prevent a risk from occurring (training, access rules, validation before going live), **Mitigation** if it aims to reduce the impact or probability of an existing risk (monitoring, detection, mitigation plan);
+* **Tags**, to categorize controls, search them and filter them.
+
+Three collapsible sections follow: **Linked requirements (n)**, **Linked tests (n)** and **Linked risks (n)**.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-440.png" alt="Control edit window with the name, the reference and the remediation type"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-controls-3.png" alt="Control sheet with the fields and the Linked requirements, tests and risks sections"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+### Link requirements
 
-### Control label and reference
+In **Linked requirements (n)**, click **Link requirements**. A control can answer several requirements of a single framework and requirements of different frameworks. The window shows one framework at a time, with a summary of the selected requirements grouped by framework. In the control sheet, the **Linked requirements (n)** section groups the requirements by framework, with the version number next to the name (for example _Version 2_). This lets you link an internal control to a regulatory framework and build bridges between frameworks.
 
-* **Control label**\
-  Clearly describes the action or measure being implemented.
-* **Control reference**\
-  Unique identifier of the control in the library.
+<figure><img src="../../../.gitbook/assets/compliance-controls-6.png" alt="Window to link a control to requirements, with one framework at a time and the summary by framework"><figcaption></figcaption></figure>
+
+### Link tests
+
+[Tests](tests.md) verify the existence, application and effectiveness of a control. In **Linked tests (n)**, two buttons are offered: **Link tests** to link existing tests, and **Create a test** to create one.
 
 {% columns %}
 {% column %}
-A **reference generator** is available to automatically suggest a reference that is consistent with:
+To get help from AI:
 
-* the context of the control
-* the naming conventions
-* the associated frameworks
+1. Click **Link tests**.
+2. Choose **Select or generate tests with AI**.
+3. Browse the **Existing tests** of the library, then the **New tests** the assistant offers to create.
+4. Select the ones you want and confirm.
 
-The user can freely adjust the proposed reference.
+The option requires the AI feature of compliance: it is disabled without it.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-441.png" alt="Reference generator suggesting a consistent reference for the control"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-controls-5.png" alt="Select or generate tests with AI window with the existing tests and the new tests"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+### Link risks
 
-### Remediation type
+In **Linked risks (n)**, click **Link risks** to link existing [risks](risks.md), or **Create a risk** to create one from the sheet. The link shows which risks a control covers and lets you assess its effect on the residual risk.
 
-Each control must be associated with a **remediation type**, which specifies its nature:
+## Merge controls
 
-* **Preventive**\
-  The control aims to **prevent** a risk from occurring\
-  _(e.g. training, access rules, validation before going to production)_
-* **Mitigation**\
-  The control aims to **reduce the impact or likelihood** of a risk that already exists\
-  _(e.g. monitoring, detection, mitigation plan)_
+Over time, the library may contain redundant controls coming from different frameworks. Merge them into a single reference control.
 
-This distinction is used to:
+The matching is entirely manual: Dastra does not detect duplicates, so it is up to you to choose the controls to consolidate.
 
-* analyze the risk management strategy
-* balance prevention and detection
-* steer compliance maturity
+1. In the library, or in a project, select 2 to 29 controls. The **Merge** bulk action only appears with fewer than 30 rows selected.
+2. Click **Merge**. You can also open a control and choose **⋯** > **Merge**: a step then lets you choose the other controls.
+3. In the **Merging tool**, choose the control to keep with the radio button of its column: it carries the **Reference version** label.
+4. In the other columns, labeled **Keep selected fields**, tick the fields to carry over to the reference version. **Select all** ticks the whole column.
+5. Confirm. The other controls are deleted, and the project controls that came from the deleted controls are attached to the kept control.
 
-***
+For a library control, the merge carries over the ticked tags, risks, tests and requirements. For a project control, it carries over the requirements, tests, risks, tags and owner.
 
-### Tags
+<figure><img src="../../../.gitbook/assets/compliance-controls-7.png" alt="Selection of several controls and bulk actions menu with the Merge option"><figcaption></figcaption></figure>
 
-Tags make it possible to:
-
-* categorize controls (e.g. training, AI, security, monitoring)
-* make searching and filtering easier
-* analyze the dominant themes of the library
-
-***
-
-## Associating tests
-
-[**Tests**](tests.md) make it possible to verify the existence, application and effectiveness of a control.
-
-### AI-assisted association
-
-{% columns %}
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-442.png" alt="List of the tests associated with a control"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-The AI assistance suggests:
-
-* **existing tests** in the library that are relevant to the control
-* the **creation of new tests** when necessary
-
-This approach ensures:
-
-* consistency between controls and tests
-* time savings
-* standardization of audit methods
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Associating requirements
-
-{% columns %}
-{% column %}
-A control can be associated with:
-
-* several requirements of the same framework
-* requirements from **different frameworks**
-
-In the **Linked requirements** section of the edit window, requirements are grouped by framework; the version number of the source framework (e.g. _Version 2_) is displayed next to its name.
-
-
-
-This makes it possible:
-
-* to share controls
-* to link an internal control to a regulatory framework
-* to create bridges between frameworks (e.g. Custom AI ↔ AI ISSP)
-{% endcolumn %}
-
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-443.png" alt="Window to associate a control with requirements"><figcaption></figcaption></figure>
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Associating risks
-
-{% columns %}
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-444.png" alt="Control window with the associated risks"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-Controls can be associated with:
-
-* **existing** [**risks**](risks.md)
-* or **new risks** created directly from the control sheet
-
-The association makes it possible:
-
-* to view the risks covered by a control
-* to assess the impact of the control on the residual risk
-* to structure a consistent approach to risk management
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Merging controls
-
-Over time, the control library may contain redundant or nearly identical controls coming from different frameworks. The **merge** feature makes it possible to consolidate them into a single reference control.
-
-### How the merge works
-
-From the control library or a project, select the controls to merge (up to 30), then trigger the merge via the **bulk actions**. A wizard prompts you to choose the **reference version**, that is, the control that will be kept. The associations of the other controls (evidence, requirements, risk scenarios, covered controls) are consolidated onto it, without data loss, and then the other controls are deleted.
-
-{% hint style="info" %}
-The matching is **entirely manual**: Dastra does not automatically detect duplicates. It is up to you to select the similar controls to consolidate.
-{% endhint %}
-
-<figure><img src="../../../.gitbook/assets/fusion-controles-selection.png" alt="Selection of several controls and the bulk actions menu with the Merge option"><figcaption><p>Select up to 30 controls, then trigger the merge via the bulk actions</p></figcaption></figure>
-
-The comparison table displays the controls side by side, one column per control. Choose the control to keep with the radio button of its column: it carries the **Reference version** label. The other columns carry the **Keep selected fields** label: only the fields you tick there are carried over to the reference version (**Select all** ticks the whole column).
-
-<figure><img src="../../../.gitbook/assets/fusion-controles-comparaison.png" alt="Side-by-side comparison table of the controls with selection of the values to keep"><figcaption><p>Compare the controls side by side and choose, field by field, the values to keep: evidence, requirements, risk scenarios and covered controls are consolidated onto the kept control</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-controls-8.png" alt="Side-by-side comparison table of the controls with selection of the values to keep"><figcaption><p>The Merging tool shows the controls side by side, one column per control</p></figcaption></figure>
 
 {% hint style="warning" %}
-The merge is irreversible. Check the associations of each control before confirming the operation.
+The merge is irreversible. Check the associations of each control before confirming.
 {% endhint %}
 
-### Typical use cases
+Common use cases:
 
-* **Deduplication**: several framework imports have created equivalent controls: the merge consolidates them without loss of information.
-* **Cross-cutting sharing**: a control covering both ISO 27001 and the AI Act framework can be obtained by merging the controls from each framework.
-* **Library cleanup**: before an audit, removing orphaned or redundant controls improves the readability of the compliance dashboard.
-
-***
-
-## Summary: why controls are central
-
-In Dastra, controls are the **point of convergence** between:
-
-* the requirements (what is expected)
-* the tests (what is verified)
-* the risks (what is managed)
-
-This approach enables:
-
-* operational and measurable compliance
-* cross-cutting governance
-* reuse of compliance efforts
+* several framework imports created equivalent controls: the merge groups them into a single control;
+* a control that covers both ISO 27001 and the AI Act can be obtained by merging the controls coming from each framework;
+* before an audit, deleting orphan or redundant controls makes the dashboard easier to read.

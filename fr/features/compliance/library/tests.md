@@ -1,213 +1,136 @@
+---
+description: >-
+  Définissez les tests qui vérifient vos contrôles : procédure, fréquence,
+  preuves, connecteurs automatiques et analyse IA des preuves.
+---
+
 # Tests
 
-Un test définit **comment** et **à quelle fréquence** un contrôle est évalué, et sur quelles preuves repose cette évaluation.
+Un test définit comment et à quelle fréquence un contrôle est vérifié, et sur quelles preuves repose cette vérification. Il relie les contrôles, les preuves collectées et les résultats de conformité observés dans le temps. Il répond à une question : le contrôle est-il effectivement appliqué et efficace ?
 
-Les tests constituent le lien opérationnel entre :
+Un test est associé à un ou plusieurs contrôles de référence, s'exécute selon une fréquence définie et sert, dans les projets de conformité, à produire des preuves et des résultats exploitables.
 
-* les **contrôles** (mesures mises en œuvre),
-* les **preuves** collectées,
-* et les **résultats de conformité** observés dans le temps.
+## Liste des tests
 
-***
+**Conformité** > **Bibliothèque** > **Tests** liste tous les tests disponibles : leur type (manuel ou automatisé), leur date de création et leurs contrôles associés. Les filtres sont **Orphelins**, **Exigences**, **Type** et **Framework**. Ils servent à repérer les tests réutilisés dans plusieurs contextes et ceux qui ne sont rattachés à aucun contrôle.
 
-## Rôle des tests dans Dastra
+<figure><img src="../../../.gitbook/assets/compliance-tests-1.png" alt="Bibliothèque de tests avec le type, les contrôles associés et les filtres"><figcaption></figcaption></figure>
 
-Un test répond à une question :
+* **Créer un test** crée un test. Sa flèche propose **Importer** (voir [Importer vos données](../../general/import.md)).
+* Sélectionnez des lignes pour afficher les actions groupées : **Modifier les champs**, **Exporter**, **Fusionner** et **Supprimer**.
 
-> _Le contrôle est-il effectivement appliqué et efficace ?_
+## Créer et configurer un test
 
-Chaque test est :
-
-* associé à un **contrôle de référence**
-* exécuté selon une **fréquence définie**
-* utilisé dans les **projets de conformité** pour produire des preuves et des résultats exploitables
-
-***
-
-## Vue bibliothèque des tests
-
-<figure><img src="../../../.gitbook/assets/compliance-library-tests-list.png" alt="Bibliothèque de tests avec le type, les contrôles associés et les filtres"><figcaption></figcaption></figure>
-
-La bibliothèque des tests offre une vision transverse de tous les tests disponibles, avec notamment :
-
-* leur type (manuel ou automatisé),
-* la date de création,
-* les contrôles associés,
-* des filtres avancés (framework, type, exigences, tests orphelins).
-
-Cette vue permet :
-
-* d’identifier les tests réutilisés dans plusieurs contextes,
-* de détecter les tests non rattachés,
-* d’industrialiser les méthodes de vérification.
-
-***
-
-## Tests manuels (par défaut)
-
-Par défaut, un test est **manuel**.
-
-Un test manuel repose sur une **action humaine**, par exemple :
-
-* revue documentaire,
-* entretien avec les équipes,
-* vérification d’un registre,
-* audit ponctuel d’un processus.
-
-### Fonctionnement dans un projet de conformité
-
-Lorsqu’un test manuel est ajouté à un projet :
-
-* il requiert une **mise à jour régulière des preuves**
-* selon la **fréquence définie** dans le test (mensuelle, trimestrielle, annuelle, etc.)
-
-Cela permet de garantir une conformité **vivante**, mise à jour dans le temps.
-
-***
-
-## Configuration d’un test
+Cliquez sur **Créer un test**, renseignez la **Référence** et le **Libelle du test**, puis validez : la fiche **Modifier le test** s'ouvre.
 
 {% columns %}
 {% column %}
-Lors de la création ou de l’édition d’un test, l’utilisateur définit :
+La fiche contient :
 
-* **le nom et la référence du test** (avec générateur de référence)
-* **la fréquence du test**
-* **la description détaillée**, incluant :
-  * l’objectif du test
-  * la procédure à suivre
-  * les éléments de preuve attendus
+* le **Nom** et la **Référence** du test, avec un bouton de suggestion de référence ;
+* la **Fréquence du test**, pour un test manuel ;
+* la **Description** : l'objectif du test, la procédure à suivre et les éléments de preuve attendus ;
+* la section **Automatisation**, avec **Installer connecteur** (voir plus bas) ;
+* en tête de fiche, le bouton **Contrôles de référence associés**, pour lier et délier des contrôles.
+
+Ces informations guident l'exécution du test dans un projet.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/compliance-library-test-edit-form.png" alt="Fenêtre d'édition d'un test avec le nom, la référence, la fréquence et la description"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-tests-2.png" alt="Fiche d'un test avec le nom, la référence, la fréquence, la description et la section Automatisation"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Ces informations servent de guide opérationnel lors de l’exécution du test dans un projet.
+## Tests manuels
 
+Un test est manuel par défaut. Il repose sur une action humaine : revue documentaire, entretien avec les équipes, vérification d'un registre, audit ponctuel d'un processus.
 
-### Fenêtre d’un test dans un projet
+Quand un test manuel est ajouté à un projet, il demande une mise à jour régulière des preuves, selon la fréquence définie dans le test (mensuelle, trimestrielle, annuelle, etc.). Les preuves restent ainsi à jour.
 
-Dans un projet, un test s’ouvre dans une fenêtre à onglets :
+### Fenêtre d'un test dans un projet
+
+Dans un projet, un test s'ouvre dans une fenêtre à onglets :
 
 * **Détails de test** : libellé, **Propriétaire du test**, état, **Procédure de test**, **Fréquence du test** et preuves ;
 * **Contrôles Associés** : les contrôles vérifiés par le test ;
 * **Tests en erreur** : les erreurs signalées par les auditeurs sur ce test (voir [Audits](../projects/audits.md)) ;
 * **Contexte** : le projet, les frameworks et le périmètre auxquels le test appartient.
 
-***
+L'ajout de preuves, l'exécution et la validation d'un test sont décrits dans [Surveillance de la conformité](../projects/monitoring.md). Dans un projet, le menu **⋯** d'un test de la fiche d'un contrôle propose aussi **Dupliquer**, qui crée une copie du test liée au même contrôle (voir [Implémentation du projet](../projects/implement.md)).
 
-## Tests automatisés avec les connecteurs Dastra
+## Tests automatisés avec les connecteurs
 
-Dastra propose des connecteurs prêts à l’emploi (questionnaires, registres, politiques, etc.), ainsi qu’un connecteur générique de requête HTTP. Ces connecteurs, aussi appelés collecteurs automatiques de preuves, s’utilisent directement dans les **tests automatisés** du module Compliance.
-
-<figure><img src="../../../.gitbook/assets/compliance-library-test-install-connector.png" alt="Fenêtre de choix d'un collecteur automatique de preuves à installer sur un test"><figcaption></figcaption></figure>
-
-En complément des tests manuels, Dastra permet de configurer des **tests automatisés** à l’aide de **connecteurs**.
-
-Un test automatisé s’appuie sur un connecteur Dastra pour :
-
-* interroger directement des éléments de l’espace de travail
-* collecter automatiquement des preuves
-* vérifier la conformité selon des critères définis
+En complément des tests manuels, vous pouvez configurer des tests automatisés avec les connecteurs de Dastra, aussi appelés collecteurs automatiques de preuves. Un test automatisé interroge directement des éléments de l'espace de travail, collecte des preuves et vérifie la conformité selon des critères définis. Il convient aux contrôles récurrents ou structurés.
 
 ### Installer un connecteur sur un test
 
 1. Ouvrez un test manuel et cliquez sur **Installer connecteur**.
 2. Dans **Choisissez un collecteur automatique de preuves à installer**, sélectionnez le connecteur.
+
+<figure><img src="../../../.gitbook/assets/compliance-tests-3.png" alt="Fenêtre de choix d'un collecteur automatique de preuves à installer sur un test"><figcaption></figcaption></figure>
+
 3. Réglez la **Fréquence du test** (en jours, mois ou années) et configurez les valeurs par défaut du connecteur.
 4. Cliquez sur **Valider**. La collecte de la preuve démarre immédiatement avec cette configuration.
 
-Cliquez ensuite sur **Exécuter** pour relancer la collecte à la demande. Chaque exécution est enregistrée comme preuve du test. Si la configuration d’un connecteur est invalide, la collecte automatique reste désactivée jusqu’à ce que vous la corrigiez.
+Cliquez ensuite sur **Exécuter** pour relancer la collecte à la demande. Chaque exécution est enregistrée comme preuve du test. Si la configuration d'un connecteur est invalide, la collecte automatique reste désactivée jusqu'à ce que vous la corrigiez.
 
 ### Connecteurs disponibles
 
 | Connecteur | Collecte |
 | --- | --- |
-| **Collecter des questionnaires** | Les questionnaires de l’espace de travail, selon des critères. |
+| **Collecter des questionnaires** | Les questionnaires de l'espace de travail, selon des critères. |
 | **Collecter un contrat ou une politique** | Un contrat ou une politique, par exemple pour vérifier sa présence et sa mise à jour. |
-| **Collecter le registre des acteurs** | Les acteurs (tiers) de l’espace de travail. |
-| **Collecter le registre des systèmes d'IA** | Le registre des systèmes d’IA, par exemple pour vérifier leur documentation. |
-| **Collecter le registre des actifs** | Les actifs de l’espace de travail. |
-| **Collecter le registre des incidents** | Les incidents de l’espace de travail. |
+| **Collecter le registre des acteurs** | Les acteurs (tiers) de l'espace de travail. |
+| **Collecter le registre des systèmes d'IA** | Le registre des systèmes d'IA, par exemple pour vérifier leur documentation. |
+| **Collecter le registre des actifs** | Les actifs de l'espace de travail. |
+| **Collecter le registre des incidents** | Les incidents de l'espace de travail. |
 | **Collecte le registre des traitements de données** | Les traitements du registre. |
-| **Requête HTTP** | Le résultat d’une requête vers n’importe quelle API ou endpoint (voir plus bas). |
+| **Requête HTTP** | Le résultat d'une requête vers n'importe quelle API ou endpoint (voir plus bas). |
 
-Exemple : un test automatisé peut vérifier que chaque système d’IA dispose d’une documentation conforme et à jour, sans intervention manuelle.
+Un test automatisé peut par exemple vérifier que chaque système d'IA dispose d'une documentation conforme et à jour, sans intervention manuelle.
 
-## Ajout d’un connecteur personnalisé
+## Connecteur Requête HTTP
 
-En complément des connecteurs standards, Dastra permet de créer des **connecteurs personnalisés** afin d’automatiser la collecte de preuves dans les tests de conformité.
+Dastra ne permet pas de créer d'autres connecteurs : le connecteur **Requête HTTP** est le connecteur générique. Il interroge n'importe quelle API ou endpoint exposé, par exemple pour interroger un outil tiers, vérifier l'existence ou l'état d'une ressource, ou automatiser un contrôle technique ou documentaire.
 
-Un connecteur personnalisé permet :
+<figure><img src="../../../.gitbook/assets/compliance-tests-4.png" alt="Fenêtre de configuration du connecteur Requête HTTP avec les champs URL et HTTP Method et les onglets Auth, En-têtes, Paramètres d'URL et Corps"><figcaption><p>La configuration du connecteur Requête HTTP, avec ses onglets Auth, En-têtes, Paramètres d'URL et Corps</p></figcaption></figure>
 
-* d’exécuter une requête technique (ex. requête HTTP),
-* d’interroger une source interne ou externe,
-* de collecter automatiquement des éléments factuels,
-* de produire des preuves exploitables dans les audits.
-
-Le connecteur devient ainsi une **source de preuve récurrente et traçable**.
-
-### Requête HTTP
-
-Le connecteur **Requête HTTP** permet d’interroger n’importe quelle API ou endpoint exposé.
-
-Il est particulièrement adapté pour :
-
-* interroger des outils tiers,
-* vérifier l’existence ou l’état d’une ressource,
-* automatiser des contrôles techniques ou documentaires.
-
-## Configuration du connecteur HTTP
-
-<figure><img src="../../../.gitbook/assets/compliance-test-http-connector-form.png" alt="Fenêtre d’ajout d’un connecteur HTTP avec les champs URL, méthode HTTP, Auth, Headers, Query parameters, Body"><figcaption><p>Interface de configuration du connecteur HTTP avec ses onglets Auth, En-têtes, Paramètres d'URL et Corps</p></figcaption></figure>
-
-L’interface de configuration du connecteur HTTP permet de construire une requête sans connaître la syntaxe JSON.
+Vous construisez la requête sans écrire de JSON :
 
 | Champ | Description |
 | --- | --- |
 | **URL** | Endpoint à interroger. Obligatoire, au format `http://` ou `https://`. |
 | **HTTP Method** | `GET` ou `POST`. |
-| Onglet **Auth** | Choisissez l’**Authentification** : **Aucune**, **Clé API**, **Jeton d'autorisation (Bearer)** ou **Authentification basique (Basic)**. L’en-tête correspondant est ajouté automatiquement à chaque requête, sans saisir de JSON. |
-| Onglet **En-têtes** | En-têtes personnalisés sous forme de paires clé/valeur, envoyés en complément de l’authentification. |
-| Onglet **Paramètres d'URL** | Paramètres de requête sous forme de paires clé/valeur, ajoutés à l’URL. |
+| Onglet **Auth** | Choisissez l'**Authentification** : **Aucune**, **Clé API**, **Jeton d'autorisation (Bearer)** ou **Authentification basique (Basic)**. L'en-tête correspondant est ajouté automatiquement à chaque requête. |
+| Onglet **En-têtes** | En-têtes personnalisés sous forme de paires clé/valeur, envoyés en complément de l'authentification. |
+| Onglet **Paramètres d'URL** | Paramètres de requête sous forme de paires clé/valeur, ajoutés à l'URL. |
 | Onglet **Corps** | **Corps de la requête** au format JSON. |
 
-Les champs sensibles (clé d’API, jeton, mot de passe) sont masqués par défaut ; une icône en forme d’œil permet de les révéler ponctuellement. Des aperçus en lecture seule affichent ce qui sera réellement envoyé : **En-têtes qui seront envoyés**, **URL qui sera appelée** et **Corps de la requête qui sera envoyé**, les valeurs sensibles restant masquées.
+Les champs sensibles (clé d'API, jeton, mot de passe) sont masqués par défaut ; une icône en forme d'œil les révèle ponctuellement. Des aperçus en lecture seule affichent ce qui sera envoyé : **En-têtes qui seront envoyés**, **URL qui sera appelée** et **Corps de la requête qui sera envoyé**, les valeurs sensibles restant masquées.
 
 ### Résultat de la requête
 
-Le test réussit lorsque l’endpoint répond avec le code HTTP 200. Chaque exécution est enregistrée comme preuve dans le projet de conformité, et le test est réexécuté selon la **Fréquence du test** choisie à l’installation du connecteur. Les critères de succès ne sont pas configurables.
-
-## Avantages des tests automatisés
-
-Les tests automatisés permettent :
-
-* une **collecte continue des preuves**
-* une réduction de la charge opérationnelle
-* une meilleure fiabilité des contrôles
-* une détection plus rapide des écarts
-
-Ils sont particulièrement adaptés aux contrôles récurrents ou structurés.
-
-***
+Le test réussit quand l'endpoint répond avec un code HTTP de la famille 2xx. Une réponse de plus de 10 Mo est refusée, et la requête s'interrompt au bout de 30 secondes. Chaque exécution est enregistrée comme preuve dans le projet de conformité, et le test est réexécuté selon la **Fréquence du test** choisie à l'installation du connecteur. Les critères de succès ne sont pas configurables.
 
 ## Joindre une preuve depuis le gestionnaire de fichiers
 
-Lors de l'ajout d'une preuve à un test, il est possible de sélectionner un fichier directement depuis le **gestionnaire de fichiers** Dastra, sans avoir à le réimporter. Cliquez sur **Explorateur de fichier** dans la fenêtre d'ajout de preuve.
+{% columns %}
+{% column %}
+Pour ajouter une preuve à un test, vous pouvez sélectionner un fichier déjà présent dans le gestionnaire de fichiers de Dastra, sans le réimporter. Cliquez sur **Explorateur de fichier** dans la fenêtre d'ajout de preuve.
+{% endcolumn %}
 
-<figure><img src="../../../.gitbook/assets/compliance-test-evidence-file-explorer.png" alt="Fenêtre Ajouter une preuve avec le bouton Explorateur de fichiers"><figcaption><p>Le bouton **Explorateur de fichier** permet de sélectionner une preuve déjà présente dans le gestionnaire de fichiers Dastra</p></figcaption></figure>
-
-***
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-tests-5.png" alt="Fenêtre Ajouter une preuve avec le bouton Explorateur de fichier"><figcaption><p>Le bouton Explorateur de fichier sélectionne une preuve déjà présente dans le gestionnaire de fichiers</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 ## Analyse IA des preuves
 
-Dastra peut analyser automatiquement les preuves jointes à un test et indiquer si elles correspondent à ce que la procédure attendait. Cette fonctionnalité est une **aide à la décision pour l'auditeur** : elle ne remplace jamais le jugement humain et n'accepte ni ne rejette une preuve à votre place.
+Dastra peut analyser les preuves jointes à un test et indiquer si elles correspondent à ce que la procédure attendait. Cette analyse aide l'auditeur à décider : elle ne remplace jamais son jugement et n'accepte ni ne rejette une preuve à sa place.
 
-### Comment ça fonctionne
+### Fonctionnement de l'analyse
 
-Lorsqu'une preuve est ajoutée à un test, l'IA compare le contenu de la preuve avec le libellé et la description de la procédure du test. Le résultat s'affiche dans la colonne **Appréciation IA** du tableau des preuves, sous forme d'un **badge coloré** :
+Quand une preuve est ajoutée à un test, l'IA compare son contenu avec le libellé et la description de la procédure du test. Le résultat s'affiche dans la colonne **Appréciation IA** du tableau des preuves, sous la forme d'un badge coloré :
 
 | Appréciation | Signification |
 | --- | --- |
@@ -218,9 +141,7 @@ Lorsqu'une preuve est ajoutée à un test, l'IA compare le contenu de la preuve 
 
 Survolez le badge pour afficher le **Document** (résumé du document analysé), la **Confiance de l'analyse** (de 0 à 100 %) et les **Détails** qui justifient l'appréciation.
 
-### Types de preuves supportés
-
-L'analyse s'adapte au type de preuve fournie :
+L'analyse s'adapte au type de preuve :
 
 | Type de preuve | Méthode d'analyse |
 | --- | --- |
@@ -231,67 +152,50 @@ L'infobulle de l'en-tête de la colonne **Appréciation IA** rappelle cette mét
 
 ### Activation et paramétrage
 
-La fonctionnalité est optionnelle et désactivée par défaut. Pour l'activer, rendez-vous dans **Réglages espace de travail** > **Conformité** et activez l'option **Analyse IA automatique des preuves**.
+La fonctionnalité est optionnelle et désactivée par défaut. Pour l'activer, ouvrez **Réglages espace de travail** > **Conformité** et activez l'option **Analyse IA automatique des preuves**.
 
 {% hint style="info" %}
-Tant que la fonctionnalité n'est pas activée, **aucune donnée de preuve n'est envoyée au modèle d'IA**.
+Tant que la fonctionnalité n'est pas activée, aucune donnée de preuve n'est envoyée au modèle d'IA.
 {% endhint %}
 
-Pour désactiver l'analyse, cliquez sur **Je veux désactiver cette fonctionnalité** dans l'infobulle d'un résultat : le lien mène aux paramètres de conformité. Le modèle d'IA utilisé peut être configuré selon le choix de votre organisation, via les paramètres de l'assistant IA (famille de modèles ou Custom AI provider).
+Pour désactiver l'analyse, cliquez sur **Je veux désactiver cette fonctionnalité** dans l'infobulle d'un résultat : le lien mène aux paramètres de conformité. Le modèle d'IA utilisé se configure selon le choix de votre organisation, dans les paramètres de l'assistant IA (famille de modèles ou Custom AI provider).
 
-### Ce que l'analyse ne fait pas
+### Limites de l'analyse
 
-* Elle **n'accepte ni ne rejette** une preuve automatiquement : la décision finale appartient toujours à l'auditeur.
+* Elle n'accepte ni ne rejette une preuve automatiquement : la décision finale appartient à l'auditeur.
 * Elle ne modifie pas le statut du test.
 * Elle est non contraignante : une appréciation **Inconnu** ou **Probablement correct** signale qu'une vérification humaine est recommandée.
 
-***
+## Fusionner des tests
 
-## Fusion de tests
+Après l'import de plusieurs frameworks, la bibliothèque peut contenir des tests redondants. Fusionnez-les en un seul test de référence.
 
-Tout comme pour les contrôles, la bibliothèque de tests peut accumuler des tests redondants, notamment après l'import de plusieurs frameworks. La fonctionnalité de **fusion de tests** permet de consolider ces doublons en un seul test de référence.
+1. Dans la bibliothèque des tests, sélectionnez de 2 à 29 tests. L'action groupée **Fusionner** n'apparaît que sous 30 lignes sélectionnées. Vous pouvez aussi ouvrir un test et choisir **⋯** > **Fusionner**.
+2. Cliquez sur **Fusionner**.
+3. Dans l'**Outil de fusion**, choisissez la **Version de référence**, c'est-à-dire le test à conserver.
+4. Dans les colonnes **Conserver sélection**, cochez les champs à reporter. Pour un test de la bibliothèque, la fusion reprend les contrôles liés.
+5. Confirmez. Les autres tests sont supprimés, et les tests de projet issus des tests supprimés sont rattachés au test conservé.
 
-### Comment fonctionne la fusion
-
-Depuis la bibliothèque de tests, sélectionnez les tests à fusionner puis cliquez sur **Fusionner**. Choisissez la **version de référence**, c'est-à-dire le test à conserver : les associations des autres tests (contrôles liés, résultats d'exécution, fréquence) sont reportées sur ce test, puis les autres tests sont supprimés. Dans le tableau de comparaison, cochez dans les colonnes **Conserver sélection** les champs à reporter.
+Le fonctionnement est le même que pour les contrôles (voir [Contrôles](controls.md)).
 
 {% hint style="warning" %}
 La fusion est irréversible. Vérifiez les associations de chaque test source avant de confirmer.
 {% endhint %}
 
-### Cas d'usage typiques
-
-* **Déduplication** : deux imports de frameworks ont créé un test « Vérification de la politique de confidentialité » en double : la fusion les consolide.
-* **Rationalisation** : plusieurs tests manuels très proches peuvent être regroupés en un seul test plus complet.
-* **Nettoyage avant audit** : réduire le nombre de tests orphelins améliore la lisibilité du tableau de bord.
-
-***
-
 ## Lier un test à un document
 
-Un test de conformité peut être associé à un ou plusieurs **documents du gestionnaire de fichiers** Dastra (contrats, politiques, preuves documentaires, accords de sous-traitance). Cette liaison permet de retrouver les tests associés à chaque document, et inversement.
+Un test de conformité peut être associé à un ou plusieurs documents du gestionnaire de fichiers de Dastra (contrats, politiques, preuves documentaires, accords de sous-traitance). La liaison vous fait retrouver les tests associés à un document, et inversement.
 
 ### Depuis la vue d'un document
 
-Lorsqu'un test est lié à un document, un panneau **Tests** apparaît dans la vue d'édition du document ou du contrat concerné, affichant la référence, le nom et le statut de chaque test associé.
+Quand un test est lié à un document, un panneau **Tests** apparaît dans la vue d'édition du document ou du contrat. Il affiche la référence, le nom et le statut de chaque test associé.
 
 <figure><img src="../../../.gitbook/assets/compliance-test-linked-document.png" alt="Vue d&#x27;un contrat avec le panneau Tests listant les tests de conformité associés"><figcaption><p>Un test lié apparaît dans le panneau Tests à droite du document (ici : G-T2 Lawful Basis Spot Check, Done / Pass)</p></figcaption></figure>
 
 ### Depuis le gestionnaire de fichiers
 
-Dans le gestionnaire de fichiers, la fiche détail d'un document affiche dans la colonne latérale toutes les entités Dastra auxquelles il est rattaché : traitements, contrats, et tests de conformité.
+Dans le gestionnaire de fichiers, la fiche détail d'un document affiche dans la colonne latérale toutes les entités Dastra auxquelles il est rattaché : traitements, contrats et tests de conformité.
 
 <figure><img src="../../../.gitbook/assets/file-manager-document-with-test.png" alt="Fiche document dans le gestionnaire de fichiers avec la section Tests dans la colonne latérale"><figcaption><p>Le gestionnaire de fichiers affiche les tests associés à chaque document dans la colonne de détail</p></figcaption></figure>
 
-Cette traçabilité bidirectionnelle permet d'auditer quels tests s'appuient sur quel document, et de retrouver l'ensemble des preuves documentaires depuis le gestionnaire de fichiers.
-
-***
-
-## Complémentarité des approches
-
-Dastra permet de combiner :
-
-* des **tests manuels** pour les contrôles nécessitant analyse ou jugement humain
-* des **tests automatisés** pour les vérifications objectives et répétitives
-
-Cette complémentarité offre un équilibre entre rigueur, efficacité et pragmatisme.
+Ce lien dans les deux sens indique quels tests s'appuient sur quel document et retrouve les preuves documentaires depuis le gestionnaire de fichiers.

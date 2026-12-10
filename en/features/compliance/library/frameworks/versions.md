@@ -8,7 +8,7 @@ description: >-
 
 Every framework in the Library is versioned. A version has an automatically assigned number (_Version 1_, _Version 2_, etc.), a version note and a status (draft or published). Versions let you evolve a framework (regulatory update, added or reworded requirements, reorganized chapters) without changing the compliance projects that use an earlier version.
 
-<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="Framework header showing the version number, the Current version label and the Published status"><figcaption><p>The version number, the Current version label and the status are displayed under the framework name</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="Framework header showing the version number, the Current version label and the Published status" width="300"><figcaption><p>The version number, the Current version label and the status are displayed under the framework name</p></figcaption></figure>
 
 ***
 
@@ -51,9 +51,9 @@ Depending on its status, the actions menu of each version offers:
 3. The window shows the automatically assigned number (**New version:** _Version n_). Optionally enter **Version notes** (up to 3,000 characters), for example _Regulatory update 2026_.
 4. Click **Validate**.
 
-The version copies the framework structure (chapters, requirements and linked controls) and is created as a **draft**. It opens directly: click **Edit** to evolve its chapters and requirements (see [Create a custom framework](custom.md)).
+The version copies the framework structure (chapters, requirements and linked controls) and is created as a **draft**. It also keeps the [scoring method](scoring.md), its thresholds and the key measures of the original version. It opens directly: click **Edit** to evolve its chapters and requirements (see [Create a custom framework](custom.md)).
 
-The **Import a new version** button in the **Versions** tab also lets you create a version from a JSON or Excel file.
+The **Import a new version** button in the **Versions** tab creates a version from a JSON or Excel file. Unlike a version created with **Create a new version**, it is created **published** and becomes the current version, as with an update from the source template. The scoring method and thresholds of the file are ignored: the version keeps those of the framework, and each requirement of the file takes its key measure property. The button requires the import right on the library.
 
 The version note can be changed at any time from the version's actions menu (**Edit version note**).
 
@@ -70,8 +70,14 @@ The versions of a framework are not counted separately in the framework quota: c
 * **Delete**: only a draft version can be deleted. The other versions of the framework are not affected.
 
 {% hint style="warning" %}
-The requirements of a published version are locked: the **Edit** button is disabled. To change the chapters or requirements, create a version. The name, logo and description of the framework (**Detail** tab) remain editable on a published version.
+The requirements of a published version are locked: the **Edit** button is disabled. To change the chapters or requirements, create a version. The name, logo and description of the framework remain editable on a published version, as do the **Framework language**, the **Website url** and, depending on your plan, the **Scoring method** (**Detail** tab).
 {% endhint %}
+
+***
+
+## Scoring method and versions
+
+The scoring method of a framework is locked as soon as an audit exists on the version, including an archived audit: to change it, create a new version, which keeps the method and the thresholds but has no audit yet. Thresholds remain editable at any time and trigger a recalculation of the audits that are not archived. See [Scoring method](scoring.md).
 
 ***
 
@@ -83,16 +89,18 @@ This version becomes the one offered and installed by default when the framework
 
 ***
 
-## Updating from the source referential
+## Updating from the source template
 
-When a framework was created from a template and a newer version of this source referential is available:
+When a framework was created from a template and a newer version of the source template is available:
 
 * the framework card in the list displays the **Update available** badge,
 * the framework page displays the banner _A newer version of the source referential is available_, followed by the **update** link.
 
-Click **update** to open the **Update from the source referential** window. It shows a preview of the changes on controls, tests, risk scenarios and threats; items removed from the source referential are flagged with the **Removed from the source** label.
+Click **update** to open the **Update from the source referential** window. It shows a preview of the changes on controls, tests, risk scenarios and threats; items removed from the source are flagged with the **Removed from the source** label.
 
 Click **Validate**: a published version of the framework is created from the source and becomes the current version. Earlier versions and the projects that use them are not affected.
+
+The new version keeps the scoring method and the thresholds of the framework, and does not take over those of the source template. Each requirement present in the source does take over its key measure property.
 
 ***
 
@@ -106,7 +114,7 @@ When a framework is added to a project (**Add a framework to project**), only pu
 
 In the project overview, the card of each framework shows the number of the version in use. The **Update available** badge indicates that the project uses a version that is no longer the current version of the framework.
 
-<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Framework card in a project showing the version number and the Update available badge"><figcaption><p>The Update available badge flags a project attached to an earlier version of the framework</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Framework card in a project showing the version number and the Update available badge" width="320"><figcaption><p>The Update available badge flags a project attached to an earlier version of the framework</p></figcaption></figure>
 
 ### Moving a project to another version
 

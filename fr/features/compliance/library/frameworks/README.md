@@ -1,53 +1,55 @@
 ---
 description: >-
-  Construisez votre référentiel de conformité ou importez un framework construit
-  par Dastra
+  Parcourez les frameworks de la bibliothèque, ouvrez leur fiche, et choisissez
+  comment en créer un : modèle, fichier ou création personnalisée.
 ---
 
 # Frameworks
 
-La page **Frameworks** de la Librairie constitue le point d’entrée de la démarche de conformité dans Dastra.\
-Un framework représente un **référentiel de conformité structuré** (ex. RGPD, E-Privacy, RIA), regroupant des exigences, des contrôles, des risques et des menaces.\
-Ces frameworks servent de **socle commun** pour construire vos projets de conformité, harmoniser vos pratiques et assurer une traçabilité complète entre obligations réglementaires, contrôles opérationnels et gestion des risques.
+Un framework regroupe des exigences, des contrôles, des risques et des menaces. Vous l'ajoutez ensuite à vos projets de conformité. Il porte aussi une [méthode de notation](scoring.md), qui fixe la façon dont les auditeurs évaluent ses exigences.
 
-***
+## Liste des frameworks
 
-## 1. Navigation latérale de la bibliothèque de conformité
+Ouvrez **Conformité** > **Bibliothèque** > **Frameworks**. La liste affiche les frameworks de votre organisation : ceux que vous avez créés, ceux que vous avez importés depuis un modèle Dastra et ceux que vous avez importés depuis un fichier.
 
-<div align="center"><figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="Liste des frameworks de la bibliothèque avec le menu latéral et la jauge des frameworks utilisés"><figcaption></figcaption></figure></div>
+<figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="Liste des frameworks de la bibliothèque avec le menu latéral et la jauge des frameworks utilisés"><figcaption></figcaption></figure>
 
-Le menu latéral regroupe les objets de la bibliothèque en deux groupes, avec le nombre d'éléments de chaque entrée :
+Utilisez la recherche et les filtres **Statut** (brouillon ou publié) et **Langue du framework**. **Voir la corbeille** affiche les frameworks déplacés dans la corbeille.
 
-* Groupe **Conformité** :
-  * **Frameworks** : référentiels de conformité (bibliothèque centrale). Les chapitres et les exigences qui structurent un framework se consultent dans la fiche du framework
-  * **Contrôles** : élément central reliant exigences, tests et risques
-  * **Tests** : vérifications qui démontrent l'efficacité d'un contrôle
-* Groupe **Risques** :
-  * **Risques** : supports de l’évaluation et du suivi du risque
-  * **Menaces** : événements ou scénarios pouvant matérialiser un risque
+Chaque carte montre :
 
-Au bas du menu, la jauge **frameworks utilisés** indique votre consommation de crédits de frameworks.
+* le logo et le nom du framework ;
+* **Version n** et, pour une version en brouillon, le badge **Brouillon** ;
+* le badge **Mise à jour disponible** quand une version plus récente du modèle d'origine existe (voir [Versions de framework](versions.md)) ;
+* le nombre d'exigences, de contrôles, de tests et de risques.
 
-***
+Le menu de la carte propose **Détails**, **Modifier** et **Exporter**. Quand la bibliothèque est vide, la page propose directement **Importer un framework** et **Créer un framework**.
 
-## 2. Liste des frameworks
+Au bas du menu latéral, la jauge des frameworks utilisés indique votre consommation de crédits. Le quota est commun à toute l'organisation, et pas seulement à l'espace de travail. Les versions d'un framework ne consomment pas de crédit.
 
-La zone centrale affiche la liste des frameworks disponibles dans votre environnement :
+## Créer et faire évoluer un framework
 
-* Frameworks créés par votre organisation
-* Frameworks importés depuis la bibliothèque Dastra
-* Nombre de frameworks dans votre quota (attention le quotat est commun au compte et non à l'espace de travail)
-* Filtres par statut (brouillon, publié, etc.)
+Cliquez sur **Créer un framework** : la fenêtre propose de partir d'un modèle, de partir de zéro ou d'importer un fichier. Les pages suivantes détaillent chaque méthode, ainsi que les versions et la notation.
 
-* Numéro de la version actuelle de chaque framework et, pour un framework créé à partir d'un modèle, le badge **Mise à jour disponible** lorsqu'une version plus récente du référentiel source existe (voir [Versions de framework](versions.md))
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Import et modèles Dastra</strong></td><td>Partez d'un modèle de la bibliothèque, ou importez un fichier JSON ou Excel.</td><td><a href="import.md">import.md</a></td></tr><tr><td><strong>Création de framework personnalisé</strong></td><td>Construisez votre propre framework chapitre par chapitre.</td><td><a href="custom.md">custom.md</a></td></tr><tr><td><strong>Versions de framework</strong></td><td>Faites évoluer un framework sans modifier les projets qui l'utilisent.</td><td><a href="versions.md">versions.md</a></td></tr><tr><td><strong>Méthode de notation</strong></td><td>Choisissez comment les exigences sont notées en audit, et fixez les seuils.</td><td><a href="scoring.md">scoring.md</a></td></tr></tbody></table>
 
+## Fiche d'un framework
 
+Cliquez sur une carte pour ouvrir la fiche du framework.
 
-Lorsque aucun framework n’est présent, Dastra propose directement :
+<figure><img src="../../../../.gitbook/assets/compliance-frameworks-1.png" alt="Fiche d'un framework avec ses onglets, les boutons Publier et Modifier et le menu Actions"><figcaption></figcaption></figure>
 
-* [**Importer un framework**](import.md)
-* [**Créer un framework**](custom.md)
+Sous le nom, la fiche indique la version, la mention **Version actuelle** et le statut. Le nom et le logo se modifient directement dans l'en-tête.
 
-{% hint style="info" %}
-N'oubliez pas que le quota est partagé entre l'ensemble de l'organisation, et pas seulement l'espace de travail. Soyez attentif à votre utilisation afin d'éviter les limites. Les versions d'un même framework ne sont pas décomptées séparément : créer ou importer une version ne consomme pas de crédit de framework.
-{% endhint %}
+Les boutons en haut à droite sont :
+
+* **Publier** ou **Annuler publication**, selon le statut ;
+* **Modifier**, qui ouvre l'éditeur du framework. Il est désactivé sur une version publiée, dont les exigences sont verrouillées : créez une version pour les faire évoluer ;
+* **Actions** : **Exporter** (PDF, Word, Excel, JSON, HTML ou Markdown), **Dupliquer** et **Déplacer dans la corbeille**. Dans la corbeille, le menu propose **Restaurer** et **Supprimer**.
+
+Les onglets présentent le contenu du framework :
+
+* **Exigences** : l'arborescence des chapitres et des exigences, en lecture seule ;
+* **Contrôles**, **Tests**, **Risques** et **Menaces** : les objets rattachés au framework (voir [Contrôles](../controls.md), [Tests](../tests.md), [Risques](../risks.md) et [Menaces](../threats.md)) ;
+* **Détails** : les cartes **Informations générales** (statut, langue, site web, description), **Méthode de notation** et **Informations de version** ;
+* **Versions** : l'historique des versions.

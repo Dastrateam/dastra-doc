@@ -1,110 +1,71 @@
 ---
 description: >-
-  La bibliothèque des menaces permet d’identifier et de documenter les causes ou
-  événements susceptibles de déclencher un risque.
+  Documentez les menaces qui peuvent déclencher un risque, reliez-les aux risques
+  et fusionnez les doublons de la bibliothèque.
 ---
 
 # Menaces
 
-Dans Dastra, une menace représente le **facteur déclencheur** d’un risque :\
-elle décrit _comment_ ou _pourquoi_ un risque peut se matérialiser.
+Dans Dastra, une menace est le facteur déclencheur d'un risque : elle décrit comment ou pourquoi un risque peut se matérialiser. Une menace ne porte pas d'évaluation chiffrée et n'est pas liée directement aux contrôles.
 
-Les menaces viennent enrichir l’analyse des risques, sans complexifier leur évaluation.
+## Menaces, risques et contrôles
 
-***
+Le modèle Dastra suit une chaîne causale : une menace peut déclencher un risque, des contrôles limitent la survenue ou les effets du risque, et des tests vérifient l'efficacité des contrôles.
 
-## Menaces, risques et contrôles : logique causale
+| Menace | Risque | Contrôles | Tests |
+| --- | --- | --- | --- |
+| Absence de supervision des logs IA | Fuite d'informations via requêtes IA | Journalisation, supervision, sensibilisation | Vérification des journaux, audits périodiques |
 
-Le modèle Dastra repose sur une chaîne simple et lisible :
+## Liste des menaces
 
-> **Menace** > **Risque** > **Contrôles** > **Tests**
+**Conformité** > **Bibliothèque** > **Menaces** centralise les menaces identifiées. Le tableau affiche leur nom, leur référence et leur date de création ; la colonne des risques liés s'ajoute avec le sélecteur de colonnes. Les filtres sont **Exigences** et **Framework**. Réutiliser les menaces existantes garde une terminologie homogène d'un risque à l'autre.
 
-* Une **menace** décrit une situation, un comportement ou un événement
-* Un **risque** décrit l’impact potentiel pour l’organisation
-* Les **contrôles** visent à limiter la survenue ou les effets du risque
-* Les **tests** permettent de vérifier l’efficacité des contrôles
+<figure><img src="../../../.gitbook/assets/compliance-threats-1.png" alt="Bibliothèque de menaces avec la liste des menaces"><figcaption></figcaption></figure>
 
-Exemple :
+* **Créer une menace** crée une menace. Sa flèche propose **Importer** (voir [Importer vos données](../../general/import.md)).
+* Sélectionnez des lignes pour afficher les actions groupées, dont **Modifier les champs**, **Exporter** et **Fusionner**.
 
-* **Menace** : absence de supervision des logs IA
-* **Risque** : fuite d’informations via requêtes IA
-* **Contrôles** : journalisation, supervision, sensibilisation
-* **Tests** : vérification des journaux, audits périodiques
-
-***
-
-## Vue bibliothèque des menaces
-
-<figure><img src="../../../.gitbook/assets/compliance-library-threats-list.png" alt="Bibliothèque de menaces avec la liste des menaces"><figcaption></figcaption></figure>
-
-La bibliothèque des menaces centralise l’ensemble des menaces identifiées, avec :
-
-* leur nom et leur référence,
-* leur date de création,
-* des filtres pour faciliter la navigation.
-
-Cette vue permet de :
-
-* réutiliser des menaces existantes,
-* garantir une terminologie homogène,
-* structurer des scénarios de risque cohérents.
-
-***
-
-## Création et gestion d’une menace
+## Créer et modifier une menace
 
 {% columns %}
 {% column %}
-Lors de la création ou de l’édition d’une menace, l’utilisateur renseigne :
+Cliquez sur **Créer une menace** et renseignez :
 
-* **le nom de la menace**
-* **une référence interne**
-* une **description optionnelle** permettant de contextualiser la menace
+* le **Nom de la menace** (160 caractères au plus) ;
+* la **Référence** (obligatoire, 50 caractères au plus) ;
+* la **Description**, facultative, qui contextualise la menace.
+
+Pour modifier une menace, cliquez sur sa ligne : la fiche s'ouvre, où le nom s'appelle **Nom**.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/compliance-library-threat-edit-form.png" alt="Fenêtre d'édition d'une menace"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-threats-2.png" alt="Fiche d'une menace avec le bouton Risques liés, le nom, la référence et la description"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Le module est volontairement **léger** :\
-les menaces ne portent pas d’évaluation chiffrée et ne sont pas liées directement aux contrôles.
+## Associer des menaces à des risques
 
-***
+Le lien entre une menace et un risque est facultatif : une menace peut contribuer à plusieurs risques, et un risque peut avoir plusieurs menaces. Vous le gérez depuis la menace ou depuis le risque (voir [Risques](risks.md)).
 
-## Association aux risques
+{% columns %}
+{% column %}
+1. Ouvrez la fiche de la menace et cliquez sur **Risques liés (n)**. Un panneau liste les risques déjà liés.
+2. Cliquez sur **Associer des risques**, sélectionnez les risques, puis validez.
+3. Pour retirer un lien, cliquez sur l'icône de la ligne (infobulle **Supprimer la liaison**) et confirmez. Seul le lien est supprimé.
 
-Une menace est associée à **un ou plusieurs risques**.
+Le bouton **Risques liés** existe dans la bibliothèque, dans l'onglet **Menaces** d'un framework et dans l'onglet **Menaces** d'un projet. En lecture seule, le bouton **Associer des risques** et l'icône de retrait sont masqués.
+{% endcolumn %}
 
-Cette association permet :
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-threats-3.png" alt="Panneau Risques liés d'une menace avec le bouton Associer des risques"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
-* de documenter précisément les scénarios de risque,
-* d’améliorer la compréhension des causes,
-* de renforcer la cohérence de l’analyse globale.
+## Fusionner des menaces
 
-Une même menace peut contribuer à plusieurs risques, et inversement.
+La bibliothèque de menaces se fusionne comme celle des risques. La fusion n'existe que dans la bibliothèque : le menu **⋯** de la fiche n'est pas proposé dans un projet.
 
-***
+1. Sélectionnez de 2 à 29 menaces, puis cliquez sur **Fusionner** dans les actions groupées. L'action n'apparaît que sous 30 lignes sélectionnées. Dans la fiche d'une menace, utilisez **⋯** > **Fusionner**.
+2. Dans l'**Outil de fusion**, choisissez la **Version de référence** et les champs à reporter.
 
-## Pourquoi utiliser les menaces
-
-L’utilisation des menaces permet :
-
-* une analyse plus fine et plus réaliste des risques,
-* une meilleure traçabilité des scénarios,
-* une communication plus claire auprès des parties prenantes (RSSI, DPO, métiers).
-
-Les menaces complètent l’analyse sans alourdir la gestion opérationnelle.
-
-***
-
-## Fusion de menaces
-
-La bibliothèque de menaces se fusionne comme celle des risques : sélectionnez au moins deux menaces, puis cliquez sur **Fusionner** dans les actions groupées, ou dans la fenêtre d’édition d’une menace. Choisissez la **version de référence** et les champs à reporter (voir [Contrôles](controls.md)). La fusion est irréversible.
-
-***
-
-## Synthèse
-
-Les menaces sont un **outil de clarification**.\
-Elles permettent de mieux comprendre **l’origine des risques**, et donc de mieux justifier les contrôles mis en place.
+Le fonctionnement est le même que pour les contrôles (voir [Contrôles](controls.md)). La fusion est irréversible. **⋯** > **Supprimer** supprime la menace.
