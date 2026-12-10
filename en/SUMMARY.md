@@ -205,6 +205,7 @@
   * [API integration](features/requests/api.md)
   * [FAQ](features/requests/faq.md)
   * [Document redaction](features/requests/redaction.md)
+    * [AI redaction rules](features/requests/redaction-rules.md)
 * [Incidents and data breaches](features/incidents/README.md)
   * [Document a new data breach](features/incidents/document-breach.md)
   * [Export your data breaches](features/incidents/export.md)

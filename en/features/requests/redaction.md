@@ -41,29 +41,50 @@ Draw the areas to hide on each page with the mouse. The editor shows the number 
 
 ***
 
+## Switch between documents
+
+When the request holds several PDF, PNG or JPEG files, the editor shows the **Previous document** and **Next document** buttons (arrows) and the **Document to redact** list at the left of the toolbar. The list numbers the documents and lets you search them by name. These controls do not appear when the request holds a single file to redact, and they are inactive while a document loads, while the AI analyzes it and while the file is saved.
+
+If the open document has unsaved redactions, Dastra asks you to confirm with the message "Your redactions on this document have not been saved and will be lost. Open the other document anyway?". Each document opens without redactions, with an **Auto-redact with AI** panel back to its starting state.
+
+***
+
 ## Redact with AI
 
-In the editor, click **Auto-redact with AI** to open the **Auto-redact with AI** dialog. The AI analyzes the document, finds third-party personal data (names, addresses, contact details, identification numbers) and places redaction areas. No data is kept beyond the session. The text of the document, extracted by optical character recognition (OCR), is sent to the AI model in blocks: it contains personal data by nature. Dastra does not log this text or the detected values, and the proposed areas are not saved before you validate them. See [What data is transmitted to the model](../general/ai-assistant/how-it-works.md#what-data-is-transmitted-to-the-model) for details.
+In the editor, click **Auto-redact with AI** to open the **Auto-redact with AI** panel, to the right of the document. The AI analyzes the document, finds third-party personal data (names, addresses, contact details, identification numbers) and places redaction areas. No data is kept beyond the session. The text of the document, extracted by optical character recognition (OCR), is sent to the AI model in blocks: it contains personal data by nature. Dastra does not log this text or the detected values, and the proposed areas are not saved before you validate them. See [What data is transmitted to the model](../general/ai-assistant/how-it-works.md#what-data-is-transmitted-to-the-model) for details.
 
 {% hint style="warning" %}
 **Bleu offer.** Optical character recognition and text analysis are performed by Mistral AI, not by Azure.
 {% endhint %}
 
-The dialog offers three options:
+The panel stays open next to the document: you can change page, zoom, and draw or remove areas while you adjust the analysis. From top to bottom, it offers:
 
 * **Exclude the data subject's own information from redaction**: selected by default, so the requester's own data stays readable.
-* **Custom instruction**: an additional instruction, for example also redact all company names.
-* **Additional phrases to redact**: up to 20 phrases to hide wherever they appear. Type a phrase, then press Enter.
+* **Redaction rules**: the rules retained for this analysis. See [AI redaction rules](redaction-rules.md).
+* **For this redaction only**, with the two fields specific to the document:
+  * **Custom instruction**: an additional instruction, for example also redact all company names.
+  * **Additional phrases to redact**: up to 20 phrases to hide wherever they appear. Type a phrase, then press Enter.
+* **Save the rule**, under these two fields, which turns them into a reusable rule.
 
-Then click **Auto-redact with AI**. The suggested areas are added to the editor: remove the ones detected by mistake and add the ones the AI missed. The **Auto-redact with AI** button only appears if AI redaction is included in your plan.
+Then click **Auto-redact with AI** at the bottom of the panel. The panel stays open during the analysis, and its fields are inactive until it ends. A notification gives the number of proposed areas, for example "3 redaction zones proposed. Review them before saving." If the AI finds no more third-party data, it says so too. The **Auto-redact with AI** button only appears if AI redaction is included in your plan.
 
-<figure><img src="../../.gitbook/assets/requests-redaction-2.png" alt="The Auto-redact with AI dialog with its three options"><figcaption><p>The options of AI auto-redaction</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/requests-redaction-2.png" alt="The AI auto-redaction settings: exclude the data subject's own information, custom instruction and additional phrases"><figcaption><p>The AI auto-redaction settings</p></figcaption></figure>
+
+The proposed areas are added to the ones already on the document: remove the ones detected by mistake and add the ones the AI missed. To adjust an instruction, edit the panel and click **Auto-redact with AI** again: the new areas are added to the previous ones. To start again from a blank document before a new attempt, click **Clear all redactions** first.
+
+Close the panel with **Close the panel** (cross), or by clicking **Auto-redact with AI** again in the toolbar. While the editor stays open on this document, the panel keeps its settings. Each time a document is opened, the same one included after you close the editor, the panel returns to its starting state: default and remembered rules, empty fields.
 
 <figure><img src="../../.gitbook/assets/caviardage-analyse-ia.gif" alt="AI analysis of a document and automatic detection of the areas containing third-party identifiers"><figcaption><p>The AI analyzes the document and places the redaction areas for you to review</p></figcaption></figure>
 
 {% hint style="warning" %}
 The AI result is a starting proposal, not a final decision. A qualified person must review and validate every area before the document is sent.
 {% endhint %}
+
+***
+
+## AI redaction rules
+
+To avoid retyping the same instructions for every document, save them as redaction rules, shared by all the users of the workspace. The retained rules appear in the **Redaction rules** section of the panel. Creating them, their rights and their management in the settings are described in [AI redaction rules](redaction-rules.md).
 
 ***
 
@@ -75,6 +96,8 @@ When the review is done, click **Save redacted file**. The button stays inactive
 * Off: the redacted file is added as a new attachment, named with the suffix `-redacted`, and the original is kept.
 
 Dastra asks you to confirm before saving. Pages are flattened into images: the hidden text no longer exists in the resulting file and cannot be extracted. A redacted file shows the **File data redacted** indicator, with the number of redacted areas.
+
+The redacted file cannot exceed 50 MB. Beyond that, Dastra saves nothing and shows "The redacted file would exceed 50 MB and cannot be saved. Split the document into smaller files before redacting it." To split a large PDF, see [Attachments](process.md#attachments).
 
 {% hint style="info" %}
 A plain opaque rectangle over an unflattened PDF can be bypassed and is not a compliant redaction. Flattening to an image is the method recommended by data protection authorities.

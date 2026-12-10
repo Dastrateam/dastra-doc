@@ -205,6 +205,7 @@
   * [Intégration de l'API](features/requests/api.md)
   * [FAQ](features/requests/faq.md)
   * [Caviardage des documents](features/requests/redaction.md)
+    * [Règles de caviardage par IA](features/requests/redaction-rules.md)
 * [Incidents et violations de données](features/incidents/README.md)
   * [Documenter une nouvelle violation de données](features/incidents/document-breach.md)
   * [Exportez vos violations de données](features/incidents/export.md)
