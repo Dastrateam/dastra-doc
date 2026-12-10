@@ -89,6 +89,25 @@ Ce filtre affiche toutes les demandes en cours et prioritaires, et aussi toutes 
 Un groupe ne peut pas contenir d'autre groupe, et un filtre compte au maximum 10 conditions. Les filtres et les vues personnalisées créés avant les groupes restent utilisables.
 {% endhint %}
 
+## Filtrer sur le nom d'une unité organisationnelle
+
+Dans l'éditeur de conditions (**Ajouter un filtre**), le champ **Unité organisationnelle** désigne l'unité elle-même : vous la choisissez dans l'organigramme. Pour cibler d'un coup toutes les unités dont le nom partage un terme (une marque, une filiale, une direction), utilisez plutôt le champ **Unité organisationnelle / Nom**, rangé dans le groupe **Liaisons** de la liste des champs.
+
+1. Cliquez sur **Ajouter un filtre**, puis sur **Ajouter une condition**.
+2. Choisissez le champ **Unité organisationnelle / Nom**. La recherche de la liste des champs le retrouve avec un mot de son libellé.
+3. Choisissez l'opérateur : **Egal à**, **Différent de**, **Contient**, **Ne contient pas**, **Est vide** ou **Est pas vide**.
+4. Saisissez le texte à rechercher. La condition ne s'applique pas tant qu'il est vide.
+
+La recherche ne tient compte ni des majuscules, ni des accents : « regie » retrouve l'unité « Régie Sud ». Le texte peut se trouver à n'importe quelle position du nom, et seul le nom de l'unité rattachée à l'élément est comparé, sans celui de ses unités parentes.
+
+<figure><img src="../../.gitbook/assets/filters-org-unit-1.png" alt="Éditeur de filtres avancés avec une condition Unité organisationnelle / Nom, opérateur Contient" width="658"><figcaption><p>Une condition sur le nom de l'unité organisationnelle</p></figcaption></figure>
+
+Le champ est proposé dans les filtres avancés des listes qui offrent le champ **Unité organisationnelle** : traitements, systèmes d'IA, actifs, acteurs, contrats et lignes de contrat, violations de données, demandes d'exercice de droits, tâches, évaluations de risques et réponses aux questionnaires. Il se combine avec les autres conditions et les groupes de conditions, et une vue personnalisée l'enregistre avec les autres filtres. Il sert uniquement à filtrer : il n'apparaît pas dans **Personnaliser les colonnes**.
+
+Sur les listes où l'unité organisationnelle est facultative (actifs, acteurs, évaluations de risques), les éléments sans unité ne sont retournés par aucun des opérateurs **Egal à**, **Différent de**, **Contient** et **Ne contient pas**. Pour les inclure, ajoutez dans un groupe relié par **Ou** la condition **Unité organisationnelle** **Est vide**. Par exemple, « **Unité organisationnelle / Nom** **Ne contient pas** AMAP » **Ou** « **Unité organisationnelle** **Est vide** » retourne les actifs dont l'unité ne contient pas « AMAP », ainsi que les actifs sans unité.
+
+La même condition est disponible dans l'API publique : voir [Cas d'usage de l'API](../../api/use-cases.md).
+
 ## Problèmes connus
 
 ### Les données ne s'affichent plus
