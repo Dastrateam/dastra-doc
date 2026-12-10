@@ -52,10 +52,10 @@ The project opens on its overview, in the **Scope** phase. The assistant at the 
 Move the project to **Design** and follow the checklist.
 
 1. Add the ISO 27001 framework to the project. Keep the version preselected in **Version to install**.
-2. Import all the controls of the framework. The controls are marked as implemented by default, and their tests are attached with the status **Missing evidence**.
+2. Import all the controls of the framework. The controls are created with the status **Not implemented**, and their tests are attached with the status **Missing evidence**.
 3. Add the risks of the framework to the project. They are the base of the initial risk assessment.
 
-If Brightmoor later adds another framework, such as GDPR, Dastra detects the common controls and imports them only once (see [Project design](../features/compliance/projects/design.md#4.-sharing-controls-across-frameworks)).
+If Brightmoor later adds another framework, such as GDPR, Dastra detects the common controls and imports them only once (see [Project design](../features/compliance/projects/design.md#share-controls-across-frameworks)).
 
 <figure><img src="../.gitbook/assets/examples-iso-1.png" alt="Overview of the project ISO 27001 certification with the framework card and the assistant checklist"><figcaption><p>The project in the Design phase</p></figcaption></figure>
 

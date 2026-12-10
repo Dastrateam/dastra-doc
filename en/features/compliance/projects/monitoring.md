@@ -1,47 +1,23 @@
 ---
 description: >-
-  The monitoring phase is the run phase of the compliance project: evidence,
-  test campaigns and tracking of the indicators.
+  Collect evidence with test campaigns, track compliance over time and export
+  the statement of applicability.
 ---
 
 # Compliance monitoring
 
-The **Monitoring** phase aims to **verify the actual effectiveness of the controls over time**, collect the associated evidence and track the evolution of compliance through recurring test campaigns.
-
-Its objective: collect evidence across the entire project using test campaigns, make sure as many controls as possible pass and maintain a level of compliance that is measurable over time.
-
-***
-
-## Overview of the monitoring phase
-
-In this phase, the project shifts from a preparation logic to a **continuous execution** logic:
-
-* the controls are already implemented,
-* the tests are executed regularly,
-* the evidence is collected, updated and assessed,
-* the compliance indicators become usable.
-
-<figure><img src="../../../.gitbook/assets/image-464.png" alt="Project overview in the Monitoring phase with the control and test indicators"><figcaption></figcaption></figure>
-
-***
+In the **Monitoring** phase, you collect evidence with recurring test campaigns and track how compliance evolves over time.
 
 ## Overall monitoring of controls and tests
 
-In the **Controls & tests** area of the project **Overview**, four indicators give a synthetic view of the project status:
+In the **Controls & tests** area of the project **Overview**, four indicators summarize the status of the project:
 
-* **Controls status**: proportion of validated controls.
-* **Controls implementation**: implemented or not implemented controls.
-* **Tests status**:
-  * passing tests,
-  * missing evidence tests,
-  * failing tests.
-* **Tests freshness**:
-  * up-to-date tests,
-  * expired tests requiring new evidence.
+* **Controls status**: the proportion of validated controls, meaning implemented controls whose tests all pass;
+* **Controls implementation**: the **Implemented** and **Not implemented** controls. Excluded controls are counted in neither. Controls imported with a framework start as **Not implemented**: this indicator moves forward as you set them to **Implemented**;
+* **Tests status**: passing tests, missing evidence and failing tests;
+* **Tests freshness**: up-to-date tests and expired tests that need new evidence.
 
-These indicators make it possible to quickly identify points requiring attention and to prioritize corrective actions.
-
-<figure><img src="../../../.gitbook/assets/image-465.png" alt="List of the project controls with their status and tests"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image-464.png" alt="Project overview in the Monitoring phase with the control and test indicators" width="748"><figcaption></figcaption></figure>
 
 ### Project history
 
@@ -50,47 +26,51 @@ Below these indicators, the **Project history** chart shows how the project evol
 * **Time unit**: **Day**, **Week**, **Month** or **year**;
 * **Metric**: **Tests**, **Controls**, **Requirements**, **Risks** or **Compliance**.
 
-The chart lets you show the progress of compliance to management or auditors.
+Use this chart to show the progress of compliance to management or auditors.
 
 <figure><img src="../../../.gitbook/assets/compliance-monitoring-history-1.png" alt="Project history chart with the period, the time unit and the Tests metric"><figcaption></figcaption></figure>
 
-***
+### Risk tracking
+
+The **Risks** block of the **Overview** gathers:
+
+* the **Average remediation rate** and the **Risk assessment rate** of the project;
+* the **Risk map**, which places the risks on the matrix, with a selector for the initial, current or residual risk;
+* the **Initial Risk level breakdown**, the **Current Risk level breakdown** and the **Residual Risk level breakdown**, which show the number of risks per level.
+
+For the details of a risk, see [Project implementation](implement.md#link-and-assess-risks).
 
 ## Evidence management
 
 {% columns %}
 {% column %}
-Evidence is the core of the monitoring phase.\
-It can be added directly from a test with **Add evidence** and be **reused across several tests of the project**.
+Evidence is the core of the monitoring phase. Add it directly from a test with **Add evidence**: a piece of evidence can be reused across several tests of the project.
 
-The available collection methods notably include:
+You can add:
 
-* adding evidence files,
-* external links,
-* selecting evidence already present in the project.
+* evidence files;
+* external links;
+* evidence already present in the project.
 
-Each piece of evidence can be documented with an **Evidence description** in order to facilitate subsequent audits.
+Document each piece of evidence with an **Evidence description** to make later audits easier.
+
+Dastra can also analyze evidence with AI and show the result in the **AI Appreciation** column: see [Tests](../library/tests.md).
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-466.png" alt="Add evidence dialog with the file, the external link and the description"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image-466.png" alt="Add evidence dialog with the file, the external link and the description" width="362"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
-
 ## Test campaigns
 
-**Test campaigns** make it possible to orchestrate the execution of tests at scale. They are managed in the **Test campaigns** tab of the project.
+A test campaign groups tests to run, each with an owner, before a deadline. It is managed in the **Test campaigns** tab of the project, where you can follow the progress of all the tests of the campaign.
 
-A campaign allows you to:
-
-* group together a set of tests to be executed,
-* assign an owner to each test,
-* define an overall deadline,
-* track progress in a centralized manner.
-
-To create a campaign, click **Create tests campaign** and enter the **Campaign label**. You can **pre-select all your project tests awaiting evidences** to make the launch easier. The campaign then opens in configuration: **Define the test campaign content**, check that each test has an owner, then launch the campaign.
+1. Click **Create tests campaign**.
+2. Enter the **Campaign label**.
+3. If needed, tick **Pre-select all your project tests awaiting evidences**.
+4. The campaign opens in configuration: under **Define the test campaign content**, add the tests and check that each one has an owner.
+5. Launch the campaign by sending the invitations (see below).
 
 {% hint style="warning" %}
 If one or more tests of the campaign have no owner, Dastra shows a warning and asks you to review them before sending the invitations. Use **View tests without owners** to find them.
@@ -100,23 +80,21 @@ Launching a campaign outside the **Monitoring** phase is not recommended: Dastra
 
 <figure><img src="../../../.gitbook/assets/image-467.png" alt="Test campaign configuration with the content, the owners and the deadline"><figcaption></figcaption></figure>
 
-***
-
 ## Launching and tracking campaigns
 
 {% columns %}
 {% column %}
 Once the campaign is configured:
 
-* the users concerned receive an **invitation by email**, which you send with **Send invitations** after selecting the owners to notify,
-* a personalized message can be added to contextualize the request,
-* each test progresses individually (_to do_, _in review_, _completed_).
+* the users concerned receive an invitation by email, which you send with **Send invitations** after selecting the owners to notify;
+* you can add a personalized message to give context to the request;
+* each test progresses individually: **To Do**, **In review**, then **Done**.
 
-The overall progress of the campaign is visible in real time, allowing the project owner to quickly identify delays or blockers.
+The overall progress of the campaign is visible in real time.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-468.png" alt="Send invitations dialog with the list of test owners"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image-468.png" alt="Send invitations dialog with the list of test owners" width="389"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -124,44 +102,51 @@ The overall progress of the campaign is visible in real time, allowing the proje
 
 In the list of campaigns, the **⋯** menu of each row offers:
 
+* **Configure**: reopens the campaign configuration;
+* **Detail**: opens the campaign dashboard (see below);
 * **Send reminder**: select the owners who still have tests to complete. A default reminder is sent, to which you can add a **Custom reminder message**;
 * **Close test campaign**: ends the campaign; **Re open campaign** puts it back in progress;
 * **Copy link**: copies the link to the campaign;
 * **Move to recycle bin**: removes the campaign from the list. Use **Restore** to bring it back, or **Delete** to remove it permanently.
 
-**Details** opens the campaign dashboard: number of tests, participants and frameworks, validated tests, **Completion rate by user** (completed tests, tests in review and tests to do) and **Test distribution by framework**.
+The dashboard opened by **Detail** shows:
 
-***
+* the **Campaign tests** list, which you filter by **Status**;
+* a panel with the owner and the **Deadline** of the campaign, the **Validated tests** progress and the **Tests**, **Users** and **Frameworks** indicators.
 
-## Validating tests
+## Validate tests
 
-Each test has a clear lifecycle:
+To validate a test:
 
-* consulting the **Test procedure**,
-* adding or updating the evidence,
-* validating the test with **Validate test**.
+1. Read the **Test procedure**.
+2. Add or update the evidence.
+3. Click **Validate test**.
 
-The result of a test is **Pass**, **Fail**, **Missing Evidence** or **Expired Evidence**. For a manual test, **Validate test** sets it to **Done**; **Invalidate test** cancels the validation. Once validated, the test automatically contributes to improving the status of the associated control and to the project's overall indicators.
+The result of a test is **Pass**, **Fail**, **Missing Evidence** or **Expired Evidence**. For a manual test, **Validate test** sets it to **Done**; **Invalidate test** cancels the validation. Once validated, the test contributes to improving the status of the associated control and to the overall indicators of the project.
 
-The invitation sends the user to a personalized tracking dashboard in which they can fill in the evidence for the tests they own. This workspace is also available from **My tests** (see [Projects](README.md)). When a user has completed all their tests, Dastra shows a congratulation message with the **View My Tasks** button.
+The invitation sends the user to a personalized tracking dashboard in which they fill in the evidence for the tests they own. This dashboard is also available from **My tests** (see [Projects](README.md)). When a user has completed all their tests, Dastra shows a congratulation message with the **View My Tasks** button.
 
-<figure><img src="../../../.gitbook/assets/image-469.png" alt="Tracking dashboard of a test owner with the tests to fill in"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image-469.png" alt="Tracking dashboard of a test owner with the tests to fill in" width="661"><figcaption></figcaption></figure>
 
-***
+## Export the statement of applicability (SOA)
 
-## Statement of applicability (SOA) export
-
-The **Statement of Applicability** (SOA) is the reference document that gathers all the controls of a framework of the project. It is used for certification audits, for example ISO 27001, and to demonstrate the coverage of requirements to your management or auditors.
+The statement of applicability (SOA) is the reference document that gathers all the controls of a framework of the project. It is used for certification audits, for example ISO 27001, and to demonstrate the coverage of requirements to your management or auditors.
 
 The export is done per framework, as an XLSX file:
 
+{% columns %}
+{% column %}
 1. Open the compliance project.
 2. On the **Overview**, click the **⋯** menu of the framework card, or open the **Requirements** tab and use the **⋯** menu of the framework.
 3. Click **Export statement of applicability**.
 
 Export access to operational compliance is required.
+{% endcolumn %}
 
-<figure><img src="../../../.gitbook/assets/compliance-monitoring-soa-export-1.png" alt="Framework card menu with the Export statement of applicability action"><figcaption></figcaption></figure>
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-monitoring-1.png" alt="Framework card menu with the Export statement of applicability action" width="376"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 The file contains one row per control, with the following columns:
 
@@ -171,19 +156,8 @@ The file contains one row per control, with the following columns:
 | `Label` | Name of the control. |
 | `Description` | Description of the control, without formatting. |
 | `Applicable` | Applicability: a control whose status is **Excluded** is not applicable. |
-| `Justification` | Exclusion justification entered on the control (see [Control status and exclusion](implement.md)). |
-| `ImplementationStatus` | Status of the control: **Draft**, **Implemented** or **Excluded**. |
+| `Justification` | Exclusion justification entered on the control (see [Control status and exclusion](implement.md#control-status-and-exclusion)). |
+| `ImplementationStatus` | Status of the control: **Not implemented**, **Implemented** or **Excluded**. |
 | `Evidence` | References to the evidence collected on the tests of the control. |
 | `Auditor` | Owner of the control. |
 | `RequirementNodes` | Requirements covered by the control. |
-
-***
-
-## Expected result of the monitoring phase
-
-At the end of this phase, the project has:
-
-* **collected and traced evidence**,
-* **regularly executed and updated tests**,
-* a **reliable and measurable view of the actual compliance**,
-* a solid base for preparing the **internal audit** and **certification** phases.
