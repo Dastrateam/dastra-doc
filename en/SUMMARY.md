@@ -152,6 +152,7 @@
     * [Questionnaires](features/trust-center/configuration/questionnaires.md)
     * [Data subject requests](features/trust-center/configuration/data-subject-requests.md)
     * [Record of processing activities](features/trust-center/configuration/ropa.md)
+    * [Subprocessors](features/trust-center/configuration/subprocessors.md)
     * [Attachments](features/trust-center/configuration/attachments.md)
     * [Organizational chart](features/trust-center/configuration/org-chart.md)
     * [Contacts](features/trust-center/configuration/contacts.md)

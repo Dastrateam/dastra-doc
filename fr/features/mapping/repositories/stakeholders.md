@@ -32,6 +32,7 @@ Ouvrez **Inventaire** > **Référentiels** > **Acteurs**. Vous pouvez :
 | | **Propriétaire de l'acteur** | L'utilisateur responsable de l'acteur. |
 | | **Description**, **Url du site web** | Une description libre et l'adresse du site web. |
 | | **Numéro d'identification d'entreprise** | Personne morale uniquement. Lorsque l'intégration SIRET est activée, vous pouvez rechercher dans la base SIRET et l'adresse est renseignée pour vous. |
+| | **Url de la politique de confidentialité** | Nouveau en 3.0.1 : l'adresse web de la politique de confidentialité de l'acteur, de 255 caractères au plus. Le champ est aussi dans l'import et l'export, et la colonne du même nom est disponible dans **Personnaliser les colonnes**. Le portail la présente comme lien dans l'onglet des [sous-traitants](../../trust-center/configuration/subprocessors.md) d'un Trust Center. |
 | | **Adresse postale** | **Pays**, **Adresse postale**, **Ville**, **Code postal** et **Région**. |
 | | **Coordonnées du contact** | **Nom du contact**, **Intitulé de poste du contact**, **Email du contact** et **Téléphone du contact**. |
 | **Sous-traitants ultérieurs** | | Les sous-traitants ultérieurs de l'acteur, souvent cités dans le DPA. Sélectionnez-les dans la liste ou créez-les, puis renseignez pour chacun le **Pays de localisation des données** et une description. Vous cartographiez ainsi toute la chaîne de sous-traitance. |
@@ -64,6 +65,7 @@ Depuis une sélection, les actions groupées comprennent **Lier aux traitements 
 
 * Dans un traitement, un acteur peut être responsable de traitement, responsable conjoint, sous-traitant ou autre destinataire. Voir [Parties prenantes](../../ropa/activity/stakeholders.md) et [Destinataires](../../ropa/activity/recipients/README.md) du traitement.
 * Comme **Editeur** d'un actif. Voir [Actifs](assets.md).
+* Comme sous-traitant affiché dans un Trust Center. Voir [Sous-traitants](../../trust-center/configuration/subprocessors.md).
 * Dans les contrats, les violations de données, les risques et les questionnaires.
 
 {% hint style="warning" %}

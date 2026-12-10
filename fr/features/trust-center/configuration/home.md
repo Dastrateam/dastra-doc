@@ -35,6 +35,7 @@ Dans **Choisissez les fonctionnalités à afficher dans votre Trust Center**, co
 * **Organigramme** : voir [Organigramme](org-chart.md).
 * **Contacts** : voir [Contacts](contacts.md).
 * **Affichage du projet de conformité** : voir [Affichage du projet de conformité](README.md#affichage-du-projet-de-conformite).
+* **Sous-traitants** : voir [Sous-traitants](subprocessors.md).
 
 Les fonctionnalités qui demandent un paramétrage débloquent une section sur la page d'édition. Pour les autres, la case suffit.
 
