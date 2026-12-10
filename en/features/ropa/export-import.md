@@ -10,7 +10,7 @@ To export the entire record, open the record of processing activities, click the
 
 <figure><img src="../../.gitbook/assets/ropa-export-import-1.png" alt="Create data processing menu with the Export entry"><figcaption><p>Record drop-down menu with the export feature</p></figcaption></figure>
 
-In the window that opens, **Choose an export format**: PDF, Word, HTML, CSV, Excel, JSON or Markdown. For PDF, Word and HTML, also **Choose an export type** (**Complete**, **Article 30 GDPR**, **Standard information notice** or **Data retention policy**). Then click **Download file**. Your record is exported.
+In the window that opens, **Choose an export format**: PDF, Word, HTML, CSV, Excel, JSON or Markdown. For PDF, Word and HTML, also **Choose an export type** (**Complete**, **Article 30 GDPR**, **Privacy information statements** or **Data retention policy**). Then click **Download file**. Your record is exported.
 
 Depending on the format, additional options are available, for example:
 
@@ -23,6 +23,10 @@ Depending on the format, additional options are available, for example:
 PDF, Word and HTML exports include up to 500 processing activities, and CSV, Excel, JSON and Markdown exports up to 10,000. A warning appears in the window if your selection is larger.
 
 For a large record, the JSON export is prepared in the background: you can keep working, a notification keeps you informed of its progress and the file downloads as soon as it is ready.
+
+{% hint style="info" %}
+You can also export only one or several processing activities of the record, instead of the whole record. To do this, tick the boxes on the left of the processing activities concerned, then click **Select a batch action** and **Export**. To export a single processing activity, you can also use **Export** in the menu at the end of its row.
+{% endhint %}
 
 ### Article 30 GDPR format
 
@@ -38,9 +42,22 @@ The Article 30 GDPR format corresponds to what the GDPR requires: the export onl
 
 The complete format is the native Dastra format: you export all the fields that make up the processing activity. In the PDF, Word and HTML exports, the data subject rights section lists only the rights that are filled in the processing activity. When none is filled in, the section is left out.
 
-{% hint style="info" %}
-You can also export only one or several processing activities of the record, instead of the whole record. To do this, tick the boxes on the left of the processing activities concerned, then click **Select a batch action** and **Export**. To export a single processing activity, you can also use **Export** in the menu at the end of its row.
-{% endhint %}
+### Privacy information statements format
+
+The privacy information statements are the information to bring to the attention of data subjects when their data is collected, for example below a collection form. You can also include them in your privacy policy.
+
+For each processing activity, the export contains the following sections, in this order:
+
+* the identity of the data controller;
+* the purposes, with their lawful basis;
+* the data processed, in lists by dataset;
+* the retention periods, in a table;
+* the recipients, in a table;
+* the transfers outside the EU, in a table;
+* the security measures;
+* the rights of the data subjects, with the contact details of the DPO and the right to lodge a complaint with the supervisory authority.
+
+The other sections are left out when the processing activity does not fill them in. If no right is filled in, the export lists the rights of access, rectification, erasure and restriction. The notice drafted by the AI assistant follows the same structure: see [Draft a privacy notice with AI](activity/documents.md#draft-a-privacy-notice-with-ai).
 
 ## Record import
 

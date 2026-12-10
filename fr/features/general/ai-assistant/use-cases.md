@@ -39,9 +39,9 @@ Générez rapidement un traitement de données au format attendu par Dastra à p
 {% columns %}
 {% column %}
 1. Rendez-vous dans la page de modification d'un traitement
-2. Dans la section **11. Documentation**, cliquez sur **Générer notice d'information**
-3. Choisissez le format souhaité (vous pouvez personnaliser les instructions en sélectionnant **Personnalisée**) et la **Langue de la notice** ; la langue de l'interface est proposée par défaut
-4. Cliquez sur **Générer** : l'aperçu permet de copier le texte de chaque onglet, ou de cliquer sur **Exporter** pour obtenir un fichier PDF, Word, HTML ou Markdown
+2. Dans la section **11. Documentation**, cliquez sur **Rédiger une notice d'information avec l'IA**
+3. Choisissez la **Longueur**, le **Niveau de langage**, le **Public cible** et la **Langue de la notice** ; la langue de l'interface est proposée par défaut. Ajoutez au besoin des **Précisions (facultatif)**. Les options sont décrites dans [Rédiger une notice d'information avec l'IA](../../ropa/activity/documents.md#rediger-une-notice-dinformation-avec-lia)
+4. Cliquez sur **Générer** : l'aperçu permet de copier le texte de chaque onglet (**Html**, **Texte brut**, **Markdown**), ou de cliquer sur **Exporter** pour obtenir un fichier PDF, Word, HTML ou Markdown
 5. Dans la fenêtre **Exporter la notice d'information**, l'option **Ajouter ce fichier aux pièces jointes du traitement**, activée par défaut, ajoute le fichier exporté aux pièces jointes du traitement ; chaque export crée une nouvelle pièce jointe
 {% endcolumn %}
 
