@@ -48,14 +48,20 @@ Les premières lignes du tableau des parties prenantes sont héritées de l'enti
 
 Pour les modifier, modifiez l'entité dans la gestion des unités organisationnelles.
 
+Les boutons en forme d'enveloppe, sous la liste des utilisateurs et sous celle des parties prenantes, ouvrent la fenêtre **Envoyer un e-mail** pour écrire à ces personnes. L'enveloppe des parties prenantes inclut aussi les lignes héritées : le délégué à la protection des données, le représentant et l'entité (par son responsable). Voir [Envoyer un e-mail aux clients](../processor.md#envoyer-un-e-mail-aux-clients), qui décrit la fenêtre.
+
 ## Ajouter une partie prenante spécifique
 
 1. Dans la section **Parties prenantes**, cliquez sur **Ajouter partie prenante spécifique**.
-2. Dans **Choisir un acteur**, recherchez la partie prenante dans l'annuaire, ou cliquez sur **Créer acteur** pour en ajouter une nouvelle.
-3. Dans **Choisir un intitulé**, sélectionnez le rôle de cette partie prenante : **Responsable conjoint**, **Représentant du responsable du traitement**, **Chargé de la mise en oeuvre du traitement**, **Responsable de Traitement Opérationnel** ou **Autre**. Si vous choisissez **Autre**, saisissez le rôle dans **Intitulé du poste**.
-4. Cliquez sur **Ajouter**.
+2. Dans **Choisir un acteur**, recherchez un ou plusieurs acteurs dans l'annuaire, ou cliquez sur **Créer acteur** pour en ajouter un nouveau.
+3. Dans **Choisir un intitulé**, sélectionnez le rôle de ces parties prenantes : **Responsable conjoint**, **Représentant du responsable du traitement**, **Chargé de la mise en oeuvre du traitement**, **Responsable de Traitement Opérationnel** ou **Autre**. Si vous choisissez **Autre**, saisissez le rôle dans **Intitulé du poste**.
+4. Cliquez sur **Ajouter**. Si vous avez sélectionné plusieurs acteurs, le bouton indique leur nombre : **Ajouter (n)**.
+
+Chaque acteur sélectionné devient une partie prenante, toutes avec le même intitulé. Vous ajoutez ainsi en une fois plusieurs **Responsable conjoint**, par exemple. Un acteur déjà lié au traitement avec le même intitulé n'est pas ajouté une seconde fois. Avec **Autre**, l'intitulé du poste doit aussi être identique.
 
 <figure><img src="../../../.gitbook/assets/ropa-stakeholders-1.png" alt="Liste Choisir un intitulé ouverte dans la fenêtre Ajouter partie prenante spécifique"><figcaption><p>Intitulés disponibles pour une partie prenante spécifique</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/ropa-stakeholders-3.png" alt="Fenêtre Ajouter partie prenante spécifique avec deux acteurs sélectionnés et le bouton Ajouter (2)" width="1000"><figcaption><p>Ajout de plusieurs acteurs en une fois avec le même intitulé</p></figcaption></figure>
 
 ## Ajouter un responsable conjoint (coresponsable de traitement)
 
