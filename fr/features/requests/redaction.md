@@ -47,6 +47,8 @@ Quand la demande contient plusieurs fichiers PDF, PNG ou JPEG, l'éditeur affich
 
 Si le document ouvert porte des occultations non enregistrées, Dastra demande de confirmer avec le message « Vos occultations sur ce document n'ont pas été enregistrées et seront perdues. Ouvrir l'autre document quand même ? ». Chaque document s'ouvre sans occultation, avec un volet **Occultation automatique par IA** revenu à son état de départ.
 
+<figure><img src="../../.gitbook/assets/requests-redaction-5.png" alt="La barre d'outils de l'éditeur avec les boutons Document précédent et Document suivant et la liste Document à occulter ouverte, qui numérote trois documents" width="500"><figcaption><p>Les contrôles pour changer de document</p></figcaption></figure>
+
 ***
 
 ## Occulter avec l'IA
@@ -68,7 +70,7 @@ Le volet reste ouvert à côté du document : vous pouvez changer de page, zoome
 
 Cliquez ensuite sur **Caviarder auto.**, en bas du volet. Le volet reste ouvert pendant l'analyse, et ses champs sont inactifs jusqu'à la fin. Une notification annonce le nombre de zones proposées, par exemple « 3 zones d'occultation proposées. Vérifiez-les avant d'enregistrer. » Si l'IA ne trouve aucune donnée de tiers supplémentaire, elle l'indique aussi. Le bouton **Caviarder auto.** n'apparaît que si l'occultation par IA est incluse dans votre offre.
 
-<figure><img src="../../.gitbook/assets/requests-redaction-2.png" alt="Les réglages de l'occultation automatique par IA : exclusion des informations de la personne concernée, instruction personnalisée et expressions supplémentaires"><figcaption><p>Les réglages de l'occultation automatique par IA</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/requests-redaction-2.png" alt="L'éditeur Occultation de fichier avec le volet Occultation automatique par IA ouvert à droite du document : règles de caviardage retenues, instruction personnalisée et expression propres à cette occultation"><figcaption><p>Le volet Occultation automatique par IA, à côté du document</p></figcaption></figure>
 
 Les zones proposées s'ajoutent à celles déjà présentes sur le document : supprimez celles qui sont détectées à tort et ajoutez celles que l'IA a manquées. Pour ajuster une consigne, modifiez le volet puis cliquez de nouveau sur **Caviarder auto.** : les nouvelles zones s'ajoutent aux précédentes. Pour repartir d'un document vierge avant un nouvel essai, cliquez d'abord sur **Effacer toutes les occultations**.
 

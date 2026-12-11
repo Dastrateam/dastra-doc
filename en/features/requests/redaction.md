@@ -47,6 +47,8 @@ When the request holds several PDF, PNG or JPEG files, the editor shows the **Pr
 
 If the open document has unsaved redactions, Dastra asks you to confirm with the message "Your redactions on this document have not been saved and will be lost. Open the other document anyway?". Each document opens without redactions, with an **Auto-redact with AI** panel back to its starting state.
 
+<figure><img src="../../.gitbook/assets/requests-redaction-5.png" alt="The editor toolbar with the Previous document and Next document buttons and the Document to redact list open, numbering three documents" width="500"><figcaption><p>The controls to switch document</p></figcaption></figure>
+
 ***
 
 ## Redact with AI
@@ -68,7 +70,7 @@ The panel stays open next to the document: you can change page, zoom, and draw o
 
 Then click **Auto-redact with AI** at the bottom of the panel. The panel stays open during the analysis, and its fields are inactive until it ends. A notification gives the number of proposed areas, for example "3 redaction zones proposed. Review them before saving." If the AI finds no more third-party data, it says so too. The **Auto-redact with AI** button only appears if AI redaction is included in your plan.
 
-<figure><img src="../../.gitbook/assets/requests-redaction-2.png" alt="The AI auto-redaction settings: exclude the data subject's own information, custom instruction and additional phrases"><figcaption><p>The AI auto-redaction settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/requests-redaction-2.png" alt="The File redaction editor with the Auto-redact with AI panel open to the right of the document: retained redaction rules, and the custom instruction and phrase for this redaction only"><figcaption><p>The Auto-redact with AI panel, next to the document</p></figcaption></figure>
 
 The proposed areas are added to the ones already on the document: remove the ones detected by mistake and add the ones the AI missed. To adjust an instruction, edit the panel and click **Auto-redact with AI** again: the new areas are added to the previous ones. To start again from a blank document before a new attempt, click **Clear all redactions** first.
 
