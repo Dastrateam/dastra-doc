@@ -132,6 +132,6 @@ Choose **Link controls**, select one or more controls already in the library and
 {% endcolumn %}
 
 {% column %}
-Choose **Create or link with AI**. From the content of the requirement, the context of the framework and the controls of the library, the assistant spots the relevant existing controls and offers to create the missing ones. A control created this way takes its description, its link to the requirement and the associated tests.
+Choose **Create or link with AI**. From the content of the requirement, the context of the framework and the controls of the library, the assistant spots the relevant existing controls and offers to create the missing ones. A control created this way takes its description, its link to the requirement and the associated tests. The option requires the AI subscription for the Compliance module and write access to the library, and each call uses 1 AI credit.
 {% endcolumn %}
 {% endcolumns %}

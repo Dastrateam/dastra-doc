@@ -152,10 +152,10 @@ The tooltip of the **AI Appreciation** column header recalls this method.
 
 ### Activation and settings
 
-The feature is optional and disabled by default. To enable it, open **Workspace settings** > **Compliance** and turn on the **AI evidence auto-scan** option.
+The feature depends on the AI subscription for the Compliance module. It is enabled by default in workspaces created since version 2.0.3. In an older workspace, it stays off until an administrator turns it on: open **Workspace settings** > **Compliance** (the **Compliance settings** page) and turn on the **AI evidence auto-scan** option.
 
 {% hint style="info" %}
-As long as the feature is not enabled, no evidence data is sent to the AI model.
+As long as the option is not turned on, no evidence data is sent to the AI model.
 {% endhint %}
 
 To disable the analysis, click **I want to disable this analysis** in the tooltip of a result: the link leads to the compliance settings. The AI model used is configured according to your organization's choice, in the AI assistant settings (model family or Custom AI provider).

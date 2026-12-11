@@ -53,4 +53,8 @@ Le tableau de bord contient :
 * **Projets par statut** : la répartition des projets selon leur phase ;
 * **Conformité par périmètre** : le niveau de conformité de chaque périmètre.
 
+La **Conformité moyenne** est la moyenne des projets non archivés qui répondent aux filtres, chaque projet comptant autant. Dans un projet, une exigence conforme compte 1, une exigence partiellement conforme 0,5 et une exigence notée sa note divisée par l'échelle de sa méthode (une note de 3 sur 5 en CyFun compte 60 %). Le total est rapporté aux exigences applicables de tous les frameworks du projet : un framework pas encore audité fait donc baisser la conformité. Seul l'audit actif de chaque framework est pris en compte.
+
+La répartition entre **Conforme**, **Partiellement conforme**, **Non conforme** et **Non applicable** à côté de cet indicateur compte les audits qui utilisent les statuts de conformité. Dans un audit noté, seules les exigences non applicables y sont comptées : les exigences notées n'apparaissent dans aucun de ces compteurs.
+
 <figure><img src="../../.gitbook/assets/compliance-statistics-1.png" alt="Tableau de bord de conformité avec les indicateurs globaux, la progression des frameworks et la conformité par périmètre"><figcaption></figcaption></figure>

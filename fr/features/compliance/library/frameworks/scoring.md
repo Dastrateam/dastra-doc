@@ -93,4 +93,12 @@ Une nouvelle version reprend la méthode et les seuils de la version dont elle e
 
 ## Cas d'un modèle ou d'un fichier importé
 
-Un framework créé à partir d'un modèle Dastra ou importé depuis un fichier arrive avec sa méthode, ses seuils et ses mesures clés. L'onglet **Détails** du modèle les montre en lecture seule avant la création (voir [Import et modèles Dastra](import.md)). Avec **Importer une nouvelle version** ou une mise à jour depuis la source, la méthode et les seuils du fichier ou du modèle sont ignorés : la version garde ceux du framework.
+Un framework créé à partir d'un modèle Dastra ou importé depuis un fichier arrive avec sa méthode, ses seuils et ses mesures clés. L'onglet **Détails** du modèle les montre en lecture seule avant la création (voir [Import et modèles Dastra](import.md)). Un fichier JSON ou Excel exporté depuis Dastra porte la méthode, les seuils et les mesures clés.
+
+### Réimporter un fichier Excel
+
+Importez le fichier avec la même langue d'interface que celle de l'export, ou cochez les colonnes natives des deux côtés (voir [Import et modèles Dastra](import.md)). Sinon, les colonnes ne sont pas reconnues et l'import est refusé. Dans la même langue, un libellé de méthode modifié ou mal saisi est remplacé sans avertissement par **Statuts de conformité** : gardez le libellé exporté.
+
+### Importer une nouvelle version
+
+Avec **Importer une nouvelle version** (Excel ou JSON) ou une mise à jour depuis la source, la méthode et les seuils du fichier ou du modèle sont ignorés : la version garde ceux de la version précédente. Les mesures clés du fichier sont appliquées. Un fichier sans la colonne **Mesure clé** retire les mesures clés des exigences qu'il contient.

@@ -78,7 +78,7 @@ To get help from AI:
 3. Browse the **Existing tests** of the library, then the **New tests** the assistant offers to create.
 4. Select the ones you want and confirm.
 
-The option requires the AI feature of compliance: it is disabled without it.
+The option requires the AI subscription for the Compliance module and write access to the library. Each call uses 1 AI credit.
 {% endcolumn %}
 
 {% column %}

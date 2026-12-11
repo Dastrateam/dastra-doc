@@ -27,7 +27,7 @@ A Dastra template brings the structure of the chapters, the requirements, the li
 {% columns %}
 {% column %}
 1. Click **Create a framework**, then **Built-in template**.
-2. Search for a template by name. If needed, set the **Choose the library source** filter (**Dastra default library** by default; **Partner library** if your organization has one) and the language.
+2. Search for a template by name. If needed, set the **Choose the library source** filter (**Dastra default library** by default; **Partner library** if your organization has one) and the language. The list also offers the workspaces where you have a role, all of them for an owner, the current one included. A template from another workspace is loaded with your rights in that workspace.
 3. To examine a template before choosing it, open its details. The panel has the **Detail**, **Requirements**, **Controls**, **Risks** and **Threats** tabs. The **Detail** tab shows the scoring method read-only.
 4. Select the template. The window shows a **Preview**: a simulation that indicates, for each item, whether it will be created or updated. A control, test, risk or threat with the same reference already in your library is updated with the content of the template. Nothing is saved yet.
 5. Click **Create**. The framework is added to your library.

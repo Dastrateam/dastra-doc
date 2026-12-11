@@ -27,7 +27,7 @@ Un modèle Dastra apporte la structure des chapitres, les exigences, les contrô
 {% columns %}
 {% column %}
 1. Cliquez sur **Créer un framework**, puis sur **A partir d'un modèle**.
-2. Recherchez un modèle par son nom. Réglez si besoin la **Source de données de la bibliothèque** (par défaut **Modèles créés par Dastra** ; **Bibliothèque partenaire** si votre organisation en a une) et la langue.
+2. Recherchez un modèle par son nom. Réglez si besoin la **Source de données de la bibliothèque** (par défaut **Modèles créés par Dastra** ; **Bibliothèque partenaire** si votre organisation en a une) et la langue. La liste propose aussi les espaces de travail où vous avez un rôle, tous pour un propriétaire, y compris l'espace courant. Un modèle d'un autre espace se charge avec vos droits dans cet espace.
 3. Pour examiner un modèle avant de le choisir, ouvrez ses détails. Le panneau a les onglets **Détails**, **Exigences**, **Contrôles**, **Risques** et **Menaces**. L'onglet **Détails** affiche la méthode de notation en lecture seule.
 4. Sélectionnez le modèle. La fenêtre affiche un **Aperçu** : une simulation qui indique, pour chaque élément, s'il sera créé ou mis à jour. Un contrôle, un test, un risque ou une menace de même référence déjà présent dans votre bibliothèque est mis à jour avec le contenu du modèle. Rien n'est encore enregistré.
 5. Cliquez sur **Créer**. Le framework est ajouté à votre bibliothèque.

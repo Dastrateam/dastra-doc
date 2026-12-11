@@ -152,10 +152,10 @@ L'infobulle de l'en-tête de la colonne **Appréciation IA** rappelle cette mét
 
 ### Activation et paramétrage
 
-La fonctionnalité est optionnelle et désactivée par défaut. Pour l'activer, ouvrez **Réglages espace de travail** > **Conformité** et activez l'option **Analyse IA automatique des preuves**.
+La fonctionnalité dépend de l'abonnement IA du module Conformité. Elle est activée par défaut dans les espaces de travail créés depuis la version 2.0.3. Dans un espace plus ancien, elle reste désactivée jusqu'à ce qu'un administrateur l'active : ouvrez **Réglages espace de travail** > **Conformité** (page **Configuration de la conformité**) et activez l'option **Analyse IA automatique des preuves**.
 
 {% hint style="info" %}
-Tant que la fonctionnalité n'est pas activée, aucune donnée de preuve n'est envoyée au modèle d'IA.
+Tant que l'option n'est pas activée, aucune donnée de preuve n'est envoyée au modèle d'IA.
 {% endhint %}
 
 Pour désactiver l'analyse, cliquez sur **Je veux désactiver cette fonctionnalité** dans l'infobulle d'un résultat : le lien mène aux paramètres de conformité. Le modèle d'IA utilisé se configure selon le choix de votre organisation, dans les paramètres de l'assistant IA (famille de modèles ou Custom AI provider).

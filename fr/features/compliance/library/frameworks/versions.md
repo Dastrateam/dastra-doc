@@ -54,7 +54,7 @@ Le menu d'actions de chaque version propose, selon son statut :
 
 La version reprend la structure du framework (chapitres, exigences et contrôles liés) et est créée à l'état **brouillon**. Elle reprend aussi la [méthode de notation](scoring.md), ses seuils et les mesures clés de la version d'origine. Elle s'ouvre directement : cliquez sur **Modifier** pour faire évoluer ses chapitres et ses exigences (voir [Création de framework personnalisé](custom.md)).
 
-Le bouton **Importer une nouvelle version** de l'onglet **Versions** crée une version à partir d'un fichier JSON ou Excel. Contrairement à une version créée avec **Créer une nouvelle version**, elle est créée **publiée** et devient la version actuelle, comme lors d'une mise à jour depuis le référentiel source. La méthode de notation et les seuils du fichier sont ignorés : la version garde ceux du framework, et chaque exigence du fichier prend sa propriété de mesure clé. Le bouton demande le droit d'import sur la bibliothèque.
+Le bouton **Importer une nouvelle version** de l'onglet **Versions** crée une version à partir d'un fichier JSON ou Excel. Contrairement à une version créée avec **Créer une nouvelle version**, elle est créée **publiée** et devient la version actuelle, comme lors d'une mise à jour depuis le référentiel source. La méthode de notation et les seuils du fichier sont ignorés : la version garde ceux de la version précédente. Les mesures clés du fichier sont appliquées, et un fichier sans la colonne **Mesure clé** retire celles des exigences qu'il contient. Le bouton demande le droit d'import sur la bibliothèque.
 
 La note de version reste modifiable à tout moment depuis le menu d'actions de la version (**Modifier la note de version**).
 

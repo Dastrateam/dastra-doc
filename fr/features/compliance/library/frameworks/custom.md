@@ -133,6 +133,6 @@ Choisissez **Associer des contrôles**, sélectionnez un ou plusieurs contrôles
 {% endcolumn %}
 
 {% column %}
-Choisissez **Créer ou associer avec IA**. À partir du contenu de l'exigence, du contexte du framework et des contrôles de la bibliothèque, l'assistant repère les contrôles existants pertinents et propose de créer ceux qui manquent. Un contrôle créé de cette façon reprend sa description, son rattachement à l'exigence et les tests associés.
+Choisissez **Créer ou associer avec IA**. À partir du contenu de l'exigence, du contexte du framework et des contrôles de la bibliothèque, l'assistant repère les contrôles existants pertinents et propose de créer ceux qui manquent. Un contrôle créé de cette façon reprend sa description, son rattachement à l'exigence et les tests associés. L'option demande l'abonnement IA du module Conformité et le droit d'écriture sur la bibliothèque, et chaque appel consomme 1 crédit IA.
 {% endcolumn %}
 {% endcolumns %}

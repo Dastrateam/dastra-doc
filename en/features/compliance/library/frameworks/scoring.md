@@ -93,4 +93,12 @@ A new version keeps the method and the thresholds of the version it comes from. 
 
 ## Template or imported file
 
-A framework created from a Dastra template or imported from a file arrives with its method, thresholds and key measures. The **Detail** tab of the template shows them read-only before creation (see [Dastra import and templates](import.md)). With **Import a new version** or an update from the source, the method and the thresholds of the file or template are ignored: the version keeps those of the framework.
+A framework created from a Dastra template or imported from a file arrives with its method, thresholds and key measures. The **Detail** tab of the template shows them read-only before creation (see [Dastra import and templates](import.md)). A JSON or Excel file exported from Dastra carries the method, the thresholds and the key measures.
+
+### Re-import an Excel file
+
+Import the file with the same interface language as the export, or tick the native columns on both sides (see [Dastra import and templates](import.md)). Otherwise the columns are not recognized and the import is refused. In the same language, a method label that is changed or mistyped is replaced without warning by **Compliance statuses**: keep the exported label.
+
+### Import a new version
+
+With **Import a new version** (Excel or JSON) or an update from the source, the method and the thresholds of the file or template are ignored: the version keeps those of the previous version. The key measures of the file are applied. A file without the **Key measure** column removes the key measures of the requirements it contains.

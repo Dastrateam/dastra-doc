@@ -53,4 +53,8 @@ The dashboard contains:
 * **Projects by Status**: the distribution of projects by phase;
 * **Compliance by Scope**: the compliance level of each scope.
 
+**Average Readiness** is the average of the projects that are not archived and match the filters, each project counting equally. In a project, a compliant requirement counts 1, a partially compliant requirement 0.5 and a scored requirement its score divided by the scale of its method (a 3 out of 5 in CyFun counts 60%). The total is divided by the applicable requirements of all the frameworks of the project, so a framework that has not been audited yet lowers the figure. Only the active audit of each framework is taken into account.
+
+The breakdown between **Compliant**, **Partially Compliant**, **Not Compliant** and **Not Applicable** next to this indicator counts the audits that use compliance statuses. In a scored audit, only the not applicable requirements are counted there: scored requirements appear in none of these counters.
+
 <figure><img src="../../.gitbook/assets/compliance-statistics-1.png" alt="Compliance dashboard with the global indicators, the framework progression and the compliance by scope"><figcaption></figcaption></figure>

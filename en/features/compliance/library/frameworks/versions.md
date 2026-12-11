@@ -53,7 +53,7 @@ Depending on its status, the actions menu of each version offers:
 
 The version copies the framework structure (chapters, requirements and linked controls) and is created as a **draft**. It also keeps the [scoring method](scoring.md), its thresholds and the key measures of the original version. It opens directly: click **Edit** to evolve its chapters and requirements (see [Create a custom framework](custom.md)).
 
-The **Import a new version** button in the **Versions** tab creates a version from a JSON or Excel file. Unlike a version created with **Create a new version**, it is created **published** and becomes the current version, as with an update from the source template. The scoring method and thresholds of the file are ignored: the version keeps those of the framework, and each requirement of the file takes its key measure property. The button requires the import right on the library.
+The **Import a new version** button in the **Versions** tab creates a version from a JSON or Excel file. Unlike a version created with **Create a new version**, it is created **published** and becomes the current version, as with an update from the source template. The scoring method and thresholds of the file are ignored: the version keeps those of the previous version. The key measures of the file are applied, and a file without the **Key measure** column removes those of the requirements it contains. The button requires the import right on the library.
 
 The version note can be changed at any time from the version's actions menu (**Edit version note**).
 

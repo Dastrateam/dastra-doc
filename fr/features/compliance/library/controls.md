@@ -78,7 +78,7 @@ Pour être aidé par l'IA :
 3. Parcourez les **Tests existants** de la bibliothèque, puis les **Nouveaux tests** que l'assistant propose de créer.
 4. Sélectionnez ceux que vous voulez et validez.
 
-L'option demande la fonctionnalité IA de la conformité : elle est désactivée sans elle.
+L'option demande l'abonnement IA du module Conformité et le droit d'écriture sur la bibliothèque. Chaque appel consomme 1 crédit IA.
 {% endcolumn %}
 
 {% column %}
