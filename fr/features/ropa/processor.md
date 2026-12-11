@@ -99,7 +99,7 @@ Les raisons possibles sont :
 
 Une barre de progression (**E-mails envoyés : x/y**) suit l'envoi. À la fin, la fenêtre indique le nombre d'e-mails envoyés et en échec ; cliquez sur **Fermer**. Si vous fermez la fenêtre avant l'envoi, votre message est conservé tant que le traitement reste ouvert.
 
-Un e-mail est envoyé à 100 destinataires au plus, et vous ne pouvez lancer un nouvel envoi qu'une fois le précédent terminé. Des limites quotidiennes s'appliquent par utilisateur et par organisation : si vous les atteignez, Dastra vous invite à réessayer plus tard.
+Un e-mail est envoyé à 100 destinataires au plus, et vous ne pouvez lancer un nouvel envoi qu'une fois le précédent terminé. Sur 24 heures glissantes, un utilisateur peut écrire à 300 destinataires au plus et une organisation à 1 000. Si vous atteignez une limite, Dastra refuse l'envoi et vous invite à réessayer plus tard.
 
 Chaque envoi est consigné dans l'**Historique d'activités** du traitement : l'auteur, l'objet, le nombre de destinataires et le nombre d'envois réussis et en échec. Les adresses et le texte du message n'y figurent pas.
 

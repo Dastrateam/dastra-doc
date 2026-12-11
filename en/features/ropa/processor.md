@@ -99,7 +99,7 @@ The possible reasons are:
 
 A progress bar (**Emails sent: x/y**) shows the progress. At the end, the window shows how many emails were sent and how many failed; click **Close**. If you close the window before sending, your message is kept as long as the processing activity stays open.
 
-An email goes to 100 recipients at most, and you can start a new email only once your previous one has been sent. Daily limits apply per user and per organization: if you reach them, Dastra asks you to try again later.
+An email goes to 100 recipients at most, and you can start a new email only once your previous one has been sent. Over a rolling 24 hours, a user can email 300 recipients at most and an organization 1,000. If you reach a limit, Dastra refuses the sending and asks you to try again later.
 
 Each email sent from the processing activity is recorded in its **Activity history**: the author, the subject, the number of recipients, and the number of emails sent and failed. The addresses and the text of the message are not kept there.
 
