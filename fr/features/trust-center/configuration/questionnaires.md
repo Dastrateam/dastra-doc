@@ -45,7 +45,7 @@ Pour mettre un questionnaire en avant, cliquez sur son icône d'épingle. Les qu
 
 ## Impact du choix de l'unité organisationnelle sur les réponses
 
-Les visiteurs de votre Trust Center peuvent répondre à tous les questionnaires mis à leur disposition. Les réponses sont enregistrées dans le module Questionnaires et associées à l'unité organisationnelle du Trust Center (voir [Page d'accueil et configuration générale](home.md)).
+Les visiteurs de votre Trust Center peuvent répondre à tous les questionnaires mis à leur disposition. Les réponses sont enregistrées dans le module Questionnaires et associées à l'unité organisationnelle du Trust Center (voir [Page d'accueil et configuration générale](home.md)). Comme avec un lien de partage, chaque visiteur indique l'organisation pour laquelle il répond, et la réponse est nommée d'après cette organisation, suivie de son nom (voir [Ce que voit le répondant](../../questionnaires/schedule.md#ce-que-voit-le-repondant)).
 
 {% hint style="info" %}
 Pour fonctionner dans un Trust Center, un questionnaire doit avoir le partage par lien activé. Si ce n'est pas le cas, le partage par lien est activé automatiquement lorsque vous ajoutez le questionnaire. Il ne peut plus être désactivé tant que le questionnaire figure dans un Trust Center.

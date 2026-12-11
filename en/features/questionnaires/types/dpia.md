@@ -63,7 +63,7 @@ The PIA (CNIL) template is structured around three main parts:
 3. **Risks related to data security**: evaluate risks across four threat categories: security measures implemented, illegitimate access to data, unwanted modification of data, and disappearance of data
 
 {% hint style="info" %}
-The PIA (CNIL) questionnaire offers two response modes. The difference between the two modes is solely about the visibility of additional fields per question: in expert mode, the **Justification of the answer**, **Attachments** and **Annotations** fields are displayed for each question. In simple mode, these fields are hidden. You can switch between modes at any time.
+The questions of the PIA (CNIL) questionnaire are always displayed in simple mode. Under each question, buttons expand the **Justification of the answer**, **Attachments** and **Annotations** fields (annotations are for internal users). The justification is expanded by default when it is required or already filled in.
 {% endhint %}
 
 ## Linking a PIA to a processing activity

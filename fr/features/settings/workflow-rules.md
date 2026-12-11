@@ -122,6 +122,19 @@ L'action **Déplacer dans la corbeille** est disponible pour les demandes et pou
 Exemple : envoyer une notification à plusieurs personnes lors de la création d'une tâche. Pour cela, choisissez le type d'objet **Tâche** et, selon les conditions de la tâche (par exemple l'ajout d'un tag), ajoutez une action **Envoyer une notification**.
 {% endhint %}
 
+### Planifier une réponse à un questionnaire
+
+L'action **Planifier une réponse à un questionnaire** crée un questionnaire à partir d'un modèle lorsque la règle se déclenche. Vous y renseignez le **Modèle de questionnaire**, le **Libellé du questionnaire**, l'**Unité organisationnelle** (pour les règles portant sur un objet des référentiels), les répondants, les approbateurs, l'échéance et, si besoin, la notification automatique avec son message d'invitation.
+
+L'interrupteur **Désactiver l'étape d'approbation**, placé sous le **Libellé du questionnaire**, reprend l'option de la planification manuelle (voir [Planifier un questionnaire](../questionnaires/schedule.md)). Il est désactivé par défaut, y compris pour les actions déjà enregistrées.
+
+* **Interrupteur activé** : le questionnaire créé par la règle est publié dès que tous les répondants requis l'ont finalisé, sans passer par l'état **En attente de validation**, et les approbateurs ne reçoivent aucune demande de revue.
+* **Interrupteur désactivé** : le questionnaire suit le parcours habituel décrit dans [Valider un questionnaire](../questionnaires/validate.md).
+
+L'option est propre à chaque action : une règle qui contient deux actions de ce type peut l'activer sur l'une seulement. Le choix d'au moins un approbateur reste obligatoire dans les deux cas, et les approbateurs désignés restent responsables du questionnaire. L'option des questionnaires déjà planifiés se modifie depuis leur planification, dans le module Questionnaires.
+
+<figure><img src="../../.gitbook/assets/workflow-rules-plan-questionnaire-1.png" alt="Action Planifier une réponse à un questionnaire avec l'interrupteur Désactiver l'étape d'approbation" width="600"><figcaption><p>L'interrupteur Désactiver l'étape d'approbation dans l'action de planification</p></figcaption></figure>
+
 ### Unité organisationnelle d'une tâche créée
 
 L'action **Ajouter une tâche** comporte un champ **Unité organisationnelle** qui détermine l'unité de rattachement de la tâche créée :

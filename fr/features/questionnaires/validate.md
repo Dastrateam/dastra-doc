@@ -32,13 +32,25 @@ Les validateurs sont définis à la planification du questionnaire (voir [Planif
 
 Les approbateurs proposés par défaut se définissent dans la configuration du modèle, avec le champ **Responsables du questionnaire** (voir [Créer un modèle de questionnaire](templates/README.md)). Seuls les approbateurs de la réponse peuvent approuver, valider, demander une révision ou annuler la réponse.
 
-{% hint style="success" %}
-Vous pouvez désactiver entièrement cette étape à la planification avec l’option **Désactiver l’étape d’approbation**. La réponse est alors publiée directement dès la finalisation par les répondants.
+{% hint style="info" %}
+Vous pouvez désactiver cette étape à la planification avec l’option **Désactiver l’étape d’approbation**, dans la fenêtre de planification comme dans l’action **Planifier une réponse à un questionnaire** d’une [règle de workflow](../settings/workflow-rules.md). La réponse est alors publiée directement dès la finalisation par les répondants, et les approbateurs ne reçoivent aucune demande de revue. Il faut tout de même désigner au moins un approbateur : il reste responsable du questionnaire.
 {% endhint %}
 
 ## L’écran de revue
 
-Depuis la réponse, cliquez sur **« Revoir et valider le questionnaire »**. L’écran de revue reprend la structure du questionnaire : navigation par sections à gauche, questions et réponses au centre, actions de validation à droite.
+Depuis la réponse, cliquez sur **Revoir et valider le questionnaire**. L’écran de revue reprend la mise en page de la page de réponse (voir [Parcourir le questionnaire](README.md#parcourir-le-questionnaire)) : colonne des sections à gauche des questions sur un portable ou un grand écran, sélecteur de section sur une tablette ou un smartphone, et barre de navigation flottante en bas des questions. La barre d’outils reste visible en haut de la page et regroupe les décisions du validateur. Le bouton **Détails** ouvre le panneau **Détails du questionnaire**, qui présente l’état des approbations puis les informations de la réponse.
+
+### Les décisions du validateur
+
+Le validateur dispose de trois décisions :
+
+* **Approuver le questionnaire**, qui devient **Valider le questionnaire** une fois que vous avez approuvé ;
+* **Demander révision**, qui devient **Révoquer mon approbation** une fois que vous avez approuvé ;
+* **Annuler le questionnaire**.
+
+Sur un grand écran, les trois décisions s’affichent côte à côte dans la barre d’outils. Sur un écran plus étroit, la décision principale est un bouton divisé dont le menu propose les deux autres. Sur un smartphone, ce bouton se trouve dans la barre flottante, à côté de **Retour** et **Suivant**, avec les libellés courts **Approuver** et **Valider**.
+
+Les décisions sont désactivées tant que la réponse n’est pas en attente de validation. La décision principale reste désactivée tant qu’une réponse est refusée ou en attente de correction, quelle que soit sa section : un message d’avertissement en tête de chaque section en donne la raison et vous invite à demander une révision. Une fois que vous avez approuvé, **Valider le questionnaire** affiche un cadenas tant que tous les validateurs requis n’ont pas approuvé ; l’info-bulle indique « Tous les validateurs requis n’ont pas encore approuvé ».
 
 ### Qualifier chaque réponse
 
@@ -59,7 +71,7 @@ Dans la navigation par sections à gauche, chaque question est une barre coloré
 
 Une question sans statut garde la couleur de sa réponse : gris si elle n'a pas de réponse, vert si elle a une réponse, orange si elle est obligatoire et sans réponse.
 
-<figure><img src="../../.gitbook/assets/v3-improvements-questionnaires-2.png" alt="Navigation par section de l'écran de revue avec les barres de couleur des questions"><figcaption><p>Les barres des questions dans la navigation de revue</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/questionnaires-validate-2.png" alt="Navigation par sections de l'écran de revue, avec les cartes de section et les barres de couleur des questions" width="307"><figcaption><p>Le sommaire des sections de l'écran de revue</p></figcaption></figure>
 
 Pour chaque question, vous pouvez également :
 
@@ -79,7 +91,7 @@ Chaque validateur donne son approbation individuellement, via le bouton **« App
 * Vous pouvez saisir des **commentaires de revue** : ils sont conservés et **repris dans l’export du rapport**.
 * Une **notification par e-mail** est envoyée aux validateurs qui n’ont pas encore approuvé.
 
-Le panneau **« Approbations requises (n/total) »** récapitule l’état de chaque validateur (approuvé avec la date, ou « En attente d’approbation »), ainsi qu’un bloc séparé « Approbations optionnelles » le cas échéant. Les commentaires de revue de chaque validateur y sont consultables.
+Dans le panneau **Détails du questionnaire**, le groupe **Approbations requises (n/total)** récapitule l’état de chaque validateur (approuvé avec la date, ou « En attente d’approbation »), ainsi qu’un groupe séparé **Approbations optionnelles (n/total)** le cas échéant. Les commentaires de revue de chaque validateur y sont consultables.
 
 Deux actions complémentaires :
 
