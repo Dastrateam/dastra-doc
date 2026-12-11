@@ -54,6 +54,7 @@
 * [Dastra AI](features/general/ai-assistant/README.md)
   * [Write effective requests](features/general/ai-assistant/prompting.md)
   * [Dastra AI agents](features/general/ai-assistant/agents/README.md)
+    * [Designing an agent](features/general/ai-assistant/agents/design.md)
     * [Creating a conversational agent](features/general/ai-assistant/agents/conversational.md)
     * [Creating an autonomous agent](features/general/ai-assistant/agents/autonomous.md)
     * [Tracking runs](features/general/ai-assistant/agents/inbox.md)
