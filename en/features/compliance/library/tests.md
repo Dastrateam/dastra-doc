@@ -1,91 +1,51 @@
+---
+description: >-
+  Define the tests that verify your controls: procedure, frequency, evidence,
+  automatic connectors and AI analysis of evidence.
+---
+
 # Tests
 
-A test defines **how** and **how often** a control is evaluated, and which evidence that evaluation relies on.
+A test defines how and how often a control is verified, and which evidence this verification relies on. It links controls, collected evidence and the compliance results observed over time. It answers one question: is the control actually applied and effective?
 
-Tests are the operational link between:
+A test is linked to one or more reference controls, runs at a defined frequency and, in compliance projects, is used to produce evidence and usable results.
 
-* the **controls** (measures implemented),
-* the **evidence** collected,
-* and the **compliance results** observed over time.
+## List of tests
 
-***
+**Compliance** > **Library** > **Tests** lists all the available tests: their type (manual or automated), their creation date and their linked controls. The filters are **Orphans**, **Requirements**, **Type** and **Framework**. They help you spot tests reused in several contexts and tests that are not attached to any control.
 
-## The role of tests in Dastra
+<figure><img src="../../../.gitbook/assets/compliance-tests-1.png" alt="Test library with the type, the linked controls and the filters"><figcaption></figcaption></figure>
 
-A test answers one question:
+* **Create a test** creates a test. Its arrow offers **Import** (see [Import your data](../../general/import.md)).
+* Select rows to display the bulk actions: **Edit fields...**, **Export**, **Merge** and **Delete**.
 
-> _Is the control actually applied and effective?_
+## Create and configure a test
 
-Each test is:
-
-* associated with a **reference control**
-* run according to a **defined frequency**
-* used in **compliance projects** to produce usable evidence and results
-
-***
-
-## Test library view
-
-<figure><img src="../../../.gitbook/assets/image-492.png" alt="Test library with the type, the associated controls and the filters"><figcaption></figcaption></figure>
-
-The test library offers a cross-cutting view of all available tests, including in particular:
-
-* their type (manual or automated),
-* the creation date,
-* the associated controls,
-* advanced filters (framework, type, requirements, orphaned tests).
-
-This view makes it possible:
-
-* to identify tests reused in several contexts,
-* to detect unattached tests,
-* to industrialize verification methods.
-
-***
-
-## Manual tests (default)
-
-By default, a test is **manual**.
-
-A manual test relies on a **human action**, for example:
-
-* documentary review,
-* interview with teams,
-* verification of a register,
-* one-off audit of a process.
-
-### How it works within a compliance project
-
-When a manual test is added to a project:
-
-* it requires a **regular update of the evidence**
-* according to the **frequency defined** in the test (monthly, quarterly, annual, etc.)
-
-This ensures **living** compliance that is kept up to date over time.
-
-***
-
-## Configuring a test
+Click **Create a test**, fill in the **Reference** and the **Test name**, then confirm: the **Update test** sheet opens.
 
 {% columns %}
 {% column %}
-When creating or editing a test, the user defines:
+The sheet contains:
 
-* **the name and reference of the test** (with reference generator)
-* **the frequency of the test**
-* **the detailed description**, including:
-  * the objective of the test
-  * the procedure to follow
-  * the expected evidence
+* the **Name** and the **Reference** of the test, with a reference suggestion button;
+* the **Test frequency**, for a manual test;
+* the **Summary**: the purpose of the test, the procedure to follow and the expected evidence;
+* the **Automation** section, with **Add connector** (see below);
+* at the top of the sheet, the **Linked reference controls** button, which lets you link and unlink controls.
+
+This information guides the execution of the test in a project.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-493.png" alt="Test edit window with the name, the reference, the frequency and the description"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-tests-2.png" alt="Test sheet with the name, the reference, the frequency, the summary and the Automation section"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-This information serves as an operational guide when running the test within a project.
+## Manual tests
 
+A test is manual by default. It relies on a human action: document review, interview with teams, check of a register, one-off audit of a process.
+
+When a manual test is added to a project, it requires regular updates of the evidence, according to the frequency defined in the test (monthly, quarterly, yearly, etc.). Evidence thus stays up to date.
 
 ### Test window in a project
 
@@ -96,26 +56,19 @@ In a project, a test opens in a window with tabs:
 * **Test issues**: the issues reported by auditors on this test (see [Audits](../projects/audits.md));
 * **Context**: the project, frameworks and scope the test belongs to.
 
-***
+Adding evidence, running and validating a test are described in [Compliance monitoring](../projects/monitoring.md). In a project, the **⋯** menu of a test in the sheet of a control also offers **Create a copy**, which creates a copy of the test linked to the same control (see [Project implementation](../projects/implement.md)).
 
-## Automated tests with Dastra connectors
+## Automated tests with connectors
 
-Dastra offers ready-to-use connectors (questionnaires, registers, policies, etc.), as well as a generic HTTP request connector. These connectors, also called automatic evidence collectors, are used directly in the **automated tests** of the Compliance module.
-
-<figure><img src="../../../.gitbook/assets/image-494.png" alt="Dialog to choose an automatic evidence collector to install on a test"><figcaption></figcaption></figure>
-
-In addition to manual tests, Dastra makes it possible to configure **automated tests** using **connectors**.
-
-An automated test relies on a Dastra connector to:
-
-* directly query elements of the workspace
-* automatically collect evidence
-* verify compliance according to defined criteria
+In addition to manual tests, you can set up automated tests with Dastra connectors, also called automatic evidence collectors. An automated test directly queries items of the workspace, collects evidence and verifies compliance according to defined criteria. It suits recurring or structured controls.
 
 ### Install a connector on a test
 
 1. Open a manual test and click **Add connector**.
 2. In **Choose an automatic evidence collector to install**, select the connector.
+
+<figure><img src="../../../.gitbook/assets/compliance-tests-3.png" alt="Window to choose an automatic evidence collector to install on a test"><figcaption></figcaption></figure>
+
 3. Set the **Test frequency** (in days, months or years) and configure the default values of the connector.
 4. Click **Validate**. The collection of evidence starts immediately with this configuration.
 
@@ -134,80 +87,50 @@ Then click **Execute** to run the collection again on demand. Each execution is 
 | **Collects data processing** | The processing activities of the register. |
 | **HTTP Request** | The result of a request to any API or endpoint (see below). |
 
-Example: an automated test can verify that each AI system has compliant and up-to-date documentation, without any manual intervention.
+An automated test can, for example, verify that every AI system has up-to-date, compliant documentation, with no manual intervention.
 
-## Adding a custom connector
+## HTTP Request connector
 
-In addition to the standard connectors, Dastra makes it possible to create **custom connectors** in order to automate the collection of evidence in compliance tests.
+Dastra does not let you create other connectors: the **HTTP Request** connector is the generic one. It queries any exposed API or endpoint, for example to query a third-party tool, verify the existence or state of a resource, or automate a technical or documentary control.
 
-A custom connector makes it possible:
+<figure><img src="../../../.gitbook/assets/compliance-tests-4.png" alt="HTTP Request connector configuration window with the URL and HTTP Method fields and the Auth, Headers, Query parameters and Body tabs"><figcaption><p>The configuration of the HTTP Request connector, with its Auth, Headers, Query parameters and Body tabs</p></figcaption></figure>
 
-* to run a technical query (e.g. an HTTP request),
-* to query an internal or external source,
-* to automatically collect factual elements,
-* to produce evidence that can be used in audits.
-
-The connector thus becomes a **recurring and traceable source of evidence**.
-
-### HTTP request
-
-The **HTTP Request** connector makes it possible to query any exposed API or endpoint.
-
-It is particularly suited to:
-
-* querying third-party tools,
-* verifying the existence or state of a resource,
-* automating technical or documentary controls.
-
-## Configuring the HTTP connector
-
-<figure><img src="../../../.gitbook/assets/compliance-test-http-connector-form.png" alt="HTTP connector creation window with the URL, HTTP method, Auth, Headers, Query parameters and Body fields"><figcaption><p>The HTTP connector configuration interface with its Auth, Headers, Query parameters and Body tabs</p></figcaption></figure>
-
-The HTTP connector configuration interface makes it possible to build a request without knowing the JSON syntax.
+You build the request without writing any JSON:
 
 | Field | Description |
 | --- | --- |
 | **URL** | Endpoint to query. Required, in `http://` or `https://` format. |
 | **HTTP Method** | `GET` or `POST`. |
-| **Auth** tab | Choose the **Authentication**: **None**, **API Key**, **Authorization Token (Bearer)** or **Basic Authentication**. The matching header is added automatically to each request, without entering any JSON. |
+| **Auth** tab | Choose the **Authentication**: **None**, **API Key**, **Authorization Token (Bearer)** or **Basic Authentication**. The matching header is added automatically to each request. |
 | **Headers** tab | Custom headers as key/value pairs, sent in addition to the authentication. |
 | **Query parameters** tab | Query parameters as key/value pairs, added to the URL. |
 | **Body** tab | **Request body** in JSON format. |
 
-Sensitive fields (API key, token, password) are masked by default; an eye-shaped icon lets you reveal them temporarily. Read-only previews show what will actually be sent: **Headers that will be sent**, **URL that will be called** and **Request body that will be sent**, with sensitive values remaining masked.
+Sensitive fields (API key, token, password) are masked by default; an eye icon lets you reveal them temporarily. Read-only previews show what will be sent: **Headers that will be sent**, **URL that will be called** and **Request body that will be sent**, with sensitive values still masked.
 
 ### Result of the request
 
-The test passes when the endpoint answers with HTTP code 200. Each execution is saved as evidence in the compliance project, and the test runs again according to the **Test frequency** chosen when the connector was installed. The success criteria cannot be configured.
+The test passes when the endpoint answers with an HTTP code in the 2xx family. A response larger than 10 MB is refused, and the request is interrupted after 30 seconds. Each execution is saved as evidence in the compliance project, and the test runs again according to the **Test frequency** chosen when the connector was installed. Success criteria cannot be configured.
 
-## Benefits of automated tests
+## Attach evidence from the file manager
 
-Automated tests make it possible:
+{% columns %}
+{% column %}
+To add evidence to a test, you can select a file already present in the Dastra file manager, without importing it again. Click **File explorer** in the add evidence window.
+{% endcolumn %}
 
-* to **continuously collect evidence**
-* to reduce the operational workload
-* to improve the reliability of controls
-* to detect gaps more quickly
-
-They are particularly suited to recurring or structured controls.
-
-***
-
-## Attaching evidence from the file manager
-
-When adding evidence to a test, it is possible to select a file directly from the Dastra **file manager**, without having to re-import it. Click on **File explorer** in the add evidence window.
-
-<figure><img src="../../../.gitbook/assets/compliance-test-evidence-file-explorer.png" alt="Add evidence window with the File explorer button"><figcaption><p>The **File explorer** button makes it possible to select evidence already present in the Dastra file manager</p></figcaption></figure>
-
-***
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-tests-5.png" alt="Add evidence window with the File explorer button"><figcaption><p>The File explorer button selects evidence already present in the file manager</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 ## AI analysis of evidence
 
-Dastra can automatically analyze the evidence attached to a test and indicate whether it matches what the procedure expected. This feature is a **decision aid for the auditor**: it never replaces human judgment and neither accepts nor rejects evidence on your behalf.
+Dastra can analyze the evidence attached to a test and indicate whether it matches what the procedure expected. This analysis helps the auditor decide: it never replaces their judgment and neither accepts nor rejects evidence on their behalf.
 
-### How it works
+### How the analysis works
 
-When evidence is added to a test, the AI compares the content of the evidence with the label and the description of the test procedure. The result is shown in the **AI Appreciation** column of the evidence table, as a **colored badge**:
+When evidence is added to a test, the AI compares its content with the label and the description of the test procedure. The result is shown in the **AI Appreciation** column of the evidence table, as a colored badge:
 
 | Appreciation | Meaning |
 | --- | --- |
@@ -218,80 +141,61 @@ When evidence is added to a test, the AI compares the content of the evidence wi
 
 Hover over the badge to display the **Document** (summary of the analyzed document), the **Analysis confidence** (from 0 to 100%) and the **Details** that justify the appreciation.
 
-### Supported evidence types
-
-The analysis adapts to the type of evidence provided:
+The analysis adapts to the type of evidence:
 
 | Evidence type | Analysis method |
 | --- | --- |
 | Image (screenshot, JPEG, PNG, etc.) | Visual analysis of the content by a vision model |
-| Document (PDF, Word) | Text extraction, then analysis of the text |
+| Document (PDF, Word) | Text extraction, then text analysis |
 
 The tooltip of the **AI Appreciation** column header recalls this method.
 
 ### Activation and settings
 
-The feature is optional and disabled by default. To enable it, go to **Workspace settings** > **Compliance** and turn on the **AI evidence auto-scan** option.
+The feature depends on the AI subscription for the Compliance module. It is enabled by default in workspaces created since version 2.0.3. In an older workspace, it stays off until an administrator turns it on: open **Workspace settings** > **Compliance** (the **Compliance settings** page) and turn on the **AI evidence auto-scan** option.
 
 {% hint style="info" %}
-As long as the feature is not enabled, **no evidence data is sent to the AI model**.
+As long as the option is not turned on, no evidence data is sent to the AI model.
 {% endhint %}
 
-To disable the analysis, click **I want to disable this analysis** in the tooltip of a result: the link leads to the compliance settings. The AI model used can be configured according to your organization's choice, through the AI assistant settings (model family or Custom AI provider).
+To disable the analysis, click **I want to disable this analysis** in the tooltip of a result: the link leads to the compliance settings. The AI model used is configured according to your organization's choice, in the AI assistant settings (model family or Custom AI provider).
 
-### What the analysis does not do
+### Limits of the analysis
 
-* It **neither accepts nor rejects** evidence automatically: the final decision always belongs to the auditor.
+* It neither accepts nor rejects evidence automatically: the final decision belongs to the auditor.
 * It does not change the status of the test.
 * It is non-binding: an **Unknown** or **Likely Correct** appreciation signals that a human check is recommended.
 
-***
+## Merge tests
 
-## Merging tests
+After importing several frameworks, the library may contain redundant tests. Merge them into a single reference test.
 
-Just as with controls, the test library can accumulate redundant tests, particularly after importing several frameworks. The **test merge** feature makes it possible to consolidate these duplicates into a single reference test.
+1. In the test library, select 2 to 29 tests. The **Merge** bulk action only appears with fewer than 30 rows selected. You can also open a test and choose **⋯** > **Merge**.
+2. Click **Merge**.
+3. In the **Merging tool**, choose the **Reference version**, that is, the test to keep.
+4. In the **Keep selected fields** columns, tick the fields to carry over. For a library test, the merge carries over the linked controls.
+5. Confirm. The other tests are deleted, and the project tests that came from the deleted tests are attached to the kept test.
 
-### How the merge works
-
-From the test library, select the tests to merge, then click **Merge**. Choose the **reference version**, that is, the test to keep: the associations of the other tests (linked controls, execution results, frequency) are carried over to it, and then the other tests are deleted. In the comparison table, tick the fields to carry over in the **Keep selected fields** columns.
+It works the same way as for controls (see [Controls](controls.md)).
 
 {% hint style="warning" %}
 The merge is irreversible. Check the associations of each source test before confirming.
 {% endhint %}
 
-### Typical use cases
+## Link a test to a document
 
-* **Deduplication**: two framework imports have created a duplicate "Privacy policy verification" test: the merge consolidates them.
-* **Rationalization**: several very similar manual tests can be grouped into a single, more complete test.
-* **Cleanup before an audit**: reducing the number of orphaned tests improves the readability of the dashboard.
-
-***
-
-## Linking a test to a document
-
-A compliance test can be associated with one or more **documents from the Dastra file manager** (contracts, policies, documentary evidence, subprocessing agreements). This link lets you find the tests associated with each document, and vice versa.
+A compliance test can be linked to one or more documents of the Dastra file manager (contracts, policies, documentary evidence, data processing agreements). The link lets you find the tests linked to a document, and the other way around.
 
 ### From a document view
 
-When a test is linked to a document, a **Tests** panel appears in the editing view of the document or contract concerned, displaying the reference, name and status of each associated test.
+When a test is linked to a document, a **Tests** panel appears in the edit view of the document or contract. It shows the reference, name and status of each linked test.
 
-<figure><img src="../../../.gitbook/assets/compliance-test-linked-document.png" alt="View of a contract with the Tests panel listing the associated compliance tests"><figcaption><p>A linked test appears in the Tests panel to the right of the document (here: G-T2 Lawful Basis Spot Check, Done / Pass)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-test-linked-document.png" alt="View of a contract with the Tests panel listing the linked compliance tests"><figcaption><p>A linked test appears in the Tests panel on the right of the document (here: G-T2 Lawful Basis Spot Check, Done / Pass)</p></figcaption></figure>
 
 ### From the file manager
 
-In the file manager, the detail sheet of a document displays, in the side column, all the Dastra entities to which it is attached: processing activities, contracts, and compliance tests.
+In the file manager, the detail sheet of a document shows in the side column all the Dastra entities it is attached to: processing activities, contracts and compliance tests.
 
-<figure><img src="../../../.gitbook/assets/file-manager-document-with-test.png" alt="Document sheet in the file manager with the Tests section in the side column"><figcaption><p>The file manager displays the tests associated with each document in the detail column</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/file-manager-document-with-test.png" alt="Document sheet in the file manager with the Tests section in the side column"><figcaption><p>The file manager shows the tests linked to each document in the detail column</p></figcaption></figure>
 
-This two-way traceability lets you audit which tests rely on which document, and to find all documentary evidence from the file manager.
-
-***
-
-## Complementarity of the approaches
-
-Dastra makes it possible to combine:
-
-* **manual tests** for controls that require analysis or human judgment
-* **automated tests** for objective and repetitive verifications
-
-This complementarity offers a balance between rigor, efficiency and pragmatism.
+This two-way link tells you which tests rely on which document, and lets you find documentary evidence from the file manager.

@@ -245,6 +245,7 @@
     * [Frameworks](features/compliance/library/frameworks/README.md)
       * [Import et modèles Dastra](features/compliance/library/frameworks/import.md)
       * [Création de framework personnalisé](features/compliance/library/frameworks/custom.md)
+      * [Méthode de notation](features/compliance/library/frameworks/scoring.md)
       * [Versions de framework](features/compliance/library/frameworks/versions.md)
     * [Contrôles](features/compliance/library/controls.md)
     * [Tests](features/compliance/library/tests.md)

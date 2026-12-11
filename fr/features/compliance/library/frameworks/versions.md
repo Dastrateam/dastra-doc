@@ -7,9 +7,9 @@ description: >-
 
 # Versions de framework
 
-Chaque framework de la Bibliothèque est versionné. Une version porte un numéro attribué automatiquement (_Version 1_, _Version 2_, etc.), une note de version et un statut (brouillon ou publié). Les versions permettent de faire évoluer un référentiel (mise à jour réglementaire, ajout ou reformulation d'exigences, réorganisation des chapitres) sans modifier les projets de conformité qui utilisent une version antérieure.
+Chaque framework de la Bibliothèque est versionné. Une version porte un numéro attribué automatiquement (_Version 1_, _Version 2_, etc.), une note de version et un statut (brouillon ou publié). Les versions font évoluer un référentiel (mise à jour réglementaire, ajout ou reformulation d'exigences, réorganisation des chapitres) sans modifier les projets de conformité qui utilisent une version antérieure.
 
-<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="En-tête d'un framework avec le numéro de version, la mention Version actuelle et le statut Publié"><figcaption><p>Le numéro de version, la mention Version actuelle et le statut s'affichent sous le nom du framework</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="En-tête d'un framework avec le numéro de version, la mention Version actuelle et le statut Publié" width="300"><figcaption><p>Le numéro de version, la mention Version actuelle et le statut s'affichent sous le nom du framework</p></figcaption></figure>
 
 ***
 
@@ -52,9 +52,9 @@ Le menu d'actions de chaque version propose, selon son statut :
 3. La fenêtre affiche le numéro attribué automatiquement (**Nouvelle version :** _Version n_). Saisissez si besoin les **Notes de version** (jusqu'à 3 000 caractères), par exemple _Mise à jour réglementaire 2026_.
 4. Cliquez sur **Valider**.
 
-La version reprend la structure du framework (chapitres, exigences et contrôles liés) et est créée à l'état **brouillon**. Elle s'ouvre directement : cliquez sur **Modifier** pour faire évoluer ses chapitres et ses exigences (voir [Création de framework personnalisé](custom.md)).
+La version reprend la structure du framework (chapitres, exigences et contrôles liés) et est créée à l'état **brouillon**. Elle reprend aussi la [méthode de notation](scoring.md), ses seuils et les mesures clés de la version d'origine. Elle s'ouvre directement : cliquez sur **Modifier** pour faire évoluer ses chapitres et ses exigences (voir [Création de framework personnalisé](custom.md)).
 
-Le bouton **Importer une nouvelle version** de l'onglet **Versions** permet aussi de créer une version à partir d'un fichier JSON ou Excel.
+Le bouton **Importer une nouvelle version** de l'onglet **Versions** crée une version à partir d'un fichier JSON ou Excel. Contrairement à une version créée avec **Créer une nouvelle version**, elle est créée **publiée** et devient la version actuelle, comme lors d'une mise à jour depuis le référentiel source. La méthode de notation et les seuils du fichier sont ignorés : la version garde ceux de la version précédente. Les mesures clés du fichier sont appliquées, et un fichier sans la colonne **Mesure clé** retire celles des exigences qu'il contient. Le bouton demande le droit d'import sur la bibliothèque.
 
 La note de version reste modifiable à tout moment depuis le menu d'actions de la version (**Modifier la note de version**).
 
@@ -71,8 +71,14 @@ Les versions d'un framework ne sont pas décomptées séparément dans le quota 
 * **Supprimer** : seule une version en brouillon peut être supprimée. Les autres versions du framework ne sont pas affectées.
 
 {% hint style="warning" %}
-Les exigences d'une version publiée sont verrouillées : le bouton **Modifier** est désactivé. Pour modifier les chapitres ou les exigences, créez une version. Le nom, le logo et la description du framework (onglet **Détails**) restent modifiables sur une version publiée.
+Les exigences d'une version publiée sont verrouillées : le bouton **Modifier** est désactivé. Pour modifier les chapitres ou les exigences, créez une version. Le nom, le logo et la description du framework restent modifiables sur une version publiée, ainsi que la **Langue du framework**, l'**Url du site web** et, selon votre offre, la **Méthode de notation** (onglet **Détails**).
 {% endhint %}
+
+***
+
+## Méthode de notation et versions
+
+La méthode de notation d'un framework est figée dès qu'un audit existe sur la version, y compris un audit archivé : pour en changer, créez une nouvelle version, qui reprend la méthode et les seuils mais n'a pas encore d'audit. Les seuils restent modifiables à tout moment et relancent le calcul des audits non archivés. Voir [Méthode de notation](scoring.md).
 
 ***
 
@@ -95,6 +101,8 @@ Cliquez sur **mettre à jour** pour ouvrir la fenêtre **Mettre à jour depuis l
 
 Cliquez sur **Valider** : une version publiée du framework est créée à partir de la source et devient la version actuelle. Les versions antérieures et les projets qui les utilisent ne sont pas affectés.
 
+La nouvelle version garde la méthode de notation et les seuils du framework, et ne reprend pas ceux du modèle source. Chaque exigence présente dans la source prend en revanche sa propriété de mesure clé.
+
 ***
 
 ## Versions et projets de conformité
@@ -107,7 +115,7 @@ Lors de l'ajout d'un framework à un projet (**Ajouter un framework au projet**)
 
 Dans la vue d'ensemble du projet, la carte de chaque framework affiche le numéro de la version utilisée. Le badge **Mise à jour disponible** signale que le projet utilise une version qui n'est plus la version actuelle du framework.
 
-<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Carte d'un framework dans un projet avec le numéro de version et le badge Mise à jour disponible"><figcaption><p>Le badge Mise à jour disponible signale un projet rattaché à une version antérieure du framework</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Carte d'un framework dans un projet avec le numéro de version et le badge Mise à jour disponible" width="320"><figcaption><p>Le badge Mise à jour disponible signale un projet rattaché à une version antérieure du framework</p></figcaption></figure>
 
 ### Migrer un projet vers une autre version
 
