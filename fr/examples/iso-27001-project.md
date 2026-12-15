@@ -52,10 +52,10 @@ Le projet s'ouvre sur sa vue d'ensemble, dans la phase **Périmètre**. L'assist
 Passez le projet en phase **Exigences** et suivez la checklist.
 
 1. Ajoutez le framework ISO 27001 au projet. Gardez la version présélectionnée dans **Version à installer**.
-2. Importez tous les contrôles du framework. Les contrôles sont considérés comme implémentés par défaut, et leurs tests sont rattachés avec le statut **Preuve manquante**.
+2. Importez tous les contrôles du framework. Les contrôles sont créés avec le statut **Non implémenté**, et leurs tests sont rattachés avec le statut **Preuve manquante**.
 3. Ajoutez au projet les risques du framework. Ils servent de base à l'évaluation du risque initial.
 
-Si Brightmoor ajoute plus tard un autre framework, par exemple le RGPD, Dastra détecte les contrôles communs et ne les importe qu'une seule fois (voir [Conception du projet](../features/compliance/projects/design.md#4.-mutualisation-des-controles-entre-frameworks)).
+Si Brightmoor ajoute plus tard un autre framework, par exemple le RGPD, Dastra détecte les contrôles communs et ne les importe qu'une seule fois (voir [Conception du projet](../features/compliance/projects/design.md#mutualiser-les-controles-entre-frameworks)).
 
 <figure><img src="../.gitbook/assets/examples-iso-1.png" alt="Vue d'ensemble du projet ISO 27001 certification avec la carte du référentiel et la checklist de l'assistant"><figcaption><p>Le projet en phase Exigences</p></figcaption></figure>
 
