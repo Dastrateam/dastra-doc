@@ -35,6 +35,7 @@ In **Choose the features to display in the Trust Center**, check the features to
 * **Organizational chart**: see [Organizational chart](org-chart.md).
 * **Contacts**: see [Contacts](contacts.md).
 * **Display compliance project**: see [Display the compliance project](README.md#display-the-compliance-project).
+* **Subprocessors**: see [Subprocessors](subprocessors.md).
 
 Features that need setup unlock a section on the editing page. For the others, the checkbox is enough.
 

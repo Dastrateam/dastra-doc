@@ -19,6 +19,7 @@ Vous choisissez les fonctionnalités à afficher parmi les suivantes :
 * [Registre des traitements](configuration/ropa.md) (optionnel, nécessite la fonctionnalité [Registre des traitements](../ropa/README.md))
 * [Systèmes d'IA](configuration/ai-systems.md) (optionnel, nécessite le module Systèmes d'IA dans votre abonnement)
 * [Affichage du projet de conformité](configuration/README.md#affichage-du-projet-de-conformite) (optionnel, nécessite la fonctionnalité [Conformité](../compliance/README.md))
+* [Sous-traitants](configuration/subprocessors.md) (optionnel)
 
 La page d'accueil est facultative. Les liens rapides, le message d'accueil et la section Contacts s'affichent sur cette page : sans elle, ils n'apparaissent pas dans le portail.
 

@@ -21,9 +21,11 @@ Les sections suivantes se débloquent lorsque la fonctionnalité correspondante 
 * **Questionnaires** : voir [Questionnaires](questionnaires.md).
 * **Demandes d'exercice des droits** : voir [Exercice des droits](data-subject-requests.md).
 * **Documents** : voir [Documents](attachments.md).
+* **Registre des traitements** : voir [Registre des traitements](ropa.md).
 * **Conformité** : voir [Affichage du projet de conformité](#affichage-du-projet-de-conformite) sur cette page.
+* **Sous-traitants** : voir [Sous-traitants](subprocessors.md).
 
-Les autres fonctionnalités s'activent d'une simple case à cocher, sans section dédiée : [Registre des traitements](ropa.md), [Organigramme](org-chart.md), [Contacts](contacts.md) et [Systèmes d'IA](ai-systems.md).
+Les autres fonctionnalités s'activent d'une simple case à cocher, sans section dédiée : [Organigramme](org-chart.md), [Contacts](contacts.md) et [Systèmes d'IA](ai-systems.md).
 
 <figure><img src="../../../.gitbook/assets/trust-center-configuration-1.png" alt="Barre d'actions de la page d'édition d'un Trust Center en brouillon"><figcaption><p>Les boutons de la page d'édition d'un Trust Center en brouillon</p></figcaption></figure>
 

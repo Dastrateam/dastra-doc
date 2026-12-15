@@ -153,6 +153,7 @@
     * [Questionnaires](features/trust-center/configuration/questionnaires.md)
     * [Exercice des droits](features/trust-center/configuration/data-subject-requests.md)
     * [Registre des traitements](features/trust-center/configuration/ropa.md)
+    * [Sous-traitants](features/trust-center/configuration/subprocessors.md)
     * [Documents](features/trust-center/configuration/attachments.md)
     * [Organigramme](features/trust-center/configuration/org-chart.md)
     * [Contacts](features/trust-center/configuration/contacts.md)
