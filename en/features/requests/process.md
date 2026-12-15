@@ -99,7 +99,7 @@ The **Request processing** section brings together all the actions related to pr
 ### Attachments
 
 You can upload evidence files or exports containing the requester's data.\
-These files can then be attached when responding. Each file has buttons to preview, redact (depending on your plan), download or delete it, and **Download all (.zip)** downloads all the files at once. Files can be up to 100 MB.
+These files can then be attached when responding. Each file has buttons to preview, redact (depending on your plan), download or delete it, and **Download all (.zip)** downloads all the files at once. Files can be up to 100 MB. When you drop a heavier PDF, Dastra offers to split it into several PDFs: each part is uploaded as a separate file, named `<name>_part1.pdf`, `<name>_part2.pdf`, and so on, and any digital signature of the original PDF is no longer valid. A protected PDF, or one with a single page over the limit, cannot be split.
 
 <figure><img src="../../.gitbook/assets/requests-process-3.png" alt="The Attachments tab of a request, with the file drop area"><figcaption><p>Adding files to the request</p></figcaption></figure>
 

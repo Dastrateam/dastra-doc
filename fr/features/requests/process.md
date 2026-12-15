@@ -99,7 +99,7 @@ La section **Exécution de la demande** regroupe toutes les actions liées au tr
 ### Pièces jointes
 
 Vous pouvez téléverser des fichiers de preuve ou des exports contenant les données du demandeur.\
-Ces fichiers pourront ensuite être joints lors de la réponse. Chaque fichier propose des boutons pour l'aperçu, le caviardage (selon votre offre), le téléchargement et la suppression, et **Téléchargez tout (.zip)** récupère l'ensemble des fichiers. La taille d'un fichier peut atteindre 100 Mo.
+Ces fichiers pourront ensuite être joints lors de la réponse. Chaque fichier propose des boutons pour l'aperçu, le caviardage (selon votre offre), le téléchargement et la suppression, et **Téléchargez tout (.zip)** récupère l'ensemble des fichiers. La taille d'un fichier peut atteindre 100 Mo. Quand vous déposez un PDF plus lourd, Dastra propose de le découper en plusieurs PDF : chaque partie est importée comme un fichier distinct, nommé `<nom>_part1.pdf`, `<nom>_part2.pdf`, etc., et une éventuelle signature électronique du PDF d'origine n'est plus valide. Un PDF protégé, ou dont une page dépasse à elle seule la limite, ne peut pas être découpé.
 
 <figure><img src="../../.gitbook/assets/requests-process-3.png" alt="L'onglet Pièces jointes d'une demande, avec la zone de dépôt de fichiers"><figcaption><p>Ajout de fichiers à la demande</p></figcaption></figure>
 
