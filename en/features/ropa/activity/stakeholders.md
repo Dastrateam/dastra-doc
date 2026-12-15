@@ -48,14 +48,20 @@ The first rows of the stakeholders table are inherited from the entity of the or
 
 To change them, edit the entity in the management of organizational units.
 
+The envelope buttons under the list of users and under the list of stakeholders open the **Send an email** window to write to these people. The envelope of the stakeholders also includes the inherited rows: the data protection officer, the representative and the entity (through its responsible person). See [Send an email to controllers](../processor.md#send-an-email-to-controllers), which describes the window.
+
 ## Add a specific stakeholder
 
 1. In the **Parties involved** section, click **Add a specific stakeholder**.
-2. In **Select a stakeholder**, search the stakeholder directory, or click **Create stakeholder** to add a new one.
-3. In **Choose a category**, select the role of this stakeholder: **Joint controller**, **Data controller representative**, **Processing implementation manager**, **Operational Data Controller** or **Other**. If you choose **Other**, enter the role in **Category label**.
-4. Click **Add**.
+2. In **Select a stakeholder**, search the stakeholder directory for one or more stakeholders, or click **Create stakeholder** to add a new one.
+3. In **Choose a category**, select the role of these stakeholders: **Joint controller**, **Data controller representative**, **Processing implementation manager**, **Operational Data Controller** or **Other**. If you choose **Other**, enter the role in **Category label**.
+4. Click **Add**. If you selected several stakeholders, the button shows their number: **Add (n)**.
+
+Each selected stakeholder is added to the processing activity, all with the same category. You can, for example, add several **Joint controller** entries at once. A stakeholder already linked to the processing activity with the same category is not added a second time. With **Other**, the category label must also be identical.
 
 <figure><img src="../../../.gitbook/assets/ropa-stakeholders-1.png" alt="Choose a category list open in the Add a specific stakeholder window"><figcaption><p>Categories available for a specific stakeholder</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/ropa-stakeholders-3.png" alt="Add a specific stakeholder window with two stakeholders selected and the Add (2) button" width="1000"><figcaption><p>Adding several stakeholders at once with the same category</p></figcaption></figure>
 
 ## Add a joint controller (co-controller)
 

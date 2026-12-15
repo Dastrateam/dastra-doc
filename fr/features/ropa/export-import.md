@@ -10,7 +10,7 @@ Pour exporter l'ensemble du registre, ouvrez le registre des traitements, clique
 
 <figure><img src="../../.gitbook/assets/ropa-export-import-1.png" alt="Menu Créer un traitement de données avec l'entrée Exporter"><figcaption><p>Menu déroulant du registre avec la fonctionnalité d'export</p></figcaption></figure>
 
-Dans la fenêtre qui s'ouvre, sous **Choisissez le format d'export que vous souhaitez**, sélectionnez PDF, Word, HTML, CSV, Excel, JSON ou Markdown. Pour les formats PDF, Word et HTML, sélectionnez aussi le type d'export sous **Sélectionnez un type d'export** (**Complet**, **RGPD (Article 30)**, **Notice d'information standard** ou **Politique de conservation des données**). Cliquez ensuite sur **Télécharger le fichier**. Votre registre est exporté.
+Dans la fenêtre qui s'ouvre, sous **Choisissez le format d'export que vous souhaitez**, sélectionnez PDF, Word, HTML, CSV, Excel, JSON ou Markdown. Pour les formats PDF, Word et HTML, sélectionnez aussi le type d'export sous **Sélectionnez un type d'export** (**Complet**, **RGPD (Article 30)**, **Mentions d'information** ou **Politique de conservation des données**). Cliquez ensuite sur **Télécharger le fichier**. Votre registre est exporté.
 
 Selon le format, des options supplémentaires sont disponibles, par exemple :
 
@@ -23,6 +23,10 @@ Selon le format, des options supplémentaires sont disponibles, par exemple :
 Les exports PDF, Word et HTML contiennent jusqu'à 500 traitements, et les exports CSV, Excel, JSON et Markdown jusqu'à 10 000. Un avertissement s'affiche dans la fenêtre si votre sélection dépasse cette limite.
 
 Pour un registre volumineux, l'export JSON est préparé en arrière-plan. Vous pouvez continuer à travailler pendant ce temps. Une notification vous informe de son avancement et le fichier se télécharge dès qu'il est prêt.
+
+{% hint style="info" %}
+Vous pouvez aussi exporter un ou plusieurs traitements du registre, au lieu du registre entier. Pour cela, cochez les cases à gauche des traitements concernés, puis cliquez sur **Choisir une action groupée** et **Exporter**. Pour exporter un seul traitement, vous pouvez aussi utiliser **Exporter** dans le menu en bout de ligne.
+{% endhint %}
 
 ### Format RGPD (Article 30)
 
@@ -38,9 +42,22 @@ Le format RGPD (Article 30) correspond à ce qu'exige le RGPD. L'export contient
 
 Le format complet est le format natif de Dastra. Vous exportez l'ensemble des champs qui composent le traitement. Dans les exports PDF, Word et HTML, la section des droits des personnes concernées ne liste que les droits renseignés dans le traitement. Lorsqu'aucun droit n'est renseigné, la section est omise.
 
-{% hint style="info" %}
-Vous pouvez aussi exporter un ou plusieurs traitements du registre, au lieu du registre entier. Pour cela, cochez les cases à gauche des traitements concernés, puis cliquez sur **Choisir une action groupée** et **Exporter**. Pour exporter un seul traitement, vous pouvez aussi utiliser **Exporter** dans le menu en bout de ligne.
-{% endhint %}
+### Format Mentions d'information
+
+Les mentions d'information sont les informations à porter à la connaissance des personnes concernées lors de la collecte de leurs données, par exemple sous un formulaire de collecte. Vous pouvez aussi les intégrer à votre politique de confidentialité.
+
+Pour chaque traitement, l'export contient les rubriques suivantes, dans cet ordre :
+
+* l'identité du responsable du traitement ;
+* les finalités, avec leur base légale ;
+* les données traitées, en listes par jeu de données ;
+* les durées de conservation, dans un tableau ;
+* les destinataires, dans un tableau ;
+* les transferts hors UE, dans un tableau ;
+* les mesures de sécurité ;
+* les droits des personnes concernées, avec les coordonnées du DPO et le droit d'introduire une réclamation auprès de l'autorité de contrôle.
+
+Les autres rubriques sont omises lorsque le traitement ne les renseigne pas. Si aucun droit n'est renseigné, l'export liste les droits d'accès, de rectification, d'effacement et de limitation. La notice rédigée par l'assistant IA suit la même structure : voir [Rédiger une notice d'information avec l'IA](activity/documents.md#rediger-une-notice-dinformation-avec-lia).
 
 ## Import du registre
 
