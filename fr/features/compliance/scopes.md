@@ -1,100 +1,55 @@
 ---
 description: >-
-  Les périmètres permettent de définir le champ d’application organisationnel
-  des projets de conformité.
+  Un périmètre regroupe des unités organisationnelles pour définir le champ
+  d'application d'un projet de conformité. Créez-les et réutilisez-les.
 ---
 
 # Périmètres
 
-Ils servent à regrouper des **unités organisationnelles** afin d’appliquer une démarche de conformité à tout ou partie de l’organisation.
+Un périmètre regroupe des unités organisationnelles pour indiquer à quelle partie de l'organisation s'applique un projet de conformité. Il détermine où la conformité s'applique, pas ce qui s'applique : il ne modifie pas les frameworks.
 
-Un périmètre répond à une question simple :
+Un périmètre est défini à partir des unités organisationnelles de l'espace de travail. Il peut représenter l'ensemble de l'entreprise (par exemple _Global_), une direction ou un département (_IT_, _RH_), un site, une filiale ou une activité. Les unités se sélectionnent une à une ou par groupes, en respectant leur hiérarchie.
 
-> _Sur quelles entités organisationnelles s’applique ce projet de conformité ?_
+## Où le périmètre est utilisé
 
-***
+* Chaque projet de conformité a un périmètre, obligatoire. Vous le choisissez à la création du projet, où le sélecteur propose aussi **Créer un périmètre**, et vous pouvez le changer ensuite dans les paramètres du projet.
+* Le tableau de bord de conformité se filtre par **Périmètres** et affiche le widget **Conformité par périmètre** (voir [Conformité](README.md#statistiques)).
+* Les audits indiquent le périmètre du projet.
 
-## Rôle des périmètres dans Dastra
+Un même périmètre peut servir à plusieurs projets : vous appliquez ainsi un même framework à plusieurs parties de l'organisation et vous comparez leurs résultats.
 
-Dans Dastra, les périmètres sont utilisés exclusivement dans les **projets de conformité**.\
-Ils permettent de :
+## Liste des périmètres
 
-* cibler précisément les entités concernées,
-* adapter les exigences, contrôles et tests au bon niveau,
-* structurer la conformité selon la réalité organisationnelle.
+**Conformité** > **Périmètres** affiche les périmètres de l'espace de travail dans un tableau, avec notamment leur nom, leurs unités organisationnelles, leur créateur et leur date de création. Cliquez sur une ligne pour ouvrir le périmètre. Le menu de la ligne propose **Modifier** et **Supprimer**.
 
-Un périmètre ne modifie pas les frameworks :\
-il **détermine où** la conformité s’applique, pas **ce qui** s’applique.
+## Créer un périmètre
 
-***
+{% columns %}
+{% column %}
+1. Dans **Conformité** > **Périmètres**, cliquez sur **Créer un périmètre**. Un panneau s'ouvre à droite.
+2. Renseignez le **Nom** du périmètre (obligatoire), par exemple _Global_ ou _IT et sécurité_.
+3. Ajoutez si vous le souhaitez une **Description**.
+4. Sélectionnez les **Unités Organisationnelles liées au périmètre**. Un périmètre doit contenir au moins une unité. Le sélecteur propose **Sélectionnez toutes les entités** et **Effacer**.
+5. Enregistrez.
 
-## Un découpage organisationnel flexible
+Pour un périmètre déjà utilisé, le panneau liste aussi les **Projets associés** : cliquez sur un projet pour l'ouvrir.
+{% endcolumn %}
 
-Un périmètre est défini à partir des **unités organisationnelles** existantes dans l’espace de travail.
+{% column %}
+<figure><img src="../../.gitbook/assets/compliance-scopes-1.png" alt="Panneau de création d'un périmètre avec le nom, la description et les unités organisationnelles"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
-Il peut représenter :
+Exemple de périmètre pour toute l'entreprise :
 
-* l’ensemble de l’entreprise (ex. _Global_)
-* une direction ou un département (ex. _IT_, _RH_)
-* un site, une filiale ou une activité spécifique
-
-Les unités organisationnelles peuvent être sélectionnées individuellement ou par groupes, en respectant leur hiérarchie.
-
-***
-
-## Création d’un périmètre
-
-Lors de la création d’un périmètre, l’utilisateur renseigne :
-
-* **le nom du périmètre** (ex. _Global_, _IT & Sécurité_)
-* une **description optionnelle**
-* les **unités organisationnelles** incluses dans le périmètre (obligatoire)
-
-<figure><img src="../../.gitbook/assets/compliance-perimeter-create-modal.png" alt="Fenêtre de création d'un périmètre"><figcaption></figcaption></figure>
-
-Un périmètre doit toujours contenir **au moins une unité organisationnelle**.
-
-***
-
-## Exemple de périmètre
-
-Exemple :
-
-* **Nom** : Global
-* **Description** : Toute l’entreprise
-* **Unités organisationnelles** :
-  * Global
-  * HR
-  * IT
-  * Factory
-  * Sub / Service
-
-Ce périmètre pourra ensuite être sélectionné dans un projet de conformité pour indiquer que celui-ci s’applique à l’ensemble de l’organisation.
-
-***
+| Champ | Valeur |
+| --- | --- |
+| Nom | Global |
+| Description | Toute l'entreprise |
+| Unités organisationnelles | Global, HR, IT, Factory, Sub / Service |
 
 ## Bonnes pratiques
 
-* Créer un **périmètre global** pour les démarches transverses
-* Créer des **périmètres plus restreints** pour des projets ciblés
-* Réutiliser les périmètres entre projets pour garantir la cohérence
-* Nommer les périmètres de façon explicite et métier
-
-***
-
-## Lien avec les projets de conformité
-
-Les périmètres sont sélectionnés **au moment de la création d’un projet de conformité**.
-
-Ils permettent :
-
-* d’appliquer un même framework à plusieurs entités,
-* de suivre la conformité par périmètre,
-* de comparer les résultats entre différentes parties de l’organisation.
-
-***
-
-## Synthèse
-
-Les périmètres sont un **outil de cadrage organisationnel**.\
-Ils permettent d’aligner la conformité avec la structure réelle de l’entreprise, sans complexifier les référentiels.
+* Créez un périmètre global pour les démarches transverses et des périmètres plus restreints pour des projets ciblés.
+* Réutilisez les périmètres entre projets pour garder des résultats comparables.
+* Donnez aux périmètres des noms explicites, que les équipes métier reconnaissent.

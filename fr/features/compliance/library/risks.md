@@ -1,157 +1,80 @@
 ---
 description: >-
-  La bibliothèque des risques permet d’identifier, qualifier et suivre les
-  risques liés aux exigences et aux contrôles définis dans les frameworks de
-  conformité.
+  Identifiez et évaluez les risques de la bibliothèque, associez-leur des
+  contrôles et des menaces, et fusionnez les doublons.
 ---
 
 # Risques
 
-Dans Dastra, un risque représente un **événement redouté** susceptible d’avoir un impact négatif sur l’organisation, en lien avec l’utilisation, le développement ou l’exploitation de systèmes (ex. systèmes d’IA).
+Dans Dastra, un risque est un événement redouté susceptible d'avoir un impact négatif sur l'organisation, en lien avec l'utilisation, le développement ou l'exploitation de systèmes, par exemple des systèmes d'IA. Les risques mesurent l'exposition de l'organisation et l'efficacité réelle des contrôles en place.
 
-Les risques sont un **élément clé de pilotage** : ils permettent de mesurer l’exposition de l’organisation et d’évaluer l’efficacité réelle des contrôles mis en place.
+Un contrôle peut réduire un ou plusieurs risques. Les contrôles sont les mesures de maîtrise du risque : ils réduisent sa probabilité, son impact, ou les deux. Une menace décrit une cause possible du risque (voir [Menaces](threats.md)).
 
-***
+## Liste des risques
 
-## Risques et contrôles : une relation centrale
+**Conformité** > **Bibliothèque** > **Risques** donne une vision globale des risques identifiés. Par défaut, le tableau affiche le nom, la référence interne, les tags, la date de création et les niveaux initiaux d'impact et de probabilité. La description s'ajoute avec le sélecteur de colonnes.
 
-**Les risques ne sont jamais isolés.**
+<figure><img src="../../../.gitbook/assets/compliance-risks-1.png" alt="Bibliothèque de risques avec la liste des risques et les filtres"><figcaption></figcaption></figure>
 
-Dans Dastra :
+Les filtres sont **Tags**, **Exigences**, **Risque évalué**, **Risques non évalués**, **Avec des contrôles associées**, **Avec des menaces associées** et **Framework**. Ils servent à identifier les risques majeurs, de vérifier leur couverture par des contrôles et de prioriser les efforts.
 
-* un **risque est couvert par un ou plusieurs contrôles**
-* un **contrôle contribue à réduire un ou plusieurs risques**
+* **Créer un risque** crée un risque. Sa flèche propose **Importer** (voir [Importer vos données](../../general/import.md)) et **Exporter**.
+* Sélectionnez des lignes pour afficher les actions groupées : **Modifier les champs**, **Exporter**, **Fusionner** et **Supprimer**.
 
-Les contrôles constituent donc les **mesures de maîtrise du risque**.\
-Ils permettent de réduire :
+## Fiche d'un risque
 
-* la **probabilité** de survenance du risque,
-* et/ou son **impact** sur l’organisation.
+Cliquez sur **Créer un risque**, renseignez le nom et la référence, puis validez : la fiche du risque s'ouvre. Cliquez sur une ligne de la liste pour ouvrir la fiche d'un risque existant.
 
-Cette relation permet de passer d’une approche déclarative à une **gestion opérationnelle du risque**, basée sur des actions concrètes et vérifiables.
+La fiche présente, à gauche :
 
-***
+* le **Nom** (240 caractères au plus), la **Référence interne** et les **Tags** ;
+* la **Description**, qui qualifie le scénario de risque ;
+* le tableau **Contrôles associés (n)**, avec le bouton **Associer des contrôles** ;
+* le tableau **Menaces associées (n)**, avec les boutons **Associer des menaces** et **Créer une menace**.
 
-## Vue bibliothèque des risques
+À droite, la carte **Evaluation du risque** porte le **Risque initial**, le **Risque résiduel** et la grille de risques. Le menu **⋯** en haut de la fiche propose **Fusionner** et **Supprimer**.
 
-<figure><img src="../../../.gitbook/assets/compliance-library-risks-list.png" alt="Bibliothèque de risques avec la liste des risques"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-2.png" alt="Fiche d'un risque avec les tableaux des contrôles et des menaces associés et la carte d'évaluation"><figcaption></figcaption></figure>
 
-La bibliothèque des risques offre une vision globale des risques identifiés, avec notamment :
+## Évaluer un risque
 
-* leur référence et leur description,
-* les tags associés (confidentialité, performance, robustesse, etc.),
-* les niveaux d’impact et de probabilité initiaux,
-* des filtres pour faciliter l’analyse transverse.
+Un risque a trois niveaux : deux sont saisis, le troisième est calculé dans un projet.
 
-Cette vue permet :
+| Niveau | Saisi ou calculé | Ce qu'il mesure | Où le voir |
+| --- | --- | --- | --- |
+| **Risque initial** | Saisi : une probabilité et un impact | Le niveau avant la mise en place des contrôles | La carte **Evaluation du risque** de la fiche |
+| **Risque résiduel** | Saisi : une probabilité et un impact | Le niveau après application des contrôles associés | La carte **Evaluation du risque** de la fiche |
+| **Risque courant** | Calculé, dans un projet seulement | Le niveau à l'instant T, selon l'état réel des actions de remédiation et des contrôles. Il évolue entre le risque initial et le risque résiduel. | La vue **Cartographie** de l'onglet **Risques** d'un projet, le panneau **Détails du risque** et la colonne **Risque courant** du tableau des risques de la fiche d'un contrôle de projet |
 
-* d’identifier les risques majeurs,
-* de vérifier leur couverture par des contrôles,
-* de prioriser les efforts de conformité.
+La probabilité et l'impact se placent sur une grille de risques. Cette grille est la même pour tous les risques, ce qui garde les évaluations comparables. Comparer le risque initial et le risque résiduel mesure l'efficacité des contrôles et justifie les choix de remédiation. Dans un projet, le risque résiduel ne peut pas dépasser le risque initial.
 
-***
+Le risque courant reste égal au risque initial tant que le risque résiduel n'est pas évalué ou qu'aucun contrôle n'est lié au risque. Il se rapproche ensuite du risque résiduel à mesure que les tests des contrôles liés réussissent. Seul un risque dont le **Traitement du risque** est **Réduction du risque** peut recevoir des contrôles, et sa carte affiche alors le risque courant. Voir [Implémentation du projet](../projects/implement.md).
 
-## Création et description d’un risque
-
-{% columns %}
-{% column %}
-<figure><img src="../../../.gitbook/assets/compliance-library-risk-edit-form.png" alt="Fenêtre d'édition d'un risque avec le nom, la référence, la description et l'évaluation"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-Lors de la création ou de l’édition d’un risque, l’utilisateur renseigne :
-
-* **le nom et la référence du risque**
-* une **description** permettant de qualifier le scénario de risque
-* des **tags** pour faciliter la catégorisation
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Évaluation du risque
-
-Chaque risque fait l’objet de deux évaluations saisies, le risque initial et le risque résiduel, auxquelles s’ajoute un niveau calculé, le risque courant :
-
-### Risque initial
-
-Le **risque initial** correspond au niveau de risque **avant la mise en place des contrôles**.
-
-Il est évalué selon :
-
-* une **probabilité**
-* un **impact**
-
-Ces deux dimensions sont positionnées sur une **grille de risques** standardisée.
-
-***
-
-### Risque résiduel
-
-Le **risque résiduel** correspond au niveau de risque **après application des contrôles associés**.
-
-La comparaison entre risque initial et risque résiduel permet :
-
-* de mesurer l’efficacité des contrôles,
-* de visualiser la réduction du risque,
-* de justifier les choix de remédiation.
-
-À ce stade, la **grille de risques est fixe** et commune à l’ensemble des risques, afin de garantir une évaluation homogène et comparable.
-
-***
-
-### Risque courant
-
-Dans un projet, Dastra affiche aussi le **risque courant**. Il représente le niveau de risque à l’instant T, en fonction de l’état réel d’avancement des actions de remédiation et des contrôles. Il évolue donc entre le risque initial et le risque résiduel.
-
-Les trois niveaux sont visibles côte à côte dans la vue **Cartographie** de l’onglet **Risques** d’un projet (voir [Implémentation du projet](../projects/implement.md)).
-
-***
-
-## Association des contrôles
+## Associer des contrôles
 
 {% columns %}
 {% column %}
-Un risque doit être associé à un ou plusieurs **contrôles**, qui représentent les mesures mises en œuvre pour le maîtriser.
+Dans le tableau **Contrôles associés (n)**, cliquez sur **Associer des contrôles**, recherchez et sélectionnez les contrôles, puis validez. Pour retirer un contrôle, cliquez sur l'icône corbeille de sa ligne (**Supprimer**) : seul le lien est supprimé.
 
-L’association permet :
-
-* d’identifier clairement les leviers de réduction du risque,
-* de suivre l’impact des contrôles sur le risque résiduel,
-* d’assurer la traçabilité entre conformité et gestion des risques.
+L'association montre les leviers de réduction du risque et sert à suivre l'effet des contrôles sur le risque résiduel. Dans un projet, des contrôles ne se lient à un risque que si son **Traitement du risque** est **Réduction du risque**.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/compliance-library-risk-controls-search.png" alt="Recherche de contrôles à associer à un risque"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-3.png" alt="Recherche de contrôles à associer à un risque"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+## Associer des menaces
 
-## Association des menaces
+Dans le tableau **Menaces associées (n)**, cliquez sur **Associer des menaces** pour relier des menaces existantes, ou sur **Créer une menace** pour en créer une. Une menace décrit l'événement ou la cause qui peut déclencher le risque.
 
-Les risques peuvent également être reliés à des **menaces**, qui représentent les **événements ou causes** susceptibles de déclencher le risque.
+Par exemple, la menace « absence de supervision des logs IA » peut déclencher le risque « fuite d'informations via requêtes IA ». Le lien se gère aussi depuis la fiche d'une menace (voir [Menaces](threats.md)).
 
-Exemple :
+## Fusionner des risques
 
-* **Menace** : absence de supervision des logs IA
-* **Risque** : fuite d’informations via requêtes IA
+La bibliothèque de risques peut contenir des doublons, comme celles des contrôles et des tests.
 
-Cette distinction permet une analyse plus fine et plus structurée des scénarios de risque.
+1. Sélectionnez de 2 à 29 risques, puis cliquez sur **Fusionner** dans les actions groupées. L'action n'apparaît que sous 30 lignes sélectionnées. Dans la fiche d'un risque, utilisez **⋯** > **Fusionner**.
+2. Dans l'**Outil de fusion**, choisissez la **Version de référence** et les champs à reporter. La fusion reprend les tags, les contrôles et les menaces cochés.
 
-***
-
-## Fusion de risques
-
-Comme pour les contrôles et les tests, la bibliothèque de risques peut contenir des doublons. Sélectionnez au moins deux risques, puis cliquez sur **Fusionner** dans les actions groupées, ou sur **Fusionner** dans la fenêtre d’édition d’un risque. L’assistant est le même que pour les contrôles : choisissez la **version de référence** et les champs à reporter (voir [Contrôles](controls.md)). La fusion est irréversible.
-
-***
-
-## Pourquoi intégrer les risques dans la bibliothèque
-
-La centralisation des risques dans la bibliothèque permet :
-
-* une vision transverse des risques sur l’ensemble des frameworks
-* une meilleure cohérence dans leur évaluation
-* un lien direct entre risques, contrôles et exigences
-* un pilotage plus efficace de la conformité et de la sécurité
+Le fonctionnement est le même que pour les contrôles (voir [Contrôles](controls.md)). La fusion est irréversible.

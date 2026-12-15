@@ -1,52 +1,55 @@
 ---
 description: >-
-  Build your compliance framework or import a framework built by Dastra
+  Browse the frameworks of the library, open their page and choose how to create
+  one: template, file or custom creation.
 ---
 
 # Frameworks
 
-The **Frameworks** page of the Library is the entry point to the compliance approach in Dastra.\
-A framework represents a **structured compliance framework** (e.g. GDPR, E-Privacy, AI Act), bringing together requirements, controls, risks and threats.\
-These frameworks serve as a **common foundation** for building your compliance projects, harmonizing your practices and ensuring full traceability between regulatory obligations, operational controls and risk management.
+A framework gathers requirements, controls, risks and threats. You then add it to your compliance projects. It also carries a [scoring method](scoring.md), which sets how auditors assess its requirements.
 
-***
+## List of frameworks
 
-## 1. Side navigation of the compliance library
+Open **Compliance** > **Library** > **Frameworks**. The list shows the frameworks of your organization: those you created, those you imported from a Dastra template and those you imported from a file.
 
-<div align="center"><figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="List of the library frameworks with the side menu and the used frameworks gauge"><figcaption></figcaption></figure></div>
+<figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="List of the library frameworks with the side menu and the used frameworks gauge"><figcaption></figcaption></figure>
 
-The side menu groups the objects of the library in two groups, with the number of items of each entry:
+Use the search and the **Status** (draft or published) and **Framework language** filters. **View recycle bin** shows the frameworks moved to the recycle bin.
 
-* **Compliance** group:
-  * **Frameworks**: compliance frameworks (central library). The chapters and requirements that structure a framework are viewed in the framework page
-  * **Controls**: the central element linking requirements, tests and risks
-  * **Tests**: verifications that demonstrate the effectiveness of a control
-* **Risks** group:
-  * **Risks**: supports for risk assessment and monitoring
-  * **Threats**: events or scenarios that may materialize a risk
+Each card shows:
 
-At the bottom of the menu, the **used frameworks** gauge shows your consumption of framework credits.
+* the logo and the name of the framework;
+* **Version n** and, for a draft version, the **Draft** badge;
+* the **Update available** badge when a newer version of the source template exists (see [Framework versions](versions.md));
+* the number of requirements, controls, tests and risks.
 
-***
+The card menu offers **Detail**, **Edit** and **Export**. When the library is empty, the page directly offers **Import a framework** and **Create a framework**.
 
-## 2. List of frameworks
+At the bottom of the side menu, the gauge of used frameworks shows your consumption of credits. The quota is shared across the whole organization, not per workspace. The versions of a framework do not consume a credit.
 
-The central area displays the list of frameworks available in your environment:
+## Create and evolve a framework
 
-* Frameworks created by your organization
-* Frameworks imported from the Dastra library
-* Number of frameworks in your quota (note that the quota is shared at the account level, not the workspace level)
-* Filters by status (draft, published, etc.)
+Click **Create a framework**: the window offers to start from a template, to start from scratch or to import a file. The following pages detail each method, as well as versions and scoring.
 
-* Number of the current version of each framework and, for a framework created from a template, the **Update available** badge when a newer version of the source referential exists (see [Framework versions](versions.md))
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Dastra import and templates</strong></td><td>Start from a template of the library, or import a JSON or Excel file.</td><td><a href="import.md">import.md</a></td></tr><tr><td><strong>Create a custom framework</strong></td><td>Build your own framework chapter by chapter.</td><td><a href="custom.md">custom.md</a></td></tr><tr><td><strong>Framework versions</strong></td><td>Evolve a framework without changing the projects that use it.</td><td><a href="versions.md">versions.md</a></td></tr><tr><td><strong>Scoring method</strong></td><td>Choose how requirements are scored in audits, and set the thresholds.</td><td><a href="scoring.md">scoring.md</a></td></tr></tbody></table>
 
+## Framework page
 
+Click a card to open the page of the framework.
 
-When no framework is present, Dastra directly offers:
+<figure><img src="../../../../.gitbook/assets/compliance-frameworks-1.png" alt="Framework page with its tabs, the Publish and Edit buttons and the Actions menu"><figcaption></figcaption></figure>
 
-* [**Import a framework**](import.md)
-* [**Create a framework**](custom.md)
+Under the name, the page shows the version, the **Current version** mention and the status. The name and the logo can be edited directly in the header.
 
-{% hint style="info" %}
-Remember that the quota is shared across the entire organization, not per workspace. Keep an eye on your usage to avoid hitting the limits. The versions of a framework are not counted separately: creating or importing a version does not consume a framework credit.
-{% endhint %}
+The buttons at the top right are:
+
+* **Publish** or **Cancel publication**, depending on the status;
+* **Edit**, which opens the framework editor. It is disabled on a published version, whose requirements are locked: create a version to evolve them;
+* **Actions**: **Export** (PDF, Word, Excel, JSON, HTML or Markdown), **Create a copy** and **Move to recycle bin**. In the recycle bin, the menu offers **Restore** and **Delete**.
+
+The tabs present the content of the framework:
+
+* **Requirements**: the tree of chapters and requirements, read-only;
+* **Controls**, **Tests**, **Risks** and **Threats**: the objects attached to the framework (see [Controls](../controls.md), [Tests](../tests.md), [Risks](../risks.md) and [Threats](../threats.md));
+* **Detail**: the **General information** (status, language, website, description), **Scoring method** and **Version information** cards;
+* **Versions**: the history of versions.

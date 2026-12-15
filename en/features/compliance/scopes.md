@@ -1,100 +1,55 @@
 ---
 description: >-
-  Scopes make it possible to define the organizational field of application of
-  compliance projects.
+  A scope groups organizational units to define the field of application of a
+  compliance project. Create and reuse them.
 ---
 
 # Scopes
 
-They are used to group **organizational units** together in order to apply a compliance approach to all or part of the organization.
+A scope groups organizational units to indicate which part of the organization a compliance project applies to. It determines where compliance applies, not what applies: it does not change the frameworks.
 
-A scope answers a simple question:
+A scope is defined from the organizational units of the workspace. It can represent the entire company (for example _Global_), a division or a department (_IT_, _HR_), a site, a subsidiary or an activity. Units can be selected one by one or in groups, respecting their hierarchy.
 
-> _Which organizational entities does this compliance project apply to?_
+## Where the scope is used
 
-***
+* Every compliance project has a scope, which is required. You choose it when you create the project, where the selector also offers **Create a scope**, and you can change it afterwards in the project settings.
+* The compliance dashboard can be filtered by **Scopes** and shows the **Compliance by Scope** widget (see [Compliance](README.md#statistics)).
+* Audits show the scope of the project.
 
-## Role of scopes in Dastra
+A single scope can serve several projects: you can thus apply the same framework to several parts of the organization and compare their results.
 
-In Dastra, scopes are used exclusively in **compliance projects**.\
-They make it possible to:
+## List of scopes
 
-* precisely target the entities concerned,
-* adapt the requirements, controls and tests to the right level,
-* structure compliance according to the organizational reality.
+**Compliance** > **Scopes** shows the scopes of the workspace in a table, with in particular their name, their organizational units, their creator and their creation date. Click a row to open the scope. The row menu offers **Edit** and **Delete**.
 
-A scope does not modify the frameworks:\
-it **determines where** compliance applies, not **what** applies.
+## Create a scope
 
-***
+{% columns %}
+{% column %}
+1. In **Compliance** > **Scopes**, click **Create a scope**. A panel opens on the right.
+2. Fill in the **Name** of the scope (required), for example _Global_ or _IT & Security_.
+3. If you wish, add a **Description**.
+4. Select the **Organizational Units linked to the scope**. A scope must contain at least one unit. The selector offers **Select all entities** and **Clear**.
+5. Save.
 
-## A flexible organizational breakdown
+For a scope already in use, the panel also lists the **Linked projects**: click a project to open it.
+{% endcolumn %}
 
-A scope is defined from the **organizational units** that exist in the workspace.
+{% column %}
+<figure><img src="../../.gitbook/assets/compliance-scopes-1.png" alt="Scope creation panel with the name, the description and the organizational units"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
-It can represent:
+Example of a scope for the whole company:
 
-* the entire company (e.g. _Global_)
-* a division or a department (e.g. _IT_, _HR_)
-* a site, a subsidiary or a specific activity
-
-Organizational units can be selected individually or in groups, respecting their hierarchy.
-
-***
-
-## Creating a scope
-
-When creating a scope, the user provides:
-
-* **the name of the scope** (e.g. _Global_, _IT & Security_)
-* an **optional description**
-* the **organizational units** included in the scope (mandatory)
-
-<figure><img src="../../.gitbook/assets/image-456.png" alt="Scope creation window"><figcaption></figcaption></figure>
-
-A scope must always contain **at least one organizational unit**.
-
-***
-
-## Example of a scope
-
-Example:
-
-* **Name**: Global
-* **Description**: The entire company
-* **Organizational units**:
-  * Global
-  * HR
-  * IT
-  * Factory
-  * Sub / Service
-
-This scope can then be selected in a compliance project to indicate that it applies to the entire organization.
-
-***
+| Field | Value |
+| --- | --- |
+| Name | Global |
+| Description | The entire company |
+| Organizational units | Global, HR, IT, Factory, Sub / Service |
 
 ## Best practices
 
-* Create a **global scope** for cross-cutting approaches
-* Create **more restricted scopes** for targeted projects
-* Reuse scopes across projects to ensure consistency
-* Name scopes in an explicit and business-oriented way
-
-***
-
-## Link with compliance projects
-
-Scopes are selected **when creating a compliance project**.
-
-They make it possible to:
-
-* apply the same framework to several entities,
-* track compliance by scope,
-* compare results between different parts of the organization.
-
-***
-
-## Summary
-
-Scopes are an **organizational framing tool**.\
-They make it possible to align compliance with the actual structure of the company, without adding complexity to the referentials.
+* Create a global scope for cross-cutting initiatives and narrower scopes for targeted projects.
+* Reuse scopes across projects to keep results comparable.
+* Give scopes explicit names that business teams recognize.
