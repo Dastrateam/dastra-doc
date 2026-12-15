@@ -37,6 +37,23 @@ To find the link again or to disable it later, open the template's page and clic
 
 <figure><img src="../../.gitbook/assets/questionnaires-schedule-5.png" alt="Link sharing settings window with the sharing switch and the link to copy"><figcaption><p>The link sharing settings of a template</p></figcaption></figure>
 
+#### What the respondent sees
+
+The respondent enters their email address, then states the organization they are answering for. This question comes before every new questionnaire, whether or not the respondent has an account in the template's workspace.
+
+* A respondent without an account who opens the link for the first time fills in **Fullname** and **Organization** on the same screen.
+* In the other cases, a **Which organization are you answering for?** screen shows the **Organization** field alone. This applies to a respondent who has an account, to a respondent who has already answered this template, and to a click on **Create a new response** in the list of their last active questionnaires.
+
+The **Organization** field is required and limited to 120 characters: the **Continue** button stays disabled while it is empty. For a respondent who has an account, it is prefilled with the name of the link's organizational unit when that unit is an entity, or with the name of the first entity above it in the organization chart when it is a department. The respondent can change this value.
+
+#### Name of the generated questionnaire
+
+The questionnaire is named after the organization, followed by the respondent's name in brackets, without the template name: for example "Acme Consulting (Jean-Marc Dupont)". In the list of questionnaires of a template, you can see at a glance which organization was assessed and who answered. This name also appears in the creation notification and in the export of the list.
+
+The respondent's name is the name of their Dastra account, or the one they typed on their first access. A respondent without an account who comes back keeps the name of their previous response. A name longer than 150 characters is shortened: only the respondent's name is cut and ends with "...", and the organization stays whole. You can rename the questionnaire from its page.
+
+The organization is kept only in the name of the questionnaire: there is no dedicated column or filter. Questionnaires created by email invitation keep the name you give them when scheduling, and questionnaires generated before version 3.0.1 are not renamed.
+
 ### AI-assisted response
 
 **AI-assisted response**: save time by generating a questionnaire response with AI. This is a creation mode, not an action inside a questionnaire that is already open. It is greyed out when the AI feature for questionnaires is not enabled for your organization.

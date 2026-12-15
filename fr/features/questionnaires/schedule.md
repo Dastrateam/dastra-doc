@@ -37,6 +37,23 @@ Pour retrouver le lien ou le désactiver plus tard, ouvrez la page du modèle et
 
 <figure><img src="../../.gitbook/assets/questionnaires-schedule-5.png" alt="Fenêtre Paramètres du lien d'invitation avec l'interrupteur de partage et le lien à copier"><figcaption><p>Les paramètres du lien d'invitation d'un modèle</p></figcaption></figure>
 
+#### Ce que voit le répondant
+
+Le répondant saisit son adresse e-mail, puis indique l'organisation pour laquelle il répond. Cette question est posée avant chaque nouveau questionnaire, que le répondant ait ou non un compte dans l'espace de travail du modèle.
+
+* Un répondant sans compte qui accède au lien pour la première fois renseigne **Nom et prénom** et **Organisation** sur le même écran.
+* Dans les autres cas, un écran **Pour quelle organisation répondez-vous ?** n'affiche que le champ **Organisation**. C'est le cas d'un répondant qui a un compte, d'un répondant qui a déjà répondu à ce modèle et d'un clic sur **Créer une nouvelle réponse** dans la liste **Vos derniers questionnaires actifs**.
+
+Le champ **Organisation** est obligatoire et limité à 120 caractères : le bouton **Continuer** reste désactivé tant qu'il est vide. Pour un répondant qui a un compte, il est prérempli avec le nom de l'unité organisationnelle du lien si c'est une entité, ou avec le nom de la première entité au-dessus d'elle dans l'organigramme si c'est un département. Le répondant peut modifier cette valeur.
+
+#### Nom du questionnaire généré
+
+Le questionnaire porte le nom de l'organisation, suivi du nom du répondant entre parenthèses, sans le nom du modèle : par exemple « Acme Conseil (Jean-Marc Dupont) ». Dans la liste des questionnaires d'un modèle, vous repérez ainsi l'organisation évaluée et la personne qui a répondu. Ce nom figure aussi dans la notification de création et dans l'export de la liste.
+
+Le nom du répondant est celui de son compte Dastra, ou celui qu'il a saisi à son premier accès. Un répondant sans compte qui revient garde le nom de sa réponse précédente. Un nom de plus de 150 caractères est raccourci : seul le nom du répondant est coupé et terminé par « ... », l'organisation reste entière. Vous pouvez renommer le questionnaire depuis sa page.
+
+L'organisation n'est conservée que dans le nom du questionnaire : il n'existe ni colonne ni filtre dédiés. Les questionnaires créés par invitation e-mail gardent le nom que vous leur donnez à la planification, et les questionnaires générés avant la version 3.0.1 ne sont pas renommés.
+
 ### Réponse assistée par IA
 
 **Réponse assistée par IA** : gagnez du temps en générant une réponse au questionnaire avec l'IA. Ce mode est un mode de création, et non une action dans un questionnaire déjà ouvert. Il est grisé lorsque la fonctionnalité d'IA pour les questionnaires n'est pas activée pour votre organisation.
@@ -133,8 +150,3 @@ Vous ne pouvez lier un questionnaire qu'à un seul objet dans Dastra.
 ## Accès direct à l'AIPD depuis un traitement
 
 Pour les questionnaires de type PIA, vous pouvez lancer l'analyse d'impact depuis la fiche d'un traitement. Dans l'étape **Analyse d'impact** du traitement, le bouton **Créer un PIA** ouvre le questionnaire correspondant sans quitter le contexte du traitement.
-
-## Générer un plan d'actions à partir d'un questionnaire
-
-## Valider un questionnaire
-

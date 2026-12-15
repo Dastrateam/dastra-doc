@@ -121,6 +121,19 @@ The **Move to recycle bin** action is available for requests and for processing 
 Example: notify several people when a task is created. Choose the **Task** object type and, depending on the task's conditions (for example a tag being added), add a **Send notification** action.
 {% endhint %}
 
+### Schedule a response to a questionnaire
+
+The **Schedule a response to a questionnaire** action creates a questionnaire from a template when the rule triggers. You fill in the **Questionnaire template**, the **Questionnaire label**, the **Organizational unit** (for rules on a repository object), the respondents, the approvers, the deadline and, if needed, the automatic notification with its invitation message.
+
+The **Disable review step** switch, placed under the **Questionnaire label**, is the same option as in manual scheduling (see [Schedule a questionnaire](../questionnaires/schedule.md)). It is off by default, including for actions that were already saved.
+
+* **Switch on**: the questionnaire created by the rule is published as soon as all the required respondents have finalized it, without going through the **Pending validation** state, and the approvers receive no review request.
+* **Switch off**: the questionnaire follows the usual path described in [Validate a questionnaire](../questionnaires/validate.md).
+
+The option belongs to each action: a rule with two actions of this type can turn it on for one only. Choosing at least one approver remains required in both cases, and the approvers you choose remain responsible for the questionnaire. To change the option of questionnaires that are already scheduled, use their scheduling window in the Questionnaires module.
+
+<figure><img src="../../.gitbook/assets/workflow-rules-plan-questionnaire-1.png" alt="Schedule a response to a questionnaire action with the Disable review step switch" width="600"><figcaption><p>The Disable review step switch in the scheduling action</p></figcaption></figure>
+
 ### Organizational unit of a created task
 
 The **Add a task** action includes an **Organizational unit** field that determines the unit to which the created task is attached:
