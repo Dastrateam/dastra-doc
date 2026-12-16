@@ -13,7 +13,7 @@ Notifications in Dastra keep you informed of important activity on your processi
 There are **two types of notifications**, independent of each other:
 
 1. **The notification panel**, opened by the notifications icon at the top right of the screen. It shows the recent activity of the workspace in the application.
-2. **Email notifications**. Each user chooses the events they receive on the **Notifications center** page, and their role determines the modules for which these emails are sent.
+2. **Email notifications**. Each user chooses the events they receive on the **Notifications center** page. Independently of that choice, their role can send them a summary of the activity of each module.
 
 {% hint style="warning" %}
 Despite its name, the **Notifications center** page of your avatar menu does not configure the notification panel of the application. The events you turn on or off there only apply to emails.
@@ -37,7 +37,7 @@ Example: "The processing activity Recruitment management has been modified".
 
 ## Email notifications
 
-An activity email depends on two settings: the **Notification** permission of your role, set by an administrator, and your personal preferences, which you manage from your profile.
+Dastra sends activity emails based on two settings: the **Notification** permission of your role, set by an administrator, and your personal preferences, which you manage from your profile.
 
 ### How to customize your notifications
 
@@ -55,27 +55,25 @@ Email notifications are ideal for being alerted to actions that need a quick res
 
 ### Role and preferences
 
-These two settings work at different levels:
+These two settings are independent, and each one triggers its own emails:
 
-* The **Notification** permission of the role is set per module. An administrator ticks it or not in **Organisation Configuration** > **Roles and permissions**. It turns the emails of that module on or off for all users who have that role.
-* Your preferences are set per event. Each user turns each event on or off on the **Notifications center** page.
+* The **Notification** permission of the role is set per module. An administrator ticks it or not in **Organisation Configuration** > **Roles and permissions**. When it is ticked, users who have that role automatically receive an email summarizing the activity of the module, compiled about one hour after the last activity. Their preferences have no effect on this summary.
+* Your preferences are set per event, on the **Notifications center** page. Each event that is on sends you an email, whether or not the **Notification** box of the module is ticked in your role.
 
-You receive an email only when both are on:
+| **Notification** box of the module in your role | Event in your preferences | Emails received                                       |
+| ----------------------------------------------- | ------------------------- | ----------------------------------------------------- |
+| Ticked                                          | On                        | The activity summary of the module and the event email. |
+| Ticked                                          | Off                       | The activity summary of the module only.              |
+| Not ticked                                      | On                        | The event email only.                                 |
+| Not ticked                                      | Off                       | No email, except automatic notifications.             |
 
-| **Notification** box of the module in your role | Event in your preferences | Result                                                                               |
-| ----------------------------------------------- | ------------------------- | ------------------------------------------------------------------------------------ |
-| Ticked                                          | On                        | You receive a compiled email, about one hour after the last activity on the module. |
-| Ticked                                          | Off                       | No email for this event.                                                             |
-| Not ticked                                      | On                        | No email for this module, even though the switch is on in your preferences.         |
-| Not ticked                                      | Off                       | No email.                                                                            |
-
-The two settings are not linked. Ticking the **Notification** box in a role turns on no event in users' preferences, and unticking it turns none off. The **Notifications center** page shows every switch, whatever your role: a switch that is on does not guarantee that an email is sent.
+The two settings are not linked. Ticking or unticking the **Notification** box in a role does not change users' preferences. The **Notifications center** page shows every switch, whatever your role.
 
 {% hint style="info" %}
-Example: your role has the **Notification** box ticked for the Tasks module, but not for the Processing activities module. You receive the emails of the task events you turned on. You receive no email about processing activities, even if every event of the Processing activity category is on in your preferences.
+Example: your role has the **Notification** box ticked for the Tasks module, but not for the Processing activities module, and you turned off every task event. You still receive the activity summary of tasks. For processing activities, you only receive the emails of the events that are on in the Processing activity category.
 {% endhint %}
 
-[Automatic notifications](#automatic-notifications) are the exception: they are sent even if the event is turned off in your preferences.
+[Automatic notifications](#automatic-notifications) are sent even if the event is turned off in your preferences.
 
 ### Notification categories
 
@@ -128,7 +126,7 @@ Some notifications are **systemic**: Dastra sends them by email even if you turn
 * Invitation to complete the **record of processing activities**
 * Immediate sending of a **scheduled invitation** (if the option is enabled)
 
-Mentions (@name) in a comment or a task are not systemic. Like the other events of the Comment and Task categories, they follow the rule of the role and your preferences.
+Mentions (@name) in a comment or a task are not systemic. Like the other events of the Comment and Task categories, they depend on your preferences.
 
 ## Best practices
 
@@ -144,11 +142,10 @@ Mentions (@name) in a comment or a task are not systemic. Like the other events 
 
 Check these points in order:
 
-1. Your role: ask an administrator whether the **Notification** box is ticked for the module concerned in your role (**Organisation Configuration** > **Roles and permissions**). Without it, you receive no email for that module, even if the event is on in your preferences.
-2. Your preferences: in **Notifications center**, from your avatar menu, check that the event is on.
+1. Your preferences: in **Notifications center**, from your avatar menu, check that the event is on.
+2. The activity summary: if you expect the summary of a module, ask an administrator whether the **Notification** box of that module is ticked in your role (**Organisation Configuration** > **Roles and permissions**). The summary is sent about one hour after the last activity on the module.
 3. Who performed the action: by default, you do not receive notifications for actions that you perform yourself.
-4. The sending delay: the email is compiled and sent about one hour after the last activity on the module.
-5. Your mailbox: make sure that Dastra emails are not redirected to your "Promotions" or "Spam" folder.
+4. Your mailbox: make sure that Dastra emails are not redirected to your "Promotions" or "Spam" folder.
 
 ### Can I receive a monthly summary?
 
