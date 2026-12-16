@@ -45,7 +45,7 @@ Om een vragenlijst te benadrukken, klikt u op het speldpictogram. Vastgepinde vr
 
 ## Impact van de organisatorische eenheid op de antwoorden
 
-De bezoekers van uw Trust Center kunnen alle vragenlijsten beantwoorden die voor hen beschikbaar zijn gesteld. De antwoorden worden opgeslagen in de module Vragenlijsten en gekoppeld aan de organisatorische eenheid van het Trust Center (zie [Startpagina en algemene configuratie](home.md)).
+De bezoekers van uw Trust Center kunnen alle vragenlijsten beantwoorden die voor hen beschikbaar zijn gesteld. De antwoorden worden opgeslagen in de module Vragenlijsten en gekoppeld aan de organisatorische eenheid van het Trust Center (zie [Startpagina en algemene configuratie](home.md)). Net als bij een deellink geeft elke bezoeker aan voor welke organisatie hij antwoordt, en het antwoord wordt genoemd naar die organisatie, gevolgd door zijn naam (zie [Wat de respondent ziet](../../questionnaires/schedule.md#wat-de-respondent-ziet)).
 
 {% hint style="info" %}
 Om in een Trust Center te kunnen werken, moet voor een vragenlijst delen via een link zijn geactiveerd. Is dat niet het geval, dan wordt delen via een link automatisch geactiveerd wanneer u de vragenlijst toevoegt. Het kan niet meer worden gedeactiveerd zolang de vragenlijst in een Trust Center staat.

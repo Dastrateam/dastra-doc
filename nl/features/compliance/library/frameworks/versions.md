@@ -8,7 +8,7 @@ description: >-
 
 Elk kader in de bibliotheek heeft versies. Een versie heeft een automatisch toegekend nummer (_Versie 1_, _Versie 2_ enzovoort), een versieopmerking en een status (concept of gepubliceerd). Met versies laat u een kader evolueren (wijziging van de regelgeving, toegevoegde of herformuleerde vereisten, hergroepeerde hoofdstukken) zonder de conformiteitsprojecten te wijzigen die een eerdere versie gebruiken.
 
-<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="Kop van een kader met het versienummer, het label Huidige versie en de status Gepubliceerd"><figcaption><p>Het versienummer, het label Huidige versie en de status staan onder de naam van het kader</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="Kop van een kader met het versienummer, het label Huidige versie en de status Gepubliceerd" width="300"><figcaption><p>Het versienummer, het label Huidige versie en de status staan onder de naam van het kader</p></figcaption></figure>
 
 ***
 
@@ -51,9 +51,9 @@ Afhankelijk van de status biedt het actiemenu van elke versie:
 3. Het venster toont het automatisch toegekende nummer (**Nieuwe versie:** _Versie n_). Voer eventueel **Versieopmerkingen** in (maximaal 3.000 tekens), bijvoorbeeld _Regelgevende update 2026_.
 4. Klik op **Valideren**.
 
-De versie kopieert de structuur van het kader (hoofdstukken, vereisten en gekoppelde controles) en wordt aangemaakt als concept. Ze opent meteen: klik op **Bewerken** om de hoofdstukken en vereisten te laten evolueren (zie [Een eigen kader aanmaken](custom.md)).
+De versie kopieert de structuur van het kader (hoofdstukken, vereisten en gekoppelde controles) en wordt aangemaakt als **concept**. Ze behoudt ook de [scoremethode](scoring.md), de drempels en de kernmaatregelen van de oorspronkelijke versie. Ze opent meteen: klik op **Bewerken** om de hoofdstukken en vereisten te laten evolueren (zie [Een eigen kader aanmaken](custom.md)).
 
-Met de knop **Een nieuwe versie importeren** op het tabblad **Versies** maakt u ook een versie aan op basis van een JSON- of Excel-bestand.
+Met de knop **Een nieuwe versie importeren** op het tabblad **Versies** maakt u een versie aan op basis van een JSON- of Excelbestand. In tegenstelling tot een versie die met **Een nieuwe versie aanmaken** is gemaakt, wordt ze **gepubliceerd** aangemaakt en wordt ze de huidige versie, net als bij een update vanuit het bronsjabloon. De scoremethode en de drempels van het bestand worden genegeerd: de versie behoudt die van de vorige versie. De kernmaatregelen van het bestand worden wel toegepast, en een bestand zonder kolom **Kernmaatregel** verwijdert die van de vereisten die het bevat. Voor de knop is het importrecht op de bibliotheek vereist.
 
 U kunt de versieopmerking op elk moment wijzigen via het actiemenu van de versie (**Versienotitie bewerken**).
 
@@ -70,8 +70,14 @@ De versies van een kader worden niet apart geteld in het frameworkquotum: een ve
 * **Verwijderen**: alleen een conceptversie kan worden verwijderd. De andere versies van het kader worden niet beïnvloed.
 
 {% hint style="warning" %}
-De vereisten van een gepubliceerde versie zijn vergrendeld: de knop **Bewerken** is uitgeschakeld. Maak een versie aan om de hoofdstukken of vereisten te wijzigen. De naam, het logo en de beschrijving van het kader (tabblad **Details**) blijven bewerkbaar op een gepubliceerde versie.
+De vereisten van een gepubliceerde versie zijn vergrendeld: de knop **Bewerken** is uitgeschakeld. Maak een versie aan om de hoofdstukken of vereisten te wijzigen. De naam, het logo en de beschrijving van het kader blijven bewerkbaar op een gepubliceerde versie, net als de **Taal van het kader**, de **Website url** en, afhankelijk van uw abonnement, de **Scoremethode** (tabblad **Details**).
 {% endhint %}
+
+***
+
+## Scoremethode en versies
+
+De scoremethode van een kader is vergrendeld zodra er een audit bestaat op de versie, ook een gearchiveerde audit: om ze te wijzigen, maakt u een nieuwe versie aan, die de methode en de drempels behoudt maar nog geen audit heeft. De drempels blijven altijd bewerkbaar en leiden tot een herberekening van de audits die niet zijn gearchiveerd. Zie [Scoremethode](scoring.md).
 
 ***
 
@@ -83,16 +89,18 @@ Deze versie wordt de versie die standaard wordt aangeboden en geïnstalleerd wan
 
 ***
 
-## Bijwerken vanuit het bronreferentiekader
+## Bijwerken vanuit het bronsjabloon
 
-Als een kader is aangemaakt op basis van een sjabloon en er een nieuwere versie van dat bronreferentiekader beschikbaar is:
+Als een kader is aangemaakt op basis van een sjabloon en er een nieuwere versie van het bronsjabloon beschikbaar is:
 
 * toont de kaderkaart in de lijst het label **Beschikbare update**,
 * toont de kaderpagina de banner _Een nieuwere versie van de bronnent repository is beschikbaar_, gevolgd door de link **bijwerken**.
 
-Klik op **bijwerken** om het venster **Bijwerken vanuit het bronreferentiekader** te openen. Het toont een voorbeeld van de wijzigingen in controles, tests, risicoscenario's en bedreigingen. Items die uit het bronreferentiekader zijn verwijderd, zijn gemarkeerd met het label **Verwijderd uit de bron**.
+Klik op **bijwerken** om het venster **Bijwerken vanuit het bronreferentiekader** te openen. Het toont een voorbeeld van de wijzigingen in controles, tests, risicoscenario's en bedreigingen. Items die uit de bron zijn verwijderd, zijn gemarkeerd met het label **Verwijderd uit de bron**.
 
 Klik op **Valideren**: op basis van de bron wordt een gepubliceerde versie van het kader aangemaakt, die de huidige versie wordt. Eerdere versies en de projecten die ze gebruiken, worden niet beïnvloed.
+
+De nieuwe versie behoudt de scoremethode en de drempels van het kader en neemt die van het bronsjabloon niet over. Elke vereiste die in de bron voorkomt, neemt wel haar eigenschap als kernmaatregel over.
 
 ***
 
@@ -106,7 +114,7 @@ Wanneer een kader aan een project wordt toegevoegd (**Een kader aan het project 
 
 In het projectoverzicht toont de kaart van elk kader het nummer van de gebruikte versie. Het label **Beschikbare update** geeft aan dat het project een versie gebruikt die niet meer de huidige versie van het kader is.
 
-<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Kaderkaart in een project met het versienummer en het label Beschikbare update"><figcaption><p>Het label Beschikbare update markeert een project dat aan een eerdere versie van het kader is gekoppeld</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Kaderkaart in een project met het versienummer en het label Beschikbare update" width="320"><figcaption><p>Het label Beschikbare update markeert een project dat aan een eerdere versie van het kader is gekoppeld</p></figcaption></figure>
 
 ### Een project naar een andere versie verplaatsen
 

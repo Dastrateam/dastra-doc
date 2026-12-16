@@ -121,6 +121,19 @@ De actie **Naar de prullenbak verplaatsen** is beschikbaar voor verzoeken en voo
 Voorbeeld: meerdere personen op de hoogte stellen wanneer een taak wordt aangemaakt. Kies het objecttype Taak en voeg, afhankelijk van de voorwaarden van de taak (bijvoorbeeld een tag die wordt toegevoegd), een actie **Een melding verzenden** toe.
 {% endhint %}
 
+### Een antwoord op een vragenlijst plannen
+
+De actie **Een antwoord op een vragenlijst plannen** maakt een vragenlijst aan op basis van een sjabloon wanneer de regel wordt geactiveerd. U vult het **Sjabloon van de vragenlijst**, de **Naam van de vragenlijst**, de **Organisatorische eenheid** (voor regels op een repositoryobject), de respondenten, de goedkeurders, de deadline en, indien nodig, de automatische melding met het bijbehorende uitnodigingsbericht in.
+
+De schakelaar **Beoordelingsstap uitschakelen**, onder de **Naam van de vragenlijst**, is dezelfde optie als bij handmatig plannen (zie [Een audit of PIA plannen](../questionnaires/schedule.md)). Hij is standaard uitgeschakeld, ook voor acties die al waren opgeslagen.
+
+* **Ingeschakeld**: de door de regel aangemaakte vragenlijst wordt gepubliceerd zodra alle vereiste respondenten haar hebben afgerond, zonder de status **In afwachting van validatie** te doorlopen, en de goedkeurders ontvangen geen beoordelingsverzoek.
+* **Uitgeschakeld**: de vragenlijst volgt het gebruikelijke traject dat is beschreven in [Een vragenlijst valideren](../questionnaires/validate.md).
+
+De optie hoort bij elke actie afzonderlijk: bij een regel met twee acties van dit type kunt u haar voor slechts één van beide inschakelen. Het kiezen van minstens één goedkeurder blijft in beide gevallen verplicht, en de goedkeurders die u kiest blijven verantwoordelijk voor de vragenlijst. Om de optie te wijzigen voor vragenlijsten die al zijn gepland, gebruikt u hun planningsvenster in de module Vragenlijsten.
+
+<figure><img src="../../.gitbook/assets/workflow-rules-plan-questionnaire-1.png" alt="Actie Een antwoord op een vragenlijst plannen met de schakelaar Beoordelingsstap uitschakelen" width="600"><figcaption><p>De schakelaar Beoordelingsstap uitschakelen in de planningsactie</p></figcaption></figure>
+
 ### Organisatie-eenheid van een aangemaakte taak
 
 De actie **Voeg een taak toe** bevat een veld **Organisatorische eenheid** dat bepaalt aan welke eenheid de aangemaakte taak wordt gekoppeld:

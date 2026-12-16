@@ -21,9 +21,11 @@ De volgende onderdelen worden ontgrendeld wanneer de overeenkomstige functie is 
 * **Vragenlijsten**: zie [Vragenlijsten](questionnaires.md).
 * **Verzoeken van betrokkenen**: zie [Verzoeken van betrokkenen](data-subject-requests.md).
 * **Documenten**: zie [Bijlagen](attachments.md).
+* **Verwerkingsregister**: zie [Register van verwerkingen](ropa.md).
 * **Conformiteit**: zie [Het conformiteitsproject weergeven](#het-conformiteitsproject-weergeven) op deze pagina.
+* **Verwerkers**: zie [Subverwerkers](subprocessors.md).
 
-De andere functies worden met een selectievakje ingeschakeld, zonder eigen onderdeel: het [Verwerkingsregister](ropa.md), het [Organigram](org-chart.md), de [Contacten](contacts.md) en de [AI-systemen](ai-systems.md).
+De andere functies worden met een selectievakje ingeschakeld, zonder eigen onderdeel: het [Organigram](org-chart.md), de [Contacten](contacts.md) en de [AI-systemen](ai-systems.md).
 
 <figure><img src="../../../.gitbook/assets/trust-center-configuration-1.png" alt="Actiebalk van de bewerkingspagina van een Trust Center in concept"><figcaption><p>De knoppen van de bewerkingspagina van een Trust Center in concept</p></figcaption></figure>
 

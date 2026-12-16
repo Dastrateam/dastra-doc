@@ -1,50 +1,55 @@
 ---
 description: >-
-  Bouw uw eigen conformiteitskader of importeer een kader dat door Dastra is
-  opgesteld.
+  Blader door de kaders van de bibliotheek, open hun pagina en kies hoe u er een
+  aanmaakt: sjabloon, bestand of eigen kader.
 ---
 
 # Kaders
 
-De pagina **Kaders** van de bibliotheek is het startpunt van de conformiteitsaanpak in Dastra.
-Een kader is een gestructureerd conformiteitskader (bijvoorbeeld AVG, e-Privacy, AI-verordening) dat vereisten, controles, risico's en bedreigingen bundelt.
-Deze kaders vormen de gemeenschappelijke basis voor uw conformiteitsprojecten, brengen uw werkwijzen op één lijn en waarborgen de volledige traceerbaarheid tussen wettelijke verplichtingen, operationele controles en risicobeheer.
+Een kader bundelt vereisten, controles, risico's en bedreigingen. U voegt het daarna toe aan uw conformiteitsprojecten. Het bevat ook een [scoremethode](scoring.md), die bepaalt hoe auditors de vereisten beoordelen.
 
-***
+## Lijst van kaders
 
-## 1. Zijmenu van de conformiteitsbibliotheek
+Open **Conformiteit** > **Bibliotheek** > **Kaders**. De lijst toont de kaders van uw organisatie: die u hebt aangemaakt, die u uit een Dastra-sjabloon hebt geïmporteerd en die u uit een bestand hebt geïmporteerd.
 
-<div align="center"><figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="Lijst van de kaders van de bibliotheek met het zijmenu en de meter van de gebruikte frameworks"><figcaption></figcaption></figure></div>
+<figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="Lijst van de kaders van de bibliotheek met het zijmenu en de meter van de gebruikte kaders"><figcaption></figcaption></figure>
 
-Het zijmenu groepeert de objecten van de bibliotheek in twee groepen, met het aantal items van elke ingang:
+Gebruik de zoekfunctie en de filters **Status** (concept of gepubliceerd) en **Taal van het kader**. **Prullenbak bekijken** toont de kaders die naar de prullenbak zijn verplaatst.
 
-* Groep **Conformiteit**:
-  * **Kaders**: conformiteitskaders (centrale bibliotheek). De hoofdstukken en vereisten die een kader structureren, bekijkt u op de pagina van het kader
-  * **Controles**: het centrale element dat vereisten, tests en risico's met elkaar verbindt
-  * **Tests**: verificaties die de doeltreffendheid van een controle aantonen
-* Groep **Risico's**:
-  * **Risico's**: hulpmiddelen om risico's te beoordelen en op te volgen
-  * **Bedreigingen**: gebeurtenissen of scenario's waarin een risico zich kan voordoen
+Elke kaart toont:
 
-Onderaan het menu toont de meter **gebruikte kaders** uw verbruik van frameworkcredits.
+* het logo en de naam van het kader;
+* **Versie n** en, voor een conceptversie, het label **Concept**;
+* het label **Beschikbare update** wanneer er een nieuwere versie van het bronsjabloon bestaat (zie [Versies van een kader](versions.md));
+* het aantal vereisten, controles, tests en risico's.
 
-***
+Het menu van de kaart biedt **Details**, **Bewerken** en **Exporteren**. Als de bibliotheek leeg is, biedt de pagina rechtstreeks **Een kader importeren** en **Een kader aanmaken** aan.
 
-## 2. Lijst van kaders
+Onderaan het zijmenu toont de meter van de gebruikte kaders uw verbruik van credits. Het quotum wordt gedeeld door de hele organisatie, niet per werkruimte. De versies van een kader verbruiken geen credit.
 
-Het middengedeelte toont de lijst van kaders die in uw omgeving beschikbaar zijn:
+## Een kader aanmaken en laten evolueren
 
-* Kaders die uw organisatie heeft aangemaakt
-* Kaders die uit de Dastra-bibliotheek zijn geïmporteerd
-* Aantal kaders binnen uw quotum (het quotum wordt gedeeld op accountniveau, niet per werkruimte)
-* Filters op status (concept, gepubliceerd enzovoort)
-* Nummer van de huidige versie van elk kader en, voor een kader dat op basis van een sjabloon is aangemaakt, het label **Beschikbare update** wanneer er een nieuwere versie van het bronreferentiekader bestaat (zie [Versies van een kader](versions.md))
+Klik op **Een kader aanmaken**: het venster biedt aan om te beginnen vanaf een sjabloon, vanaf nul of met een geïmporteerd bestand. De volgende pagina's beschrijven elke methode, evenals versies en scoring.
 
-Als er nog geen kader is, biedt Dastra rechtstreeks aan om:
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Dastra-import en sjablonen</strong></td><td>Begin met een sjabloon uit de bibliotheek, of importeer een JSON- of Excelbestand.</td><td><a href="import.md">import.md</a></td></tr><tr><td><strong>Een eigen kader aanmaken</strong></td><td>Bouw uw eigen kader hoofdstuk per hoofdstuk op.</td><td><a href="custom.md">custom.md</a></td></tr><tr><td><strong>Versies van een kader</strong></td><td>Laat een kader evolueren zonder de projecten te wijzigen die het gebruiken.</td><td><a href="versions.md">versions.md</a></td></tr><tr><td><strong>Scoremethode</strong></td><td>Kies hoe vereisten in audits een score krijgen en stel de drempels in.</td><td><a href="scoring.md">scoring.md</a></td></tr></tbody></table>
 
-* [**Een kader importeren**](import.md)
-* [**Een kader aanmaken**](custom.md)
+## Pagina van een kader
 
-{% hint style="info" %}
-Het quotum geldt voor de hele organisatie, niet voor één werkruimte. Houd uw verbruik in de gaten om de limieten niet te bereiken. De versies van een kader worden niet apart geteld: een versie aanmaken of importeren kost geen frameworkcredit.
-{% endhint %}
+Klik op een kaart om de pagina van het kader te openen.
+
+<figure><img src="../../../../.gitbook/assets/compliance-frameworks-1.png" alt="Pagina van een kader met de tabbladen, de knoppen Publiceren en Bewerken en het menu Acties"><figcaption></figcaption></figure>
+
+Onder de naam toont de pagina de versie, de vermelding **Huidige versie** en de status. De naam en het logo kunt u rechtstreeks in de koptekst bewerken.
+
+De knoppen rechtsboven zijn:
+
+* **Publiceren** of **Publicatie annuleren**, afhankelijk van de status;
+* **Bewerken**, dat de editor van het kader opent. De knop is uitgeschakeld voor een gepubliceerde versie, waarvan de vereisten vergrendeld zijn: maak een versie aan om ze te laten evolueren;
+* **Acties**: **Exporteren** (PDF, Word, Excel, JSON, HTML of Markdown), **Kopie maken** en **Naar de prullenbak verplaatsen**. In de prullenbak biedt het menu **Herstellen** en **Verwijderen**.
+
+De tabbladen tonen de inhoud van het kader:
+
+* **Vereisten**: de boom van hoofdstukken en vereisten, alleen-lezen;
+* **Controles**, **Tests**, **Risico's** en **Bedreigingen**: de objecten die aan het kader gekoppeld zijn (zie [Controles](../controls.md), [Tests](../tests.md), [Risico's](../risks.md) en [Bedreigingen](../threats.md));
+* **Details**: de kaarten **Algemene informatie** (status, taal, website, beschrijving), **Scoremethode** en **Versie-informatie**;
+* **Versies**: de versiegeschiedenis.

@@ -97,7 +97,7 @@ De sectie **Uitvoering van het verzoek** bundelt alle acties rond de behandeling
 ### Bijlagen
 
 U kunt bewijsbestanden of exports met gegevens van de aanvrager uploaden.\
-Deze bestanden kunt u daarna bij het antwoord voegen. Bij elk bestand staan knoppen om het te bekijken, af te schermen (afhankelijk van uw abonnement), te downloaden of te verwijderen. Met **Alles downloaden (.zip)** downloadt u alle bestanden tegelijk. Bestanden mogen maximaal 100 MB groot zijn.
+Deze bestanden kunt u daarna bij het antwoord voegen. Bij elk bestand staan knoppen om het te bekijken, af te schermen (afhankelijk van uw abonnement), te downloaden of te verwijderen. Met **Alles downloaden (.zip)** downloadt u alle bestanden tegelijk. Bestanden mogen maximaal 100 MB groot zijn. Als u een zwaardere PDF neerzet, biedt Dastra aan hem in meerdere PDF's te splitsen: elk deel wordt als afzonderlijk bestand geüpload, met de naam `<naam>_part1.pdf`, `<naam>_part2.pdf` enzovoort, en een eventuele elektronische handtekening van de oorspronkelijke PDF is niet meer geldig. Een beveiligde PDF, of een PDF met één pagina die boven de limiet zit, kan niet worden gesplitst.
 
 <figure><img src="../../.gitbook/assets/requests-process-3.png" alt="Het tabblad Bijlagen van een verzoek, met het gebied om bestanden te slepen"><figcaption><p>Bestanden aan het verzoek toevoegen</p></figcaption></figure>
 

@@ -10,7 +10,7 @@ Om het volledige register te exporteren, opent u het verwerkingsregister, klikt 
 
 <figure><img src="../../.gitbook/assets/ropa-export-import-1.png" alt="Menu van Maak een gegevensverwerking met de optie Exporteren"><figcaption><p>Uitklapmenu van het register met de exportfunctie</p></figcaption></figure>
 
-In het venster dat opent, kiest u bij **Kies het gewenste exportformaat** PDF, Word, HTML, CSV, Excel, JSON of Markdown. Voor PDF, Word en HTML kiest u ook een exporttype bij **Selecteer een exporttype**: **Compleet**, **Artikel 30 AVG**, **Standaardprivacyverklaring** of **Beleid voor het bewaren van gegevens**. Klik daarna op **Bestand downloaden**.
+In het venster dat opent, kiest u bij **Kies het gewenste exportformaat** PDF, Word, HTML, CSV, Excel, JSON of Markdown. Voor PDF, Word en HTML kiest u ook een exporttype bij **Selecteer een exporttype**: **Volledig**, **Artikel 30 AVG**, **Privacyverklaring** of **Beleid voor het bewaren van gegevens**. Klik daarna op **Bestand downloaden**.
 
 Afhankelijk van het formaat zijn extra opties beschikbaar, bijvoorbeeld:
 
@@ -23,6 +23,10 @@ Afhankelijk van het formaat zijn extra opties beschikbaar, bijvoorbeeld:
 PDF-, Word- en HTML-exports bevatten maximaal 500 verwerkingsactiviteiten, CSV-, Excel-, JSON- en Markdown-exports maximaal 10.000. Is uw selectie groter, dan verschijnt een waarschuwing in het venster.
 
 Bij een groot register wordt de JSON-export op de achtergrond voorbereid: u kunt blijven werken, een melding houdt u op de hoogte van de voortgang en het bestand wordt gedownload zodra het klaar is.
+
+{% hint style="info" %}
+U kunt ook slechts één of enkele verwerkingsactiviteiten van het register exporteren in plaats van het hele register. Vink daarvoor de vakjes links van de betreffende verwerkingsactiviteiten aan, klik op **Kies een bulkactie** en vervolgens op **Exporteren**. Om één verwerkingsactiviteit te exporteren, gebruikt u ook **Exporteren** in het menu aan het einde van de rij.
+{% endhint %}
 
 ### Formaat GDPR (artikel 30)
 
@@ -38,9 +42,22 @@ Het formaat GDPR (artikel 30) komt overeen met wat de AVG vereist: de export bev
 
 Het formaat Compleet is het eigen formaat van Dastra: u exporteert alle velden waaruit de verwerkingsactiviteit bestaat.
 
-{% hint style="info" %}
-U kunt ook slechts één of enkele verwerkingsactiviteiten van het register exporteren in plaats van het hele register. Vink daarvoor de vakjes links van de betreffende verwerkingsactiviteiten aan, klik op **Kies een bulkactie** en vervolgens op **Exporteren**. Om één verwerkingsactiviteit te exporteren, gebruikt u ook **Exporteren** in het menu aan het einde van de rij.
-{% endhint %}
+### Formaat Privacyverklaring
+
+De privacyverklaring bevat de informatie die u ter kennis van betrokkenen brengt wanneer hun gegevens worden verzameld, bijvoorbeeld onder een inschrijfformulier. U kunt haar ook opnemen in uw privacybeleid.
+
+Voor elke verwerkingsactiviteit bevat de export de volgende secties, in deze volgorde:
+
+* de identiteit van de verwerkingsverantwoordelijke;
+* de doeleinden, met hun rechtsgrond;
+* de verwerkte gegevens, in lijsten per dataset;
+* de bewaartermijnen, in een tabel;
+* de ontvangers, in een tabel;
+* de doorgiften buiten de EU, in een tabel;
+* de beveiligingsmaatregelen;
+* de rechten van de betrokkenen, met de contactgegevens van de FG en het recht om een klacht in te dienen bij de toezichthoudende autoriteit.
+
+De overige secties worden weggelaten wanneer de verwerkingsactiviteit ze niet invult. Is er geen enkel recht ingevuld, dan vermeldt de export de rechten van inzage, rectificatie, wissing en beperking. De door de AI-assistent opgestelde verklaring volgt dezelfde structuur: zie [Een privacyverklaring opstellen met AI](activity/documents.md#een-privacyverklaring-opstellen-met-ai).
 
 ## Het register importeren
 

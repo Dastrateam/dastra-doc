@@ -35,10 +35,10 @@ Genereer snel een verwerkingsactiviteit in het formaat dat Dastra verwacht, op b
 ### Een informatiebericht genereren
 
 1. Ga naar de bewerkingspagina van een verwerkingsactiviteit.
-2. Klik in de sectie **Documentatie** op **Informatiebericht genereren**.
-3. Kies het gewenste formaat (u kunt de instructies aanpassen door **Aangepast** te selecteren) en de **Taal van de privacyverklaring**; de taal van de interface wordt standaard voorgesteld.
-4. Klik op **Genereren**. Met de voorbeeldweergave kopieert u de tekst van elk tabblad, of klikt u op **Exporteren** voor een PDF-, Word-, HTML- of Markdown-bestand.
-5. In het venster **Informatie over de export** voegt de optie **Add this file to the attachments of this data processing**, standaard ingeschakeld, het geëxporteerde bestand toe aan de bijlagen van de verwerkingsactiviteit. Elke export maakt een nieuwe bijlage aan.
+2. Klik in de sectie **Documentatie** op **Privacyverklaring opstellen met AI**.
+3. Kies de **Lengte**, het **Taalniveau**, de **Doelgroep** en de **Taal van de privacyverklaring**; de taal van de interface wordt standaard voorgesteld. Voeg zo nodig een **Toelichting (optioneel)** toe. De opties worden beschreven in [Een privacyverklaring opstellen met AI](../../ropa/activity/documents.md#een-privacyverklaring-opstellen-met-ai).
+4. Klik op **Genereren** en kopieer vervolgens de tekst van een tabblad (**Html**, **Platte tekst**, **Markdown**), of klik op **Exporteren** voor een PDF-, Word-, HTML- of Markdown-bestand.
+5. In het venster **Informatie over de export** voegt de optie **Voeg dit bestand toe aan de bijlagen van deze verwerking**, standaard ingeschakeld, het geëxporteerde bestand toe aan de bijlagen van de verwerkingsactiviteit. Elke export maakt een nieuwe bijlage aan.
 
 <figure><img src="../../../.gitbook/assets/register-processing-notice-export-modal.png" alt="Voorbeeldweergave van het informatiebericht met de actie Exporteren"><figcaption><p>Het door AI gegenereerde informatiebericht exporteren</p></figcaption></figure>
 

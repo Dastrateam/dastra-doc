@@ -63,7 +63,7 @@ Het PIA-sjabloon (CNIL) is opgebouwd uit drie hoofdonderdelen:
 3. Risico's voor de gegevensbeveiliging: beoordeel de risico's in vier categorieën van bedreigingen: genomen beveiligingsmaatregelen, onrechtmatige toegang tot gegevens, ongewenste wijziging van gegevens en verdwijnen van gegevens
 
 {% hint style="info" %}
-De PIA-vragenlijst (CNIL) kent twee antwoordmodi. Het verschil tussen beide betreft uitsluitend de zichtbaarheid van extra velden per vraag: in de **Uitgebreide modus** worden de velden **Rechtvaardiging van het antwoord**, **Bijlagen** en **Annotaties** bij elke vraag getoond. In de **Vereenvoudigde modus** zijn deze velden verborgen. U kunt op elk moment van modus wisselen.
+De vragen van de PIA-vragenlijst (CNIL) worden altijd in de eenvoudige modus weergegeven. Onder elke vraag klappen knoppen de velden **Rechtvaardiging van het antwoord**, **Bijlagen** en **Annotaties** uit (annotaties zijn voor interne gebruikers). De rechtvaardiging is standaard uitgeklapt wanneer ze verplicht of al ingevuld is.
 {% endhint %}
 
 ## Een PIA koppelen aan een verwerkingsactiviteit

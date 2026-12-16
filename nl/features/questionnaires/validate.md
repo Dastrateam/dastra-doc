@@ -31,13 +31,25 @@ De goedkeurders worden bepaald bij het plannen van de vragenlijst (zie [Een audi
 
 De standaard voorgestelde goedkeurders stelt u in via de configuratie van het sjabloon, met het veld **Standaardgoedkeurders van de vragenlijst** (zie [Een vragenlijstsjabloon aanmaken](templates/README.md)). Alleen de goedkeurders van het antwoord kunnen het goedkeuren, valideren, een revisie vragen of annuleren.
 
-{% hint style="success" %}
-U kunt deze fase volledig uitschakelen bij het plannen van de vragenlijst, met de optie **Beoordelingsstap uitschakelen**. Het antwoord wordt dan rechtstreeks gepubliceerd zodra de respondenten het hebben afgerond.
+{% hint style="info" %}
+U kunt deze fase uitschakelen bij het plannen van de vragenlijst, met de optie **Beoordelingsstap uitschakelen**, in het planningsvenster en in de actie **Een antwoord op een vragenlijst plannen** van een [werkstroomregel](../settings/workflow-rules.md). Het antwoord wordt dan rechtstreeks gepubliceerd zodra de respondenten het hebben afgerond en de goedkeurders ontvangen geen beoordelingsverzoek. U moet nog steeds minstens één goedkeurder kiezen: zij blijven verantwoordelijk voor de vragenlijst.
 {% endhint %}
 
 ## Het beoordelingsscherm
 
-Klik in het antwoord op **Controleer en valideer de vragenlijst**. Het beoordelingsscherm volgt de structuur van de vragenlijst: links de navigatie tussen secties, in het midden de vragen en antwoorden, rechts de validatieacties.
+Klik in het antwoord op **Controleer en valideer de vragenlijst**. Het beoordelingsscherm gebruikt de indeling van de antwoordpagina (zie [Door de vragenlijst navigeren](README.md#door-de-vragenlijst-navigeren)): de kolom met secties links van de vragen op een laptop of een groot scherm, een sectiekiezer op een tablet of een smartphone en een zwevende navigatiebalk onder de vragen. De werkbalk blijft bovenaan de pagina zichtbaar en bundelt de beslissingen van de beoordelaar. De knop **Details** opent het paneel **Details van de vragenlijst**, dat de stand van de goedkeuringen toont en daarna de informatie over het antwoord.
+
+### De beslissingen van de beoordelaar
+
+De beoordelaar heeft drie beslissingen:
+
+* **Vragenlijst goedkeuren**, dat **Valideer de vragenlijst** wordt zodra u hebt goedgekeurd;
+* **Vraag revisie aan**, dat **Mijn goedkeuring intrekken** wordt zodra u hebt goedgekeurd;
+* **Vragenlijst annuleren**.
+
+Op een groot scherm staan de drie beslissingen naast elkaar in de werkbalk. Op een smaller scherm is de hoofdbeslissing een gesplitste knop waarvan het menu de andere twee biedt. Op een smartphone staat deze knop in de zwevende balk, naast **Vorige** en **Volgende**, met de korte labels **Goedkeuren** en **Valideren**.
+
+De beslissingen zijn uitgeschakeld zolang het antwoord niet in afwachting van validatie is. De hoofdbeslissing blijft uitgeschakeld zolang een antwoord is geweigerd of op een correctie wacht, ongeacht de sectie: een waarschuwing bovenaan elke sectie geeft de reden en nodigt u uit om revisies aan te vragen. Zodra u hebt goedgekeurd, toont **Valideer de vragenlijst** een hangslot totdat alle vereiste goedkeurders hebben goedgekeurd; de tooltip luidt "Nog niet alle vereiste eigenaren hebben goedgekeurd".
 
 ### Elk antwoord kwalificeren
 
@@ -49,6 +61,16 @@ Aan elke vraag kunt u een beoordelingsstatus geven:
 * **Niet gevalideerd**: het antwoord is geweigerd
 
 Met een selector boven aan elke sectie past u dezelfde status in één keer toe op alle weergegeven vragen.
+
+In de navigatie van de secties links is elke vraag een gekleurde balk. Zodra u een status instelt, toont de balk die, ongeacht of de vraag verplicht is:
+
+* donkergroen: **Gevalideerd**;
+* geel: **Herziening nodig**;
+* rood: **Niet gevalideerd**.
+
+Een vraag zonder status behoudt de kleur van haar antwoord: grijs wanneer ze niet is beantwoord, groen wanneer ze is beantwoord en oranje wanneer ze verplicht is en niet is beantwoord.
+
+<figure><img src="../../.gitbook/assets/questionnaires-validate-2.png" alt="Navigatie van de secties van het beoordelingsscherm, met de sectiekaarten en de gekleurde vraagbalken" width="307"><figcaption><p>De lijst van secties van het beoordelingsscherm</p></figcaption></figure>
 
 Bij elke vraag kunt u ook:
 
@@ -68,7 +90,7 @@ Elke goedkeurder geeft afzonderlijk goedkeuring, met de knop **Vragenlijst goedk
 * U kunt opmerkingen voor de beoordeling schrijven: ze worden bewaard en opgenomen in de export van het rapport.
 * Er wordt een e-mailnotificatie gestuurd naar de goedkeurders die nog niet hebben goedgekeurd.
 
-Het paneel **Vereiste goedkeuringen (n/totaal)** geeft de stand van elke goedkeurder weer (**Goedgekeurd**, met de datum, of **In afwachting van goedkeuring**), plus waar relevant een apart blok **Optionele goedkeuringen**. De opmerkingen van elke goedkeurder kunt u er raadplegen.
+In het paneel **Details van de vragenlijst** geeft de groep **Vereiste goedkeuringen (n/totaal)** de stand van elke goedkeurder weer (**Goedgekeurd**, met de datum, of **In afwachting van goedkeuring**), plus waar relevant een aparte groep **Optionele goedkeuringen (n/totaal)**. De opmerkingen van elke goedkeurder kunt u er raadplegen.
 
 Twee extra acties:
 

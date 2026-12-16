@@ -74,7 +74,7 @@ Bij een eigen AI-leverancier gelden de in deze documentatie beschreven Azure-gar
 
 De toepassing heeft geen schakelaar om de AI-assistent uit te schakelen: de beschikbaarheid hangt af van het abonnement van uw organisatie. De AI-functies worden module per module ingeschakeld (verwerkingsactiviteiten en referenties, conformiteit, risico's, datalekken, vragenlijsten, contracten, verzoeken van betrokkenen, analyses). In een module die niet in uw abonnement zit, zijn de AI-knoppen grijs. Neem contact op met ons team om deze reikwijdte te wijzigen.
 
-Eén instelling ligt in de handen van beheerders: **Automatische AI-analyse van bewijzen** (in het Engels **AI evidence auto-scan**), standaard ingeschakeld, die u per werkruimte uitschakelt in **Instellingen van de werkruimte** > **Conformiteit**.
+Eén instelling ligt in de handen van beheerders: **Automatische AI-analyse van bewijzen** (in het Engels **AI evidence auto-scan**), die afhangt van het AI-abonnement voor de module Conformiteit. De instelling is standaard ingeschakeld in werkruimten die sinds versie 2.0.3 zijn aangemaakt; in een oudere werkruimte blijft ze uitgeschakeld totdat een beheerder haar inschakelt. U stelt ze per werkruimte in bij **Instellingen van de werkruimte** > **Conformiteit**.
 
 ### Is de AI-assistent beschikbaar in alle Dastra-abonnementen?
 

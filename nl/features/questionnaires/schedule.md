@@ -37,6 +37,23 @@ Om de link terug te vinden of later uit te schakelen opent u de pagina van het s
 
 <figure><img src="../../.gitbook/assets/questionnaires-schedule-5.png" alt="Venster Instellingen uitnodigingslink met de deelschakelaar en de te kopiëren link"><figcaption><p>De instellingen voor het delen van een sjabloon via een link</p></figcaption></figure>
 
+#### Wat de respondent ziet
+
+De respondent voert zijn e-mailadres in en geeft daarna op voor welke organisatie hij antwoordt. Deze vraag komt vóór elke nieuwe vragenlijst, ongeacht of de respondent een account heeft in de werkruimte van het sjabloon.
+
+* Een respondent zonder account die de link voor het eerst opent, vult **Volledige naam** en **Organisatie** in op hetzelfde scherm.
+* In de andere gevallen toont een scherm **Voor welke organisatie antwoordt u?** alleen het veld **Organisatie**. Dit geldt voor een respondent die een account heeft, voor een respondent die dit sjabloon al heeft beantwoord en voor een klik op **Een nieuw antwoord aanmaken** in de lijst van zijn laatst actieve vragenlijsten.
+
+Het veld **Organisatie** is verplicht en beperkt tot 120 tekens: de knop **Ga verder** blijft uitgeschakeld zolang het leeg is. Voor een respondent met een account wordt het vooraf ingevuld met de naam van de organisatorische eenheid van de link wanneer die eenheid een entiteit is, of met de naam van de eerste entiteit erboven in het organigram wanneer het een afdeling is. De respondent kan deze waarde wijzigen.
+
+#### Naam van de gegenereerde vragenlijst
+
+De vragenlijst draagt de naam van de organisatie, gevolgd door de naam van de respondent tussen haakjes, zonder de naam van het sjabloon: bijvoorbeeld "Acme Consulting (Jean-Marc Dupont)". In de lijst van vragenlijsten van een sjabloon ziet u in één oogopslag welke organisatie is beoordeeld en wie heeft geantwoord. Deze naam verschijnt ook in de aanmaakmelding en in de export van de lijst.
+
+De naam van de respondent is de naam van zijn Dastra-account, of die hij bij zijn eerste toegang heeft getypt. Een respondent zonder account die terugkomt, behoudt de naam van zijn vorige antwoord. Een naam van meer dan 150 tekens wordt ingekort: alleen de naam van de respondent wordt afgekapt en eindigt op "...", de organisatie blijft volledig. U kunt de vragenlijst vanaf haar pagina hernoemen.
+
+De organisatie wordt alleen in de naam van de vragenlijst bewaard: er is geen speciale kolom of filter. Vragenlijsten die via een e-mailuitnodiging zijn aangemaakt, behouden de naam die u bij het plannen hebt gegeven, en vragenlijsten die vóór versie 3.0.1 zijn gegenereerd, worden niet hernoemd.
+
 ### AI-ondersteunde reactie
 
 **Antwoord met AI-ondersteuning**: u bespaart tijd door met AI een reactie op een vragenlijst te genereren. Dit is een creatiemodus, geen actie in een vragenlijst die al openstaat. De optie is grijs wanneer de AI-functie voor vragenlijsten niet is ingeschakeld voor uw organisatie.

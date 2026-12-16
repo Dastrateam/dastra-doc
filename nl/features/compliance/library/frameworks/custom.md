@@ -1,264 +1,137 @@
 ---
 description: >-
-  Met Dastra maakt u uw eigen regelgevend kader en past u het met behulp van
-  kunstmatige intelligentie aan uw behoeften aan.
+  Maak uw eigen kader aan: hoofdstukken, vereisten, kernmaatregelen en koppeling
+  van controles, met AI-hulp voor referenties en controles.
 ---
 
 # Een eigen kader aanmaken
 
-## Inleiding
+Met een eigen kader maakt u van een kader dat specifiek is voor uw organisatie items die u in Dastra kunt gebruiken: intern beleid, sectorstandaard, AI-aanpak, beveiliging, kwaliteit of governance. Deze methode hangt af van uw abonnement. Ze verbruikt een frameworkcredit, net als een import.
 
-Met een eigen kader bouwt u een conformiteitskader dat is afgestemd op de specifieke context van de organisatie: intern beleid, sectorkader, AI-initiatief, beveiliging, kwaliteit of governance.
-
-Een eigen kader kan:
-
-* helemaal vanaf nul worden opgebouwd,
-* of dienen als gemeenschappelijke basis voor meerdere conformiteitsprojecten.
-
-***
-
-## Stap 1: het kader aanmaken
+## Het kader aanmaken
 
 {% columns %}
 {% column %}
-Bij het aanmaken van een eigen kader geeft de gebruiker op:
+1. Klik in **Conformiteit** > **Bibliotheek** > **Kaders** op **Een kader aanmaken** en vervolgens op **Aangepast**.
+2. Voeg desgewenst een logo toe en vul de **Naam van het kader** in (maximaal 120 tekens, bijvoorbeeld _Custom AI_ of _AI-ISSP, Demo_) en de **Taal van het kader**. De naam en de taal zijn verplicht.
+3. Klik op **Aanmaken**.
 
-* de **Naam van het kader** (bijvoorbeeld _Custom AI_, _AI ISSP, Demo_)
-* de **Taal van het kader**, die de standaardtaal van de vereisten en controles bepaalt
-
-Na het aanmaken wordt het kader met de status concept toegevoegd aan de bibliotheek.
+Het kader wordt als concept aan de bibliotheek toegevoegd en de pagina ervan opent. De taal blijft bewerkbaar in het tabblad **Details**.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-448.png" alt="Venster om een kader aan te maken met de naam, de taal en het logo"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-1.png" alt="Venster om een kader aan te maken met het logo, de naam en de taal"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+## De editor openen
 
-## Stap 2: weergave en beschikbare acties
+Een nieuw aangemaakt kader is leeg en de pagina ervan is alleen-lezen. Klik op **Bewerken**: de editor opent en toont **Uw kader is leeg**, met de knoppen **Hoofdstuk aanmaken** en **Vereiste aanmaken**. De link **Terug naar de details van het kader** brengt u terug naar de pagina.
 
-Een nieuw aangemaakt kader is standaard:
+Vanaf de pagina blijven **Publiceren** en het menu **Acties** beschikbaar: **Exporteren** (PDF, Word, Excel, JSON, HTML of Markdown), **Kopie maken** en **Naar de prullenbak verplaatsen**. Met **Herstellen** haalt u een kader uit de prullenbak terug, met **Verwijderen** verwijdert u het definitief.
 
-* leeg
-* alleen-lezen
-
-### Acties die beschikbaar zijn zolang het kader niet is gewijzigd
-
-* **Exporteren**: het kader ophalen in JSON- of Excel-formaat
-* **Kopie maken**: een kopie van het kader maken
-* **Naar de prullenbak verplaatsen**: het kader uit de bibliotheek verwijderen (met **Herstellen** haalt u het terug, met **Verwijderen** wist u het definitief)
-
-U kunt niets toevoegen of wijzigen zolang het kader zich niet in de bewerkingsmodus bevindt.
-
-***
-
-## Stap 3: overschakelen naar de bewerkingsmodus
-
-{% columns %}
-{% column %}
-Om het kader aan te vullen (hoofdstukken, vereisten, controles enzovoort) gaat u als volgt te werk:
-
-1. Klik op **Bewerken**.
-2. Het kader schakelt over naar de bewerkingsmodus.
-
-In de bewerkingsmodus kan de gebruiker:
-
-* hoofdstukken aanmaken
-* vereisten toevoegen
-* het kader stapsgewijs structureren
+<figure><img src="../../../../.gitbook/assets/compliance-custom-2.png" alt="Editor van een leeg kader met de knoppen Hoofdstuk aanmaken en Vereiste aanmaken"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-De bewerkingsmodus is alleen beschikbaar voor een conceptversie. De vereisten van een gepubliceerde versie zijn vergrendeld en de knop **Bewerken** is uitgeschakeld: maak een versie van het kader aan om ze te laten evolueren (zie [Versies van een kader](versions.md)). De naam, het logo en de beschrijving blijven bewerkbaar.
-{% endhint %}
-{% endcolumn %}
-
-{% column %}
-<figure><img src="../../../../.gitbook/assets/image-449.png" alt="Pagina van een nieuw aangemaakt kader, leeg en alleen-lezen"><figcaption></figcaption></figure>
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Vereisten aanmaken en structureren
-
-Zodra het kader is aangemaakt en in de bewerkingsmodus staat, kan de gebruiker het kader structureren met hoofdstukken en vereisten.
-Zo vertaalt u een regelgevend, normatief of intern kader naar elementen die u in Dastra kunt gebruiken.
-
-***
-
-### Structureren met hoofdstukken
-
-{% columns %}
-{% column %}
-<figure><img src="../../../../.gitbook/assets/image-450.png" alt="Venster om een hoofdstuk aan te maken"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-Met hoofdstukken organiseert u het kader op een leesbare en samenhangende manier.
-{% endcolumn %}
-{% endcolumns %}
-
-#### Structureringsregels
-
-Dastra staat toe:
-
-* hoofdstukken op het hoogste niveau
-* subhoofdstukken
-
-De diepte is bewust beperkt tot maximaal twee niveaus, om:
-
-* de leesbaarheid van het kader te waarborgen
-* te complexe structuren te vermijden
-* het gebruik van de vereisten in conformiteitsprojecten te vergemakkelijken
-
-#### In te vullen velden
-
-Bij het aanmaken van een hoofdstuk:
-
-* **Referentie**: interne identificatiecode van het hoofdstuk
-* **Naam**: functionele titel van het hoofdstuk
-
-{% hint style="info" %}
-Goede praktijk: gebruik hoofdstukken om te structureren per hoofdthema (bijvoorbeeld governance, beveiliging, operaties, gebruiksvormen).
+De editor is alleen beschikbaar voor een conceptversie. De vereisten van een gepubliceerde versie zijn vergrendeld en **Bewerken** is uitgeschakeld: maak een versie aan om ze te laten evolueren (zie [Versies van een kader](versions.md)). De naam, het logo en de beschrijving blijven bewerkbaar, net als de **Taal van het kader**, de **Website url** en, afhankelijk van uw abonnement, de [scoremethode](scoring.md).
 {% endhint %}
 
-***
+## Structureren met hoofdstukken
 
-### Een vereiste aanmaken
-
-{% columns %}
-{% column %}
-Vereisten drukken de conformiteitsverwachtingen uit waaraan de organisatie moet voldoen.
-Ze vormen de directe schakel tussen het kader en de operationele controles.
-{% endcolumn %}
-
-{% column %}
-<figure><img src="../../../../.gitbook/assets/image-451.png" alt="Venster om een vereiste aan te maken"><figcaption></figcaption></figure>
-{% endcolumn %}
-{% endcolumns %}
-
-#### Beschikbare velden
-
-* **Referentie** (verplicht)\
-  Unieke identificatiecode van de vereiste binnen het kader
-* **Naam** (verplicht)\
-  Beknopte formulering van de vereiste
-* **Beschrijving** (optioneel)\
-  Details over de verwachte inhoud, de reikwijdte en de doelstellingen van de vereiste
-
-***
-
-### AI-ondersteuning voor de referentie van de vereiste
+Dastra accepteert hoofdhoofdstukken en subhoofdstukken, op maximaal twee niveaus.
 
 {% columns %}
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-452.png" alt="Venster om een vereiste aan te maken met de door de AI voorgestelde referentie"><figcaption></figcaption></figure>
+Klik op **Hoofdstuk aanmaken** en vul in:
+
+* **Referentie**: verplicht, maximaal 50 tekens. Ze moet uniek zijn in het kader, en Dastra controleert de beschikbaarheid terwijl u typt;
+* **Naam**: verplicht, maximaal 200 tekens.
+
+Gebruik hoofdstukken om per hoofdthema te groeperen, bijvoorbeeld governance, beveiliging, operaties of toepassingen.
 {% endcolumn %}
 
 {% column %}
-Bij het aanmaken van een vereiste biedt Dastra AI-ondersteuning om automatisch een referentie te genereren die past bij:
-
-* de naam van de vereiste
-* het bovenliggende hoofdstuk
-* de context van het kader
+<figure><img src="../../../../.gitbook/assets/compliance-custom-3.png" alt="Venster om een hoofdstuk aan te maken"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Met deze functie kunt u:
+## Een vereiste aanmaken
 
-* naamconventies harmoniseren
-* inconsistenties of dubbels vermijden
-* tijd besparen bij het aanmaken van eigen kaders
-
-De gebruiker blijft vrij om de voorgestelde referentie te wijzigen.
-
-***
-
-### Vereisten organiseren en beheren
-
-<figure><img src="../../../../.gitbook/assets/image-476.png" alt="Menu om een vereiste te verplaatsen in de boomstructuur van het kader"><figcaption></figcaption></figure>
-
-Eenmaal aangemaakt kunnen vereisten:
-
-* naar een ander hoofdstuk worden verplaatst
-* worden verwijderd
-* stapsgewijs worden aangevuld
-
-Elke vereiste toont ook indicatoren (koppelingen met controles, risico's en tests), zodat u haar dekkingsniveau beter begrijpt.
-
-***
-
-### Controles aan een vereiste koppelen
+Een vereiste geeft aan waaraan de organisatie moet voldoen. Ze koppelt het kader aan controles.
 
 {% columns %}
 {% column %}
-Controles zijn de operationele elementen waarmee u de conformiteit met een of meer vereisten aantoont.
+Klik op **Vereiste aanmaken** en vul in:
 
-Er zijn twee manieren om controles aan een vereiste te koppelen.
+* **Referentie**: verplicht, maximaal 50 tekens;
+* **Naam**: verplicht, maximaal 200 tekens;
+* **Beschrijving**: optioneel, maximaal 4.000 tekens.
+
+Dastra kan een referentie voorstellen die past bij de naam van de vereiste, het bovenliggende hoofdstuk en de context van het kader. U kunt ze wijzigen.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-453.png" alt="Keuze tussen bestaande controles koppelen of controles aanmaken met de AI"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-4.png" alt="Venster om een vereiste aan te maken met de voorgestelde referentie"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+### Een vereiste als kernmaatregel markeren
 
-#### Optie 1: bestaande controles koppelen
+De schakelaar **Kernmaatregel** staat niet in het venster voor het aanmaken.
 
 {% columns %}
 {% column %}
-De gebruiker selecteert een of meer controles die al in de bibliotheek staan en koppelt ze aan de vereiste.
+1. Klik in de editor op de vereiste om de kaart ervan weer te geven.
+2. Klik op **Bewerken** op de kaart.
+3. Schakel **Kernmaatregel** in: een niet-conforme kernmaatregel is een majeure non-conformiteit.
+4. Klik op **Opslaan**.
+
+In de boom verschijnt dan een label **Sleutel** bij de vereiste. Alleen vereisten kunnen kernmaatregelen zijn, hoofdstukken niet. Het effect in audits wordt beschreven in [Scoremethode](scoring.md).
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-454.png" alt="Lijst van bestaande controles om aan een vereiste te koppelen"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-5.png" alt="Kaart van een vereiste in bewerkingsmodus met de schakelaar Kernmaatregel"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Eén controle kan aan meerdere vereisten worden gekoppeld. Dat bevordert:
+## Hoofdstukken en vereisten organiseren
 
-* het delen van controles
-* de consistentie van het kader
-* een betere traceerbaarheid
+Het menu van elk item in de boom biedt:
 
-***
+* **Hernoemen**, voor een hoofdstuk;
+* **Verplaatsen naar**, om een ander hoofdstuk of het **Hoogste niveau van het kader** te kiezen;
+* **Verwijderen**.
 
-#### Optie 2: controles aanmaken of koppelen met AI
+U kunt items ook opnieuw ordenen met slepen en neerzetten. Elke vereiste toont het aantal gekoppelde controles, tests en risico's, wat haar dekkingsniveau aangeeft.
+
+<figure><img src="../../../../.gitbook/assets/compliance-custom-6.png" alt="Verplaatsmenu van een vereiste in de boom van het kader" width="730"><figcaption></figcaption></figure>
+
+## Controles aan een vereiste koppelen
+
+Controles zijn de concrete maatregelen die conformiteit met een vereiste aantonen. Open de vereiste: de knop **Controles toevoegen** opent een venster met twee opties. Het menu ervan biedt ook **Een controle aanmaken**, om een nieuwe aan te maken.
+
+<figure><img src="../../../../.gitbook/assets/compliance-custom-7.png" alt="Keuze tussen bestaande controles koppelen of aanmaken of koppelen met AI"><figcaption></figcaption></figure>
+
+### Bestaande controles koppelen
 
 {% columns %}
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-455.png" alt="Controles aanmaken of koppelen met de AI voor een vereiste"><figcaption></figcaption></figure>
+Kies **Controles koppelen**, selecteer een of meer controles die al in de bibliotheek staan en koppel ze aan de vereiste. Eén controle kan op meerdere vereisten antwoorden: ze wordt dan door die vereisten gedeeld.
 {% endcolumn %}
 
 {% column %}
-Dastra biedt een AI-assistent waarmee u:
-
-* automatisch relevante bestaande controles identificeert
-* zo nodig het aanmaken van nieuwe controles voorstelt
-
-De AI baseert zich op:
-
-* de inhoud van de vereiste
-* de context van het kader
-* de controles die al in de bibliotheek staan
+<figure><img src="../../../../.gitbook/assets/compliance-custom-8.png" alt="Lijst van bestaande controles om aan een vereiste te koppelen"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Controles die via AI zijn aangemaakt, kunnen automatisch bevatten:
+### Aanmaken of koppelen met AI
 
-* hun beschrijving
-* hun koppeling aan de vereiste
-* de bijbehorende tests
+{% columns %}
+{% column %}
+<figure><img src="../../../../.gitbook/assets/compliance-custom-9.png" alt="Venster Aanmaken of koppelen met AI met de bestaande controles en de voorgestelde nieuwe controles"><figcaption></figcaption></figure>
+{% endcolumn %}
 
-***
-
-### Voordelen van deze aanpak
-
-Met deze aanpak bereikt u:
-
-* een stapsgewijze structurering van het kader
-* bewuste overlappingen tussen vereisten
-* de aanmaak van transversale controles die meerdere vereisten dekken
-* een stevige basis voor risicobeheer en conformiteitsprojecten
+{% column %}
+Kies **Aanmaken of koppelen met AI**. Op basis van de inhoud van de vereiste, de context van het kader en de controles van de bibliotheek spoort de assistent de relevante bestaande controles op en stelt hij voor de ontbrekende aan te maken. Een controle die zo wordt aangemaakt, krijgt zijn beschrijving, zijn koppeling aan de vereiste en de bijbehorende tests. Voor deze optie zijn het AI-abonnement voor de module Conformiteit en schrijftoegang tot de bibliotheek vereist, en elke aanroep gebruikt 1 AI-credit.
+{% endcolumn %}
+{% endcolumns %}
