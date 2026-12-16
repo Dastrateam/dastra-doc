@@ -120,14 +120,18 @@ Pour les questionnaires, vous pouvez choisir de recevoir un e-mail lorsqu'une r�
 
 ## Notifications automatiques
 
-Certaines notifications sont **systémiques** : Dastra les envoie par e-mail même si vous avez désactivé l'événement ou la catégorie correspondante dans vos préférences. Elles concernent des actions qui vous sont directement adressées :
+Certaines notifications sont **systémiques** : Dastra les envoie par e-mail même si vous avez désactivé l'événement ou la catégorie correspondante dans vos préférences. Elles concernent votre compte, les actions qui vous sont directement adressées et les alertes sur le service :
 
-* Invitation à un **questionnaire**
-* **Assignation** à une tâche ou à une demande
-* Invitation à compléter le **registre des traitements**
-* Envoi immédiat d'une **invitation planifiée** (si l'option est activée)
+* Votre compte : invitation, vérification de l'adresse e-mail, mot de passe
+* Invitation à répondre à un **questionnaire** ou à une **campagne de tests**
+* Demande d'approbation
+* Message lié à une **demande d'exercice de droits**
+* Lien de partage
+* E-mail envoyé par l'action d'envoi d'e-mail d'une **règle de workflow**
+* Alerte d'erreur d'une **intégration** ou d'un **webhook**
+* Fin d'abonnement
 
-Les mentions (@nom) dans un commentaire ou une tâche ne sont pas systémiques. Elles dépendent de vos préférences, comme les autres événements des catégories Commentaire et Tâche.
+Les mentions (@nom) et les assignations ne sont pas systémiques. Elles dépendent de vos préférences, comme les autres événements des catégories Commentaire, Tâche et Demande.
 
 ## Bonnes pratiques
 
