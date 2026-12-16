@@ -14,7 +14,7 @@ Dans Dastra, les notifications vous tiennent informé des activités importantes
 Il existe **deux types de notifications**, indépendants l'un de l'autre :
 
 1. **Le panneau de notifications**, ouvert par l'icône de notifications en haut à droite de l'écran. Il affiche l'activité récente de l'espace de travail dans l'application.
-2. **Les notifications par e-mail**. Chaque utilisateur choisit les événements qu'il reçoit dans la page **Centre de notifications**, et son rôle détermine les modules pour lesquels ces e-mails sont envoyés.
+2. **Les notifications par e-mail**. Chaque utilisateur choisit les événements qu'il reçoit dans la page **Centre de notifications**. Indépendamment de ce choix, son rôle peut lui envoyer un résumé de l'activité de chaque module.
 
 {% hint style="warning" %}
 Malgré son nom, la page **Centre de notifications** du menu de votre avatar ne règle pas le panneau de notifications de l'application. Les événements que vous y activez ou désactivez ne concernent que les e-mails.
@@ -38,7 +38,7 @@ Exemple : « Le traitement Gestion du recrutement a été modifié ».
 
 ## Notifications par e-mail
 
-Un e-mail d'activité dépend de deux réglages : la permission **Notification** de votre rôle, définie par un administrateur, et vos préférences personnelles, que vous gérez depuis votre profil.
+Dastra envoie des e-mails d'activité selon deux réglages : la permission **Notification** de votre rôle, définie par un administrateur, et vos préférences personnelles, que vous gérez depuis votre profil.
 
 ### Comment personnaliser vos notifications
 
@@ -56,27 +56,25 @@ Les notifications par e-mail sont idéales pour être alerté des actions néces
 
 ### Le rôle et vos préférences
 
-Ces deux réglages agissent à des niveaux différents :
+Ces deux réglages sont indépendants et déclenchent chacun leurs propres e-mails :
 
-* La permission **Notification** du rôle se règle par module. Un administrateur la coche ou non dans **Configuration de l'organisation** > **Rôles et permissions**. Elle ouvre ou ferme les e-mails de ce module pour tous les utilisateurs qui ont ce rôle.
-* Vos préférences se règlent par événement. Chaque utilisateur active ou désactive chaque événement dans la page **Centre de notifications**.
+* La permission **Notification** du rôle se règle par module. Un administrateur la coche ou non dans **Configuration de l'organisation** > **Rôles et permissions**. Lorsqu'elle est cochée, les utilisateurs qui ont ce rôle reçoivent d'office un e-mail de résumé de l'activité du module, compilé environ une heure après la dernière activité. Leurs préférences n'ont aucun effet sur ce résumé.
+* Vos préférences se règlent par événement, dans la page **Centre de notifications**. Chaque événement activé vous envoie un e-mail, que la case **Notification** du module soit cochée ou non dans votre rôle.
 
-Vous recevez un e-mail uniquement lorsque les deux sont activés :
+| Case **Notification** du module dans votre rôle | Événement dans vos préférences | E-mails reçus                                              |
+| ----------------------------------------------- | ------------------------------ | ---------------------------------------------------------- |
+| Cochée                                          | Activé                         | Le résumé d'activité du module et l'e-mail de l'événement. |
+| Cochée                                          | Désactivé                      | Le résumé d'activité du module uniquement.                 |
+| Non cochée                                      | Activé                         | L'e-mail de l'événement uniquement.                        |
+| Non cochée                                      | Désactivé                      | Aucun e-mail, sauf les notifications automatiques.         |
 
-| Case **Notification** du module dans votre rôle | Événement dans vos préférences | Résultat                                                                                   |
-| ----------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------ |
-| Cochée                                          | Activé                         | Vous recevez un e-mail compilé, environ une heure après la dernière activité sur le module. |
-| Cochée                                          | Désactivé                      | Aucun e-mail pour cet événement.                                                           |
-| Non cochée                                      | Activé                         | Aucun e-mail sur ce module, bien que l'interrupteur soit activé dans vos préférences.      |
-| Non cochée                                      | Désactivé                      | Aucun e-mail.                                                                              |
-
-Les deux réglages ne sont pas liés. Cocher la case **Notification** dans un rôle n'active aucun événement dans les préférences des utilisateurs, et la décocher n'en désactive aucun. La page **Centre de notifications** affiche tous les interrupteurs, quel que soit votre rôle : un interrupteur activé ne garantit donc pas l'envoi d'un e-mail.
+Les deux réglages ne sont pas liés. Cocher ou décocher la case **Notification** dans un rôle ne modifie pas les préférences des utilisateurs. La page **Centre de notifications** affiche tous les interrupteurs, quel que soit votre rôle.
 
 {% hint style="info" %}
-Exemple : votre rôle a la case **Notification** cochée pour le module Tâches, mais pas pour le module Traitements. Vous recevez les e-mails des événements de tâche que vous avez activés. Vous ne recevez aucun e-mail sur les traitements, même si tous les événements de la catégorie Traitement de données sont activés dans vos préférences.
+Exemple : votre rôle a la case **Notification** cochée pour le module Tâches, mais pas pour le module Traitements, et vous avez désactivé tous les événements de tâche. Vous recevez quand même le résumé d'activité des tâches. Pour les traitements, vous recevez uniquement les e-mails des événements activés dans la catégorie Traitement de données.
 {% endhint %}
 
-Les [notifications automatiques](#notifications-automatiques) font exception : elles sont envoyées même si l'événement est désactivé dans vos préférences.
+Les [notifications automatiques](#notifications-automatiques) sont envoyées même si l'événement est désactivé dans vos préférences.
 
 ### Catégories de notifications
 
@@ -129,7 +127,7 @@ Certaines notifications sont **systémiques** : Dastra les envoie par e-mail mê
 * Invitation à compléter le **registre des traitements**
 * Envoi immédiat d'une **invitation planifiée** (si l'option est activée)
 
-Les mentions (@nom) dans un commentaire ou une tâche ne sont pas systémiques. Elles suivent la règle du rôle et de vos préférences, comme les autres événements des catégories Commentaire et Tâche.
+Les mentions (@nom) dans un commentaire ou une tâche ne sont pas systémiques. Elles dépendent de vos préférences, comme les autres événements des catégories Commentaire et Tâche.
 
 ## Bonnes pratiques
 
@@ -145,11 +143,10 @@ Les mentions (@nom) dans un commentaire ou une tâche ne sont pas systémiques. 
 
 Vérifiez ces points dans l'ordre :
 
-1. Votre rôle : demandez à un administrateur si la case **Notification** est cochée pour le module concerné dans votre rôle (**Configuration de l'organisation** > **Rôles et permissions**). Sans elle, vous ne recevez aucun e-mail sur ce module, même si l'événement est activé dans vos préférences.
-2. Vos préférences : dans **Centre de notifications**, depuis le menu de votre avatar, vérifiez que l'événement est activé.
+1. Vos préférences : dans **Centre de notifications**, depuis le menu de votre avatar, vérifiez que l'événement est activé.
+2. Le résumé d'activité : si vous attendez le résumé d'un module, demandez à un administrateur si la case **Notification** de ce module est cochée dans votre rôle (**Configuration de l'organisation** > **Rôles et permissions**). Le résumé est envoyé environ une heure après la dernière activité sur le module.
 3. L'auteur de l'action : par défaut, vous ne recevez pas de notification pour les actions que vous effectuez vous-même.
-4. Le délai d'envoi : l'e-mail est compilé et envoyé environ une heure après la dernière activité sur le module.
-5. Votre messagerie : assurez-vous que les e-mails de Dastra ne sont pas redirigés vers le dossier « Promotions » ou « Spam ».
+4. Votre messagerie : assurez-vous que les e-mails de Dastra ne sont pas redirigés vers le dossier « Promotions » ou « Spam ».
 
 ### Puis-je recevoir un résumé mensuel ?
 
