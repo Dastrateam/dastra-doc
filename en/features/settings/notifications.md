@@ -119,14 +119,18 @@ For questionnaires, you can choose to receive an email when a response is reject
 
 ## Automatic notifications
 
-Some notifications are **systemic**: Dastra sends them by email even if you turned off the matching event or category in your preferences. They concern actions addressed directly to you:
+Some notifications are **systemic**: Dastra sends them by email even if you turned off the matching event or category in your preferences. They concern your account, actions addressed directly to you and alerts about the service:
 
-* Invitation to a **questionnaire**
-* **Assignment** to a task or a request
-* Invitation to complete the **record of processing activities**
-* Immediate sending of a **scheduled invitation** (if the option is enabled)
+* Your account: invitation, email address verification, password
+* Invitation to respond to a **questionnaire** or a **test campaign**
+* Approval request
+* Message related to a **data subject request**
+* Share link
+* Email sent by the send email action of a **workflow rule**
+* Error alert from an **integration** or a **webhook**
+* End of subscription
 
-Mentions (@name) in a comment or a task are not systemic. Like the other events of the Comment and Task categories, they depend on your preferences.
+Mentions (@name) and assignments are not systemic. Like the other events of the Comment, Task and Request categories, they depend on your preferences.
 
 ## Best practices
 
