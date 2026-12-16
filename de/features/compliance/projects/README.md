@@ -9,14 +9,9 @@ description: >-
 
 Ein Compliance-Projekt verfolgt, wie ein oder mehrere Frameworks auf einen Scope Ihrer Organisation angewendet werden. Es bündelt Anforderungen, Kontrollen, Tests, Risiken und Audits und schreitet in Phasen voran, vom Scoping bis zum abschließenden Audit.
 
-Diese Seite behandelt das Erstellen eines Projekts, seine sechs Phasen, den Phasenassistenten und die Navigation. Jede Phase wird auf den folgenden Seiten ausführlich beschrieben:
+Diese Seite behandelt das Erstellen eines Projekts, seine sechs Phasen, den Phasenassistenten und die Navigation. Jede Phase wird auf den folgenden Seiten ausführlich beschrieben.
 
-* [Projektgestaltung](design.md): Frameworks, Anforderungen, Kontrollen und Risiken, die importiert werden;
-* [Projektimplementierung](implement.md): Tests, Risikobewertung, Konnektoren;
-* [Compliance-Überwachung](monitoring.md): Nachweise, Testkampagnen, Export der Anwendungserklärung;
-* [Audits](audits.md): interne Audits und abschließende Audits.
-
-Eine vollständige Schritt-für-Schritt-Anleitung für ein Zertifizierungsprojekt finden Sie im [Beispiel eines ISO-27001-Projekts](../../../examples/iso-27001-project.md).
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Projektgestaltung</strong></td><td>Frameworks, Anforderungen, Kontrollen und Risiken, die importiert werden.</td><td><a href="design.md">design.md</a></td></tr><tr><td><strong>Projektimplementierung</strong></td><td>Tests, Risikobewertung, Konnektoren.</td><td><a href="implement.md">implement.md</a></td></tr><tr><td><strong>Compliance-Überwachung</strong></td><td>Nachweise, Testkampagnen, Export der Anwendungserklärung.</td><td><a href="monitoring.md">monitoring.md</a></td></tr><tr><td><strong>Audits</strong></td><td>Interne Audits und abschließende Audits, Bewertung und Abweichungen.</td><td><a href="audits.md">audits.md</a></td></tr><tr><td><strong>Beispiel eines ISO-27001-Projekts</strong></td><td>Eine vollständige Schritt-für-Schritt-Anleitung für ein Zertifizierungsprojekt.</td><td><a href="../../../examples/iso-27001-project.md">../../../examples/iso-27001-project.md</a></td></tr></tbody></table>
 
 ## Die Projekte öffnen
 
@@ -56,6 +51,14 @@ Ein Projekt durchläuft sechs Phasen. Die aktuelle Phase ist in der Übersicht h
 | **Abschlussprüfung** | Das Zertifizierungsaudit für jedes Framework durchführen, das Sie umgesetzt haben. | [Audits](audits.md) |
 
 <figure><img src="../../../.gitbook/assets/compliance-projects-overview-1.png" alt="Projektübersicht mit den sechs Phasen, dem Assistenten und der Liste der Frameworks"><figcaption></figcaption></figure>
+
+### Eine Framework-Karte lesen
+
+In der Übersicht erscheint jedes Framework des Projekts als Karte:
+
+* das Diagramm **Compliance** und der Link **Aktuelles Audit anzeigen**;
+* die Diagramme **Kontrollen** und **Tests** mit dem Anteil der bestandenen Kontrollen und Tests;
+* bei einem Framework mit Bewertungsmethode ein Badge `x / Skala`: grün, wenn das Ziel erreicht ist, rot, wenn nicht, grau ohne Ziel (siehe [Bewertung und Abweichungen](audits.md#bewertung-und-abweichungen)).
 
 ### Die Phase wechseln
 
@@ -106,7 +109,7 @@ Mit den Schaltflächen für Aufgaben und Kommentare im Menü verfolgen Sie das P
 
 ## Ihre Aufgaben verfolgen
 
-Die Gruppe **Meine Aufgaben** des Seitenmenüs bündelt, was Ihnen zugewiesen ist, über alle Projekte hinweg. Hier arbeiten Inhaber von Tests und Prüfer täglich. Wer die Projektliste nicht öffnen darf, landet beim Öffnen von **Compliance** direkt in **Meine Tests**.
+Die Gruppe **Meine Aufgaben** des Seitenmenüs bündelt, was Ihnen zugewiesen ist, über alle Projekte hinweg. Hier arbeiten Inhaber von Tests und Prüfer im Alltag. Wer die Projektliste nicht öffnen darf, landet beim Öffnen von **Compliance** direkt in **Meine Tests**.
 
 | Ansicht | Inhalt |
 | --- | --- |

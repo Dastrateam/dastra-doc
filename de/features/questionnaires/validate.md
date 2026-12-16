@@ -31,13 +31,25 @@ Die Prüfer werden beim Planen des Fragebogens im Abschnitt **Genehmiger** festg
 
 Die standardmäßig vorgeschlagenen Genehmiger werden in der Konfiguration der Vorlage mit dem Feld **Verantwortliche für den Fragebogen** festgelegt (siehe [Eine Fragebogenvorlage erstellen](templates/README.md)). Nur die Genehmiger der Antwort können sie genehmigen, validieren, eine Überprüfung anfordern oder sie abbrechen.
 
-{% hint style="success" %}
-Sie können diesen Schritt beim Planen des Fragebogens mit der Option **Genehmigungsschritt deaktivieren** ganz abschalten. Die Antwort wird dann direkt veröffentlicht, sobald die Befragten sie abschließen.
+{% hint style="info" %}
+Sie können diesen Schritt beim Planen des Fragebogens mit der Option **Genehmigungsschritt deaktivieren** abschalten, im Planungsfenster ebenso wie in der Aktion **Planung einer Antwort auf einen Fragebogen** einer [Workflow-Regel](../settings/workflow-rules.md). Die Antwort wird dann direkt veröffentlicht, sobald die Befragten sie abschließen, und die Genehmiger erhalten keine Anfrage zur Prüfung. Sie müssen weiterhin mindestens einen Genehmiger wählen: Er bleibt für den Fragebogen verantwortlich.
 {% endhint %}
 
 ## Der Prüfbildschirm
 
-Klicken Sie in der Antwort auf **Überprüfen und bestätigen Sie den Fragebogen**. Der Prüfbildschirm spiegelt den Aufbau des Fragebogens wider: Abschnittsnavigation links, Fragen und Antworten in der Mitte, Validierungsaktionen rechts.
+Klicken Sie in der Antwort auf **Überprüfen und bestätigen Sie den Fragebogen**. Der Prüfbildschirm verwendet das Layout der Antwortseite (siehe [Im Fragebogen navigieren](README.md#im-fragebogen-navigieren)): die Abschnittsspalte links neben den Fragen auf einem Laptop oder großen Bildschirm, eine Abschnittsauswahl auf einem Tablet oder Smartphone und eine schwebende Navigationsleiste unter den Fragen. Die Symbolleiste bleibt oben auf der Seite sichtbar und enthält die Entscheidungen des Prüfers. Die Schaltfläche **Details** öffnet das Panel **Fragebogendetails**, das den Stand der Genehmigungen und dann die Informationen zur Antwort zeigt.
+
+### Die Entscheidungen des Prüfers
+
+Der Prüfer hat drei Entscheidungen:
+
+* **Den Fragebogen genehmigen**, das nach Ihrer Genehmigung zu **Den Fragebogen bestätigen** wird;
+* **Überprüfung beantragen**, das nach Ihrer Genehmigung zu **Meine Einwilligung widerrufen** wird;
+* **Den Fragebogen abbrechen**.
+
+Auf einem großen Bildschirm stehen die drei Entscheidungen nebeneinander in der Symbolleiste. Auf einem schmaleren Bildschirm ist die Hauptentscheidung eine geteilte Schaltfläche, deren Menü die beiden anderen anbietet. Auf einem Smartphone steht diese Schaltfläche in der schwebenden Leiste neben **Zurück** und **Weiter**, mit den kurzen Bezeichnungen **Genehmigen** und **Bestätigen**.
+
+Die Entscheidungen sind deaktiviert, solange die Antwort nicht zur Freigabe vorgelegt ist. Die Hauptentscheidung bleibt deaktiviert, solange eine Antwort abgelehnt ist oder auf eine Korrektur wartet, in welchem Abschnitt auch immer: Ein Hinweis oben in jedem Abschnitt nennt den Grund und fordert Sie auf, eine Überprüfung zu beantragen. Nach Ihrer Genehmigung zeigt **Den Fragebogen bestätigen** ein Vorhängeschloss, bis alle erforderlichen Genehmiger genehmigt haben; sein Tooltip lautet „Noch haben nicht alle erforderlichen Genehmiger ihre Freigabe erteilt.“
 
 ### Jede Antwort qualifizieren
 
@@ -58,7 +70,7 @@ In der Abschnittsnavigation links ist jede Frage ein farbiger Balken. Haben Sie 
 
 Eine Frage ohne Status behält die Farbe ihrer Antwort: grau, wenn sie nicht beantwortet ist, grün, wenn sie beantwortet ist, und orange, wenn sie erforderlich und nicht beantwortet ist.
 
-<figure><img src="../../.gitbook/assets/v3-improvements-questionnaires-2.png" alt="Abschnittsnavigation des Prüfbildschirms mit den farbigen Fragebalken"><figcaption><p>Die Fragebalken der Prüfnavigation</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/questionnaires-validate-2.png" alt="Abschnittsnavigation des Prüfbildschirms mit den Abschnittskarten und den farbigen Fragebalken" width="307"><figcaption><p>Die Abschnittsliste des Prüfbildschirms</p></figcaption></figure>
 
 Für jede Frage können Sie außerdem:
 
@@ -78,7 +90,7 @@ Jeder Genehmiger gibt seine Genehmigung einzeln mit der Schaltfläche **Den Frag
 * Sie können **Prüfkommentare** verfassen: Sie werden aufbewahrt und **in den Berichtsexport aufgenommen**.
 * Eine **E-Mail-Benachrichtigung** geht an die Genehmiger, die noch nicht genehmigt haben.
 
-Der Bereich **Erforderliche Freigaben (n/Gesamt)** fasst den Status jedes Genehmigers zusammen (genehmigt, mit Datum, oder „Freigabe ausstehend“), dazu gegebenenfalls ein eigener Block „Optionale Freigaben“. Dort lassen sich auch die Prüfkommentare jedes Genehmigers einsehen.
+Im Panel **Fragebogendetails** fasst die Gruppe **Erforderliche Freigaben (n/Gesamt)** den Status jedes Genehmigers zusammen (genehmigt, mit Datum, oder „Freigabe ausstehend“), dazu gegebenenfalls eine eigene Gruppe **Optionale Freigaben (n/Gesamt)**. Dort lassen sich auch die Prüfkommentare jedes Genehmigers einsehen.
 
 Zwei weitere Aktionen:
 

@@ -88,6 +88,25 @@ Dieser Filter zeigt alle Anfragen, die in Bearbeitung sind und eine hohe Priorit
 Eine Gruppe kann keine weitere Gruppe enthalten, und ein Filter enthält höchstens 10 Bedingungen. Filter und benutzerdefinierte Ansichten, die vor den Gruppen erstellt wurden, bleiben nutzbar.
 {% endhint %}
 
+## Nach dem Namen einer Organisationseinheit filtern
+
+Im Bedingungseditor (**Filter hinzufügen**) bezeichnet das Feld **Organisationseinheit** die Einheit selbst: Sie wählen sie im Organigramm aus. Um auf einmal alle Einheiten anzusprechen, deren Name einen Begriff gemeinsam hat (eine Marke, eine Tochtergesellschaft, eine Abteilung), verwenden Sie stattdessen das Feld **Organisationseinheit / Name**. Es steht in der Gruppe **Verwandte Elemente** der Feldliste.
+
+1. Klicken Sie auf **Filter hinzufügen**, dann auf **Eine Bedingung hinzufügen**.
+2. Wählen Sie das Feld **Organisationseinheit / Name**. Die Suche der Feldliste findet es mit einem Wort seiner Bezeichnung.
+3. Wählen Sie den Operator: **Gleichwertig mit**, **Unterscheidet sich von**, **enthält**, **enthält keine**, **Ist leer** oder **Ist nicht leer**.
+4. Geben Sie den zu suchenden Text ein. Die Bedingung gilt nicht, solange er leer ist.
+
+Die Suche ignoriert Groß- und Kleinschreibung sowie Akzente: „regie“ findet die Einheit „Régie Sud“. Der Text kann an beliebiger Stelle im Namen stehen, und verglichen wird nur der Name der Einheit, die dem Element zugeordnet ist, nicht die Namen ihrer übergeordneten Einheiten.
+
+<figure><img src="../../.gitbook/assets/filters-org-unit-1.png" alt="Editor der erweiterten Filter mit einer Bedingung Organisationseinheit / Name, Operator enthält" width="658"><figcaption><p>Eine Bedingung zum Namen der Organisationseinheit</p></figcaption></figure>
+
+Das Feld steht in den erweiterten Filtern der Listen zur Verfügung, die das Feld **Organisationseinheit** anbieten: Verarbeitungstätigkeiten, KI-Systeme, Assets, Stakeholder, Verträge und Vertragspositionen, Datenschutzvorfälle, Betroffenenanfragen, Aufgaben, Risikobewertungen und Fragebogenantworten. Es lässt sich mit den anderen Bedingungen und mit Bedingungsgruppen kombinieren, und eine benutzerdefinierte Ansicht speichert es mit den anderen Filtern. Es dient nur zum Filtern: Unter **Spalten anpassen** erscheint es nicht.
+
+In den Listen, in denen die Organisationseinheit optional ist (Assets, Stakeholder, Risikobewertungen), liefert keiner der Operatoren **Gleichwertig mit**, **Unterscheidet sich von**, **enthält** und **enthält keine** Elemente ohne Einheit. Um sie einzuschließen, fügen Sie in einer durch **Oder** verbundenen Gruppe die Bedingung **Organisationseinheit** **Ist leer** hinzu. Zum Beispiel liefert „**Organisationseinheit / Name** **enthält keine** AMAP“ **Oder** „**Organisationseinheit** **Ist leer**“ die Assets, deren Einheit „AMAP“ nicht enthält, und die Assets ohne Einheit.
+
+Dieselbe Bedingung steht in der öffentlichen API zur Verfügung: siehe [API-Anwendungsfälle](../../api/use-cases.md).
+
 ## Bekannte Probleme
 
 ### Meine Daten werden nicht mehr angezeigt

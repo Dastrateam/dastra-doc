@@ -124,6 +124,19 @@ Es ist möglich, Bedingungen zu verketten. Sie können mehrere Aktionen pro Bedi
 Beispiel: Eine Benachrichtigung an mehrere Personen bei der Erstellung einer Aufgabe senden. Wählen Sie dazu den Elementtyp **Aufgabe** und je nach Aufgabenbedingungen (zum Beispiel das Hinzufügen eines Tags) eine Aktion **Eine Benachrichtigung senden** hinzufügen.
 {% endhint %}
 
+### Eine Antwort auf einen Fragebogen planen
+
+Die Aktion **Planung einer Antwort auf einen Fragebogen** erstellt beim Auslösen der Regel einen Fragebogen aus einer Vorlage. Sie füllen den **Musterfragebogen**, die **Bezeichnung des Fragebogens**, die **Organisationseinheit** (bei Regeln auf einem Objekt der Referenzsysteme), die Befragten, die Genehmiger, die Frist und gegebenenfalls die automatische Benachrichtigung mit ihrer Einladungsnachricht aus.
+
+Der Schalter **Genehmigungsschritt deaktivieren** unter der **Bezeichnung des Fragebogens** ist dieselbe Option wie bei der manuellen Planung (siehe [Einen Fragebogen planen](../questionnaires/schedule.md)). Er ist standardmäßig ausgeschaltet, auch bei bereits gespeicherten Aktionen.
+
+* **Eingeschaltet**: Der von der Regel erstellte Fragebogen wird veröffentlicht, sobald alle erforderlichen Befragten ihn abgeschlossen haben, ohne den Status **Zur Freigabe vorgelegt** zu durchlaufen, und die Genehmiger erhalten keine Anfrage zur Prüfung.
+* **Ausgeschaltet**: Der Fragebogen folgt dem üblichen Weg, der unter [Einen Fragebogen validieren](../questionnaires/validate.md) beschrieben ist.
+
+Die Option gehört zu jeder Aktion: Eine Regel mit zwei Aktionen dieses Typs kann sie nur für eine einschalten. Die Wahl mindestens eines Genehmigers bleibt in beiden Fällen erforderlich, und die gewählten Genehmiger bleiben für den Fragebogen verantwortlich. Um die Option bereits geplanter Fragebögen zu ändern, nutzen Sie deren Planungsfenster im Modul Fragebögen.
+
+<figure><img src="../../.gitbook/assets/workflow-rules-plan-questionnaire-1.png" alt="Aktion Planung einer Antwort auf einen Fragebogen mit dem Schalter Genehmigungsschritt deaktivieren" width="600"><figcaption><p>Der Schalter Genehmigungsschritt deaktivieren in der Planungsaktion</p></figcaption></figure>
+
 ### Organisationseinheit einer erstellten Aufgabe
 
 Die Aktion **Aufgabe hinzufügen** enthält ein Feld **Organisationseinheit**, das die Einheit festlegt, der die erstellte Aufgabe zugeordnet wird:

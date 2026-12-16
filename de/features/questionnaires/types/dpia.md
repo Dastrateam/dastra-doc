@@ -63,7 +63,7 @@ Die Vorlage PIA (CNIL) ist in drei Hauptteile gegliedert:
 3. **Risiken im Zusammenhang mit der Datensicherheit**: Bewerten Sie die Risiken in vier Bedrohungskategorien: umgesetzte Sicherheitsmaßnahmen, unrechtmäßiger Zugriff auf Daten, unerwünschte Veränderung von Daten und Verlust von Daten
 
 {% hint style="info" %}
-Der Fragebogen PIA (CNIL) bietet zwei Antwortmodi. Der Unterschied zwischen den beiden Modi besteht allein in der Sichtbarkeit zusätzlicher Felder pro Frage: Im erweiterten Modus werden für jede Frage die Felder **Begründung der Antwort**, **Anhänge** und **Anmerkungen** angezeigt. Im einfachen Modus sind diese Felder ausgeblendet. Sie können jederzeit zwischen den Modi wechseln.
+Die Fragen des Fragebogens PIA (CNIL) werden immer im einfachen Modus angezeigt. Unter jeder Frage blenden Schaltflächen die Felder **Begründung der Antwort**, **Anhänge** und **Anmerkungen** ein (die Anmerkungen sind für interne Nutzer). Die Begründung ist standardmäßig eingeblendet, wenn sie erforderlich oder bereits ausgefüllt ist.
 {% endhint %}
 
 ## Eine DSFA mit einer Verarbeitungstätigkeit verknüpfen

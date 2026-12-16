@@ -1,112 +1,72 @@
 ---
 description: >-
-  Die Bedrohungsbibliothek hilft, die Ursachen oder Ereignisse zu
-  identifizieren und zu dokumentieren, die ein Risiko auslösen können.
+  Dokumentieren Sie die Bedrohungen, die ein Risiko auslösen können,
+  verknüpfen Sie sie mit Risiken und führen Sie die Duplikate der Bibliothek
+  zusammen.
 ---
 
 # Bedrohungen
 
-In Dastra stellt eine Bedrohung den **auslösenden Faktor** eines Risikos dar:\
-Sie beschreibt, _wie_ oder _warum_ ein Risiko eintreten kann.
+In Dastra ist eine Bedrohung der Auslöser eines Risikos: Sie beschreibt, wie oder warum ein Risiko eintreten kann. Eine Bedrohung trägt keine numerische Bewertung und ist nicht direkt mit Kontrollen verknüpft.
 
-Bedrohungen bereichern die Risikoanalyse, ohne ihre Bewertung zu verkomplizieren.
+## Bedrohungen, Risiken und Kontrollen
 
-***
+Das Modell von Dastra folgt einer Kausalkette: Eine Bedrohung kann ein Risiko auslösen, Kontrollen begrenzen das Eintreten oder die Folgen des Risikos, und Tests überprüfen die Wirksamkeit der Kontrollen.
 
-## Bedrohungen, Risiken und Kontrollen: die Kausallogik
+| Bedrohung | Risiko | Kontrollen | Tests |
+| --- | --- | --- | --- |
+| Fehlende Überwachung der KI-Protokolle | Informationsabfluss über KI-Anfragen | Protokollierung, Überwachung, Sensibilisierung | Prüfung der Protokolle, regelmäßige Audits |
 
-Das Modell von Dastra beruht auf einer einfachen und gut lesbaren Kette:
+## Liste der Bedrohungen
 
-> **Bedrohung** > **Risiko** > **Kontrollen** > **Tests**
+**Compliance** > **Bibliothek** > **Bedrohungen** bündelt die identifizierten Bedrohungen. Die Tabelle zeigt ihren Namen, ihre Referenz und ihr Erstellungsdatum; die Spalte der verknüpften Risiken lässt sich mit der Spaltenauswahl hinzufügen. Die Filter sind **Anforderungen** und **Framework**. Die Wiederverwendung bestehender Bedrohungen hält die Terminologie von einem Risiko zum anderen einheitlich.
 
-* Eine **Bedrohung** beschreibt eine Situation, ein Verhalten oder ein Ereignis
-* Ein **Risiko** beschreibt die mögliche Auswirkung auf die Organisation
-* **Kontrollen** zielen darauf ab, den Eintritt oder die Folgen des Risikos zu begrenzen
-* **Tests** ermöglichen es, die Wirksamkeit der Kontrollen zu überprüfen
+<figure><img src="../../../.gitbook/assets/compliance-threats-1.png" alt="Bedrohungsbibliothek mit der Liste der Bedrohungen"><figcaption></figcaption></figure>
 
-Beispiel:
+* **Eine Bedrohung schaffen** legt eine Bedrohung an. Ihr Pfeil bietet **Importieren** (siehe [Daten importieren](../../general/import.md)).
+* Wählen Sie Zeilen aus, um die Sammelaktionen anzuzeigen, darunter **Felder bearbeiten**, **Exportieren** und **Zusammenführen**.
 
-* **Bedrohung**: fehlende Überwachung der KI-Protokolle
-* **Risiko**: Informationsabfluss über KI-Anfragen
-* **Kontrollen**: Protokollierung, Überwachung, Sensibilisierungsschulungen
-* **Tests**: Überprüfung der Protokolle, regelmäßige Audits
-
-***
-
-## Ansicht der Bedrohungsbibliothek
-
-<figure><img src="../../../.gitbook/assets/image-501.png" alt="Bedrohungsbibliothek mit der Liste der Bedrohungen"><figcaption></figcaption></figure>
-
-Die Bedrohungsbibliothek zentralisiert alle identifizierten Bedrohungen mit:
-
-* ihrem Namen und ihrer Referenz,
-* ihrem Erstellungsdatum,
-* Filtern, die die Navigation erleichtern.
-
-Diese Ansicht ermöglicht es,
-
-* bestehende Bedrohungen wiederzuverwenden,
-* eine einheitliche Terminologie sicherzustellen,
-* kohärente Risikoszenarien zu strukturieren.
-
-***
-
-## Eine Bedrohung erstellen und verwalten
+## Eine Bedrohung erstellen und bearbeiten
 
 {% columns %}
 {% column %}
+Klicken Sie auf **Eine Bedrohung schaffen** und füllen Sie aus:
 
+* den **Namen der Bedrohung** (höchstens 160 Zeichen);
+* die **Referenz** (Pflichtfeld, höchstens 50 Zeichen);
+* die **Beschreibung**, optional, die der Bedrohung Kontext gibt.
 
-Beim Erstellen oder Bearbeiten einer Bedrohung geben Sie an:
-
-* **den Namen der Bedrohung**
-* **eine interne Referenz**
-* eine **optionale Beschreibung**, die die Bedrohung in ihren Kontext einordnet
+Um eine Bedrohung zu bearbeiten, klicken Sie auf ihre Zeile: Das Blatt öffnet sich, in dem der Name mit **Name** beschriftet ist.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-502.png" alt="Bearbeitungsfenster einer Bedrohung"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-threats-2.png" alt="Blatt einer Bedrohung mit der Schaltfläche Verbundene Risiken, dem Namen, der Referenz und der Beschreibung"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Das Modul ist bewusst **schlank** gehalten:\
-Bedrohungen tragen keine quantifizierte Bewertung und sind nicht direkt mit Kontrollen verknüpft.
+## Bedrohungen mit Risiken verknüpfen
 
-***
+Die Verknüpfung zwischen einer Bedrohung und einem Risiko ist optional: Eine Bedrohung kann zu mehreren Risiken beitragen, und ein Risiko kann mehrere Bedrohungen haben. Sie verwalten sie an der Bedrohung oder am Risiko (siehe [Risiken](risks.md)).
 
-## Zuordnung zu Risiken
+{% columns %}
+{% column %}
+1. Öffnen Sie das Blatt der Bedrohung und klicken Sie auf **Verbundene Risiken (n)**. Ein Panel listet die bereits verknüpften Risiken auf.
+2. Klicken Sie auf **Risiken zuordnen**, wählen Sie die Risiken aus und bestätigen Sie dann.
+3. Um eine Verknüpfung zu entfernen, klicken Sie auf das Symbol der Zeile (Tooltip **Bitte entfernen Sie den Link.**) und bestätigen Sie. Nur die Verknüpfung wird gelöscht.
 
-Eine Bedrohung wird **einem oder mehreren Risiken** zugeordnet.
+Die Schaltfläche **Verbundene Risiken** gibt es in der Bibliothek, im Tab **Bedrohungen** eines Frameworks und im Tab **Bedrohungen** eines Projekts. Im Lesemodus sind die Schaltfläche **Risiken zuordnen** und das Symbol zum Entfernen ausgeblendet.
+{% endcolumn %}
 
-Diese Zuordnung ermöglicht es,
-
-* die Risikoszenarien genau zu dokumentieren,
-* das Verständnis der Ursachen zu verbessern,
-* die Kohärenz der Gesamtanalyse zu stärken.
-
-Dieselbe Bedrohung kann zu mehreren Risiken beitragen und umgekehrt.
-
-***
-
-## Warum Bedrohungen verwenden
-
-Die Verwendung von Bedrohungen ermöglicht:
-
-* eine feinere und realistischere Analyse der Risiken,
-* eine bessere Nachvollziehbarkeit der Szenarien,
-* eine klarere Kommunikation mit den Beteiligten (CISO, Datenschutzbeauftragte, Fachbereiche).
-
-Bedrohungen ergänzen die Analyse, ohne den operativen Verwaltungsaufwand zu erhöhen.
-
-***
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-threats-3.png" alt="Panel Verbundene Risiken einer Bedrohung mit der Schaltfläche Risiken zuordnen"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 ## Bedrohungen zusammenführen
 
-Die Bedrohungsbibliothek lässt sich wie die Risikobibliothek zusammenführen: Wählen Sie mindestens zwei Bedrohungen aus und klicken Sie dann in den Sammelaktionen oder im Bearbeitungsfenster einer Bedrohung auf **Zusammenführen**. Wählen Sie die **Reference version** und die Felder, die übernommen werden sollen (siehe [Kontrollen](controls.md)). Die Zusammenführung ist unwiderruflich.
+Die Bedrohungsbibliothek wird wie die Risikobibliothek zusammengeführt. Das Zusammenführen gibt es nur in der Bibliothek: Das Menü **⋯** des Blatts wird in einem Projekt nicht angeboten.
 
-***
+1. Wählen Sie 2 bis 29 Bedrohungen aus und klicken Sie dann in den Sammelaktionen auf **Zusammenführen**. Die Aktion erscheint nur, wenn weniger als 30 Zeilen ausgewählt sind. Verwenden Sie im Blatt einer Bedrohung **⋯** > **Zusammenführen**.
+2. Wählen Sie im **Tool zum Zusammenführen von Daten** die **Referenzversion** und die Felder, die übernommen werden.
 
-## Zusammenfassung
-
-Bedrohungen sind ein **Klärungsinstrument**.\
-Sie helfen, **den Ursprung der Risiken** besser zu verstehen und damit die vorhandenen Kontrollen besser zu begründen.
+Es funktioniert wie bei Kontrollen (siehe [Kontrollen](controls.md)). Die Zusammenführung ist unumkehrbar. **⋯** > **Löschen** löscht die Bedrohung.

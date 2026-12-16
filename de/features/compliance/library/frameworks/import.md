@@ -1,129 +1,63 @@
 ---
 description: >-
   Erstellen Sie ein Framework aus einer Dastra-Vorlage oder importieren Sie es
-  aus einer JSON- oder Excel-Datei.
+  aus einer JSON- oder Excel-Datei und passen Sie es dann über eine Version an.
 ---
 
 # Import und Dastra-Vorlagen
 
-Klicken Sie unter **Compliance** > **Bibliothek** > **Frameworks** auf **Ein Framework erstellen**. Das Dialogfenster bietet drei Methoden:
+Klicken Sie unter **Compliance** > **Bibliothek** > **Frameworks** auf **Ein Framework erstellen**. Zwei der drei Methoden im Fenster erstellen ein bereits ausgefülltes Framework: **Basierend auf einer Vorlage** und **Ein Framework importieren**. Die dritte, **Von Grund auf**, erstellt ein leeres Framework (siehe [Benutzerdefiniertes Framework erstellen](custom.md)) und hängt von Ihrem Tarif ab.
 
-{% columns %}
-{% column %}
-* **Basierend auf einer Vorlage**: von einer Vorlage der Dastra-Bibliothek ausgehen (siehe unten)
-* **Von Grund auf**: ein leeres Framework erstellen (siehe [Benutzerdefiniertes Framework erstellen](custom.md)). Diese Methode hängt von Ihrem Tarif ab
-* **Ein Framework importieren**: eine JSON- oder Excel-Datei senden (siehe unten)
+<figure><img src="../../../../.gitbook/assets/compliance-import-1.png" alt="Fenster Ein Framework erstellen mit den drei Erstellungsmethoden" width="700"><figcaption></figcaption></figure>
 
-Auf derselben Seite können Sie auch die **Details eines bestehenden Frameworks** anzeigen.
-{% endcolumn %}
+Ein aus einer Vorlage oder einer Datei erstelltes Framework ist sofort **veröffentlicht**. Seine Kapitel und Anforderungen sind gesperrt, und die Schaltfläche **Bearbeiten** ist deaktiviert: Um sie anzupassen, erstellen Sie eine Version (siehe [Framework-Versionen](versions.md)). Der Name, das Logo und die Beschreibung bleiben bearbeitbar, ebenso die [Bewertungsmethode](scoring.md), je nach Tarif.
 
-{% column %}
-<div align="center"><img src="../../../../.gitbook/assets/image-426.png" alt="Optionen zum Erstellen eines Frameworks"></div>
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Ein Framework aus einer Vorlage erstellen
-
-### Vorteile, von einer Vorlage auszugehen
-
-Der Import eines Frameworks aus einer Vorlage ermöglicht es, **Zeit zu sparen** und auf ein Framework aufzubauen, das bereits strukturiert ist und den regulatorischen oder branchenspezifischen bewährten Vorgehensweisen entspricht.
-
-Die von Dastra angebotenen Vorlagen enthalten:
-
-* Die Struktur der Kapitel
-* Die zugehörigen Anforderungen
-* Die Kontrollen
-* Die damit verbundenen Risiken und Bedrohungen
-
-Sie lassen sich anschließend an Ihren Kontext **anpassen**.
-
-***
-
-### Schritte zum Import einer Vorlage
-
-{% columns %}
-{% column %}
-* Klicken Sie auf **Ein Framework erstellen**
-* Wählen Sie **Basierend auf einer Vorlage**
-* Rufen Sie die Vorlagenbibliothek von Dastra auf
-* Suchen Sie eine Vorlage nach Namen und legen Sie dann fest:
-  * den Filter **Datenquelle der Bibliothek** (standardmäßig **Von Dastra erstellte Vorlagen**)
-  * die Sprache
-  * die Darstellungsart der Ergebnisse
-* Wählen Sie die gewünschte Vorlage aus
-* Sehen Sie sich die **Details des Frameworks** an:
-  * Anzahl der Anforderungen
-  * Kontrollen
-  * Risiken
-  * Bedrohungen
-  * Fachliche Beschreibung
-* Bestätigen Sie den Import\
-  → Das Framework wird Ihrer Bibliothek hinzugefügt und ist **bearbeitbar**.
-{% endcolumn %}
-
-{% column %}
-<figure><img src="../../../../.gitbook/assets/compliance-framework-import-template-1.png" alt="Fenster zum Erstellen eines Frameworks mit der Vorlagenbibliothek, der Datenquelle der Bibliothek und der Sprache"><figcaption></figcaption></figure>
-
-<figure><img src="../../../../.gitbook/assets/image-429.png" alt="Details einer Framework-Vorlage mit der Anzahl der Anforderungen, Kontrollen, Risiken und Bedrohungen"><figcaption></figcaption></figure>
-{% endcolumn %}
-{% endcolumns %}
+Beide Methoden setzen das Importrecht für die Bibliothek voraus.
 
 {% hint style="warning" %}
-Das Erstellen eines neuen Frameworks verbraucht ein **Framework-Guthaben** Ihres Kontos. Ist das Kontingent erreicht, können Sie die Details einer Vorlage weiterhin ansehen, sie aber erst importieren, wenn Sie Platz schaffen oder Ihr Kontingent erhöhen.
+Das Erstellen eines Frameworks verbraucht ein Framework-Guthaben Ihrer Organisation. Ist das Kontingent erreicht, können Sie die Details einer Vorlage weiterhin einsehen, sie aber nicht erstellen, bis Sie Platz schaffen oder Ihr Kontingent erhöhen. Versionen verbrauchen kein Guthaben.
 {% endhint %}
 
-Spätere Versionen des Frameworks (erstellt, importiert oder durch eine Aktualisierung aus dem Quellreferenzwerk erzeugt) verbrauchen kein zusätzliches Guthaben.
+{% tabs %}
+{% tab title="Basierend auf einer Vorlage" %}
+Eine Dastra-Vorlage bringt die Struktur der Kapitel, die Anforderungen, die verknüpften Kontrollen, Risiken und Bedrohungen sowie die Bewertungsmethode, die Schwellenwerte und die Schlüsselmaßnahmen des Frameworks mit. Prüfen Sie sie vor der Verwendung: Die Anwendung weist darauf hin, dass Vorlagen rein indikativ sind und dass Dastra weder ihre Vollständigkeit noch ihre Konformität garantiert.
 
-***
-
-## Ein Framework aus einer Datei importieren
-
-Sie können ein Framework importieren, das Sie selbst vorbereitet oder aus Dastra exportiert haben. Diese Methode setzt das Importrecht für die Bibliothek und ein verfügbares Framework-Guthaben voraus.
-
-1. Klicken Sie auf **Ein Framework erstellen** und dann auf **Ein Framework importieren**. Ist die Bibliothek leer, wird die Schaltfläche **Ein Framework importieren** auch direkt angeboten.
-2. Wählen Sie das Format:
-   * **JSON**: Ihr Framework im Format .json importieren;
-   * **Komplexe Excel-Tabelle**: Ihr Framework über eine Excel-Arbeitsmappe mit mehreren Blättern importieren.
-3. Klicken Sie bei der Excel-Arbeitsmappe auf **Laden Sie die Dateivorlage herunter**, um die Mustermappe zu erhalten, anhand derer der Import die Daten erkennt. Aktivieren Sie **Verwenden Sie die nativen Spalten- oder Berichtsnamen (empfohlen für den Datenimport).**, wenn Ihre Datei die nativen Spaltennamen verwendet.
-4. Senden Sie Ihre Datei (jeweils eine).
-5. Dastra zeigt zunächst eine Simulation: Es werden keine Daten geändert. Die Tabelle gibt für jedes Element an, ob es **Erstellt**, **Aktualisiert**, **Ignoriert** oder **Simuliert** wird, mit den Summen. Prüfen Sie sie und klicken Sie dann auf **Bestätigen**, um den endgültigen Import auszuführen.
-
-Der Import erstellt das Framework und alle darin enthaltenen Elemente in Ihrer Bibliothek.
-
-<figure><img src="../../../../.gitbook/assets/compliance-framework-import-file-1.png" alt="Importfenster für ein Framework aus einer Excel-Arbeitsmappe mit der herunterzuladenden Dateivorlage und der Option für native Spalten"><figcaption></figcaption></figure>
-
-***
-
-## Ergebnis nach dem Import
+<figure><img src="../../../../.gitbook/assets/compliance-framework-import-template-1.png" alt="Fenster Ein Framework erstellen mit der Vorlagenbibliothek, der Datenquelle der Bibliothek und der Sprache"><figcaption></figcaption></figure>
 
 {% columns %}
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-447.png" alt="Vorschau der Elemente, die beim Import des Frameworks erstellt werden"><figcaption></figcaption></figure>
+1. Klicken Sie auf **Ein Framework erstellen** und dann auf **Basierend auf einer Vorlage**.
+2. Suchen Sie eine Vorlage nach Namen. Legen Sie bei Bedarf den Filter **Datenquelle der Bibliothek** fest (standardmäßig **Von Dastra erstellte Vorlagen**; **Partnerbibliothek**, wenn Ihre Organisation eine hat) und die Sprache. Die Liste bietet auch die Mandanten an, in denen Sie eine Rolle haben, für einen Inhaber alle, einschließlich des aktuellen. Eine Vorlage aus einem anderen Mandanten wird mit Ihren Rechten in diesem Mandanten geladen.
+3. Um eine Vorlage vor der Auswahl zu prüfen, öffnen Sie ihre Details. Das Panel hat die Tabs **Details**, **Anforderungen**, **Kontrollen**, **Risiken** und **Bedrohungen**. Der Tab **Details** zeigt die Bewertungsmethode schreibgeschützt.
+4. Wählen Sie die Vorlage aus. Das Fenster zeigt eine **Übersicht**: eine Simulation, die für jedes Element angibt, ob es erstellt oder aktualisiert wird. Eine Kontrolle, ein Test, ein Risiko oder eine Bedrohung mit derselben Referenz, die bereits in Ihrer Bibliothek vorhanden ist, wird mit dem Inhalt der Vorlage aktualisiert. Noch wird nichts gespeichert.
+5. Klicken Sie auf **Erstellen**. Das Framework wird Ihrer Bibliothek hinzugefügt.
 {% endcolumn %}
 
 {% column %}
-Sie können die Elemente anschließend vor der Erstellung prüfen.
-
-Alle Objekte, die Ihr Framework enthält, werden in Ihrer Bibliothek erstellt.
+<figure><img src="../../../../.gitbook/assets/compliance-import-3.png" alt="Übersicht der Elemente, die aus der Framework-Vorlage erstellt werden"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Nach dem Import ist das Framework:
+<figure><img src="../../../../.gitbook/assets/compliance-import-2.png" alt="Detailpanel einer Framework-Vorlage mit den Tabs Details, Anforderungen, Kontrollen, Risiken und Bedrohungen"><figcaption></figcaption></figure>
 
-* In der Bibliothek verfügbar
-* Ergänzbar oder anpassbar
-* Grundlage für:
-  * **Compliance-Projekte**
-  * Die Bewertung der Kontrollen
-  * Das Risikomanagement
+Sie können erneut ein Framework aus derselben Vorlage erstellen, auch wenn im Mandanten für dieselbe Sprache bereits ein Framework mit diesem Namen existiert. Das neue Framework erhält eine Nummer, zum Beispiel „ISO 27001 (2)“. Frameworks im Papierkorb zählen bei dieser Nummerierung mit.
+{% endtab %}
 
+{% tab title="Datei importieren" %}
+Sie können ein Framework importieren, das Sie vorbereitet oder aus Dastra exportiert haben. Diese Methode setzt ein verfügbares Framework-Guthaben voraus. Die Datei kann die Bewertungsmethode, die Schwellenwerte und die Schlüsselmaßnahmen des Frameworks enthalten.
 
-***
+1. Klicken Sie auf **Ein Framework erstellen** und dann auf **Ein Framework importieren**. Ist die Bibliothek leer, wird die Schaltfläche **Ein Framework importieren** auch direkt angeboten.
+2. Wählen Sie das Format: **JSON** für eine .json-Datei oder **Komplexe Excel-Tabelle** für eine Arbeitsmappe mit mehreren Blättern.
+3. Klicken Sie bei einer Excel-Arbeitsmappe auf **Laden Sie die Dateivorlage herunter**: Der Import verwendet sie, um die Daten zu erkennen. Schalten Sie **Verwenden Sie die nativen Spalten- oder Berichtsnamen (empfohlen für den Datenimport).** ein, wenn Ihre Datei die nativen Spaltennamen verwendet.
+4. Laden Sie Ihre Datei hoch, jeweils eine.
+5. Dastra zeigt zuerst eine Simulation, ohne etwas zu ändern. Die Tabelle gibt für jedes Element an, ob es **Erstellt**, **Aktualisiert**, **Ignoriert** oder **Simulated** wird, mit den Summen. Prüfen Sie sie und klicken Sie dann auf **Bestätigen**, um zu importieren.
 
-## Aus dem Quellreferenzwerk aktualisieren
+<figure><img src="../../../../.gitbook/assets/compliance-framework-import-file-1.png" alt="Fenster zum Importieren eines Frameworks im Excel-Format mit der herunterzuladenden Dateivorlage und der Option für native Spalten" width="700"><figcaption></figcaption></figure>
 
-Ist eine neuere Version der ursprünglichen Vorlage verfügbar, zeigt die Karte des Frameworks das Badge **Update verfügbar** und die Seite des Frameworks den Hinweis _Eine aktuellere Version des Quell-Repositorys ist verfügbar_ mit dem Link **aktualisieren**.
+Der Import erstellt das Framework und alle darin enthaltenen Elemente. Wie bei einer Vorlage erhält das neue Framework eine Nummer, wenn Sie eine Datei importieren, deren Name und Sprache bereits existieren.
+{% endtab %}
+{% endtabs %}
 
-Dieser Link öffnet eine Vorschau der Änderungen (Kontrollen, Tests, Risikoszenarien und Bedrohungen). Nach Ihrer Bestätigung wird aus der Quelle eine veröffentlichte Version des Frameworks erstellt, die zur aktuellen Version wird; frühere Versionen und die Projekte, die sie verwenden, bleiben unverändert. Siehe [Framework-Versionen](versions.md).
+## Aktualisierung aus der ursprünglichen Vorlage
+
+Ist eine neuere Version der ursprünglichen Vorlage verfügbar, zeigt die Framework-Karte das Badge **Update verfügbar**, und die Seite bietet an, es zu aktualisieren. Die Aktualisierung erstellt eine neue veröffentlichte Version, die zur aktuellen Version wird, ohne frühere Versionen oder die Projekte zu ändern, die sie verwenden. Siehe [Framework-Versionen](versions.md).
