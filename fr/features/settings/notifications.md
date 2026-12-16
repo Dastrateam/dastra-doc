@@ -13,16 +13,16 @@ Dans Dastra, les notifications vous tiennent informé des activités importantes
 
 Il existe **deux types de notifications**, indépendants l'un de l'autre :
 
-1. **Le panneau de notifications**, ouvert par l'icône de notifications en haut à droite de l'écran. Il affiche l'activité récente de l'espace de travail dans l'application.
+1. **Le centre de notifications**, ouvert par l'icône en forme de cloche en haut à droite de l'écran. Il affiche toutes les notifications d'activité de l'espace de travail dans l'application.
 2. **Les notifications par e-mail**. Chaque utilisateur choisit les événements qu'il reçoit dans la page **Centre de notifications**. Indépendamment de ce choix, son rôle peut lui envoyer un résumé de l'activité de chaque module.
 
 {% hint style="warning" %}
-Malgré son nom, la page **Centre de notifications** du menu de votre avatar ne règle pas le panneau de notifications de l'application. Les événements que vous y activez ou désactivez ne concernent que les e-mails.
+La page **Centre de notifications** du menu de votre avatar ne règle que les e-mails. La cloche affiche toujours toutes les notifications d'activité, quels que soient les événements que vous activez ou désactivez dans cette page.
 {% endhint %}
 
-## Panneau de notifications dans l'application
+## Centre de notifications dans l'application
 
-Le panneau de notifications regroupe les alertes visibles via l'icône de notifications, en haut à droite de l'écran. Il comporte deux onglets : **Notifications** et **Tâches assignées**.
+Le centre de notifications regroupe toutes les notifications d'activité, visibles via l'icône en forme de cloche, en haut à droite de l'écran. Il comporte deux onglets : **Notifications** et **Tâches assignées**.
 
 * Il est accessible à tous les utilisateurs de l'espace de travail.
 * Il n'est pas personnalisable : il est commun à l'ensemble de l'espace de travail.
@@ -30,7 +30,7 @@ Le panneau de notifications regroupe les alertes visibles via l'icône de notifi
 * Il contient les notifications générales sur les activités récentes : création, modification ou suppression d'éléments.
 * Le bouton **Rafraîchir** recharge la liste, **Afficher plus** ouvre la page d'historique, et l'interrupteur **Mon activité** limite la liste à vos propres actions.
 
-<figure><img src="../../.gitbook/assets/settings-notifications-1.png" alt="Panneau de notifications avec les onglets Notifications et Tâches assignées"><figcaption><p>Le panneau de notifications</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/settings-notifications-1.png" alt="Panneau du centre de notifications avec les onglets Notifications et Tâches assignées"><figcaption><p>Le centre de notifications</p></figcaption></figure>
 
 {% hint style="info" %}
 Exemple : « Le traitement Gestion du recrutement a été modifié ».
@@ -136,7 +136,7 @@ Les mentions (@nom) et les assignations ne sont pas systémiques. Elles dépende
 ## Bonnes pratiques
 
 * Activez les e-mails pour les activités nécessitant une action de votre part (questionnaires, demandes, violations de données).
-* Consultez régulièrement le panneau de notifications pour le suivi global de l'espace de travail.
+* Consultez régulièrement le centre de notifications pour le suivi global de l'espace de travail.
 * Vérifiez votre dossier « Notifications » dans votre boîte mail si vous pensez ne plus recevoir certains messages.
 * Pour un DPO : activez toutes les catégories et vérifiez que son rôle a la case **Notification** cochée sur les modules qu'il suit.
 * Pour un contributeur : privilégiez les tâches, les commentaires et les questionnaires.
