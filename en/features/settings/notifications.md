@@ -12,16 +12,16 @@ Notifications in Dastra keep you informed of important activity on your processi
 
 There are **two types of notifications**, independent of each other:
 
-1. **The notification panel**, opened by the notifications icon at the top right of the screen. It shows the recent activity of the workspace in the application.
+1. **The notification center**, opened by the bell icon at the top right of the screen. It shows all the activity notifications of the workspace in the application.
 2. **Email notifications**. Each user chooses the events they receive on the **Notifications center** page. Independently of that choice, their role can send them a summary of the activity of each module.
 
 {% hint style="warning" %}
-Despite its name, the **Notifications center** page of your avatar menu does not configure the notification panel of the application. The events you turn on or off there only apply to emails.
+The **Notifications center** page of your avatar menu only configures emails. The bell always shows all activity notifications, whatever events you turn on or off on that page.
 {% endhint %}
 
-## Notification panel in the application
+## Notification center (in the application)
 
-The notification panel groups the alerts you see through the notifications icon at the top right of the screen. It has two tabs: **Notifications** and **Task assigned**.
+The notification center groups all activity notifications, which you see through the bell icon at the top right of the screen. It has two tabs: **Notifications** and **Task assigned**.
 
 * It is available to all users of the workspace.
 * It cannot be customized: it is shared across the whole workspace.
@@ -29,7 +29,7 @@ The notification panel groups the alerts you see through the notifications icon 
 * It contains general notifications about recent activity: creation, modification or deletion of items.
 * The **Refresh** button reloads the list, **View more** opens the history page, and the **My activity** switch limits the list to your own actions.
 
-<figure><img src="../../.gitbook/assets/settings-notifications-1.png" alt="The notification panel with the Notifications and Task assigned tabs"><figcaption><p>The notification panel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/settings-notifications-1.png" alt="The notification center panel with the Notifications and Task assigned tabs"><figcaption><p>The notification center</p></figcaption></figure>
 
 {% hint style="info" %}
 Example: "The processing activity Recruitment management has been modified".
@@ -135,7 +135,7 @@ Mentions (@name) and assignments are not systemic. Like the other events of the 
 ## Best practices
 
 * Turn on emails for activities that need action from you (questionnaires, requests, data breaches).
-* Check the notification panel regularly for an overview of the workspace.
+* Check the notification center regularly for an overview of the workspace.
 * Check your "Notifications" folder in your mailbox if you think you no longer receive some messages.
 * For a DPO: turn on all categories and check that their role has the **Notification** box ticked for the modules they follow.
 * For a contributor: prioritize tasks, comments and questionnaires.
