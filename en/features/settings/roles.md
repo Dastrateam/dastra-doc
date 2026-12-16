@@ -37,7 +37,7 @@ Enter the name of the role, then tick the boxes that match the permissions of ea
 * **Create:** users can create new items in the module. This permission is independent of the **Write** permission.
 * **Export:** users can export all items of the module.
 * **Import:** users can import items into the module.
-* **Notification:** users receive notifications for all items in the module.
+* **Notification:** users receive email notifications about the items of the module, for the events turned on in their preferences. This permission only applies to emails, not to the notification panel of the application. See [Notifications](notifications.md#role-and-preferences).
 
 {% hint style="info" %}
 It is not possible to select both **Read/Write own elements** and the permissions on all items for the same role in a module, except for the **Create** permission. Users access either only their own items or all items; the **Create** permission additionally lets them create new items.
