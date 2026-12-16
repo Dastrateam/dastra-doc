@@ -35,6 +35,7 @@ Aktivieren Sie unter **Wählen Sie die Funktionen aus, die in Ihrem Trust Center
 * **Organigramm**: siehe [Organigramm](org-chart.md).
 * **Kontakte**: siehe [Kontakte](contacts.md).
 * **Anzeige des Compliance-Projekts**: siehe [Das Compliance-Projekt anzeigen](README.md#das-compliance-projekt-anzeigen).
+* **Auftragsverarbeiter**: siehe [Auftragsverarbeiter](subprocessors.md).
 
 Funktionen, die eine Einrichtung erfordern, schalten einen Abschnitt auf der Bearbeitungsseite frei. Bei den übrigen genügt das Kontrollkästchen.
 

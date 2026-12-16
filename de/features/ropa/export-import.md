@@ -12,7 +12,7 @@ Um das gesamte Verzeichnis zu exportieren, öffnen Sie das Verarbeitungsverzeich
 
 <figure><img src="../../.gitbook/assets/ropa-export-import-1.png" alt="Menü Erstellen Sie eine Datenverarbeitung mit dem Eintrag Exportieren"><figcaption><p>Das Menü des Verzeichnisses mit der Exportfunktion</p></figcaption></figure>
 
-Wählen Sie im sich öffnenden Fenster unter **Bitte wählen Sie das gewünschte Exportformat aus.** das Format: PDF, Word, HTML, CSV, Excel, JSON oder Markdown. Bei PDF, Word und HTML wählen Sie außerdem unter **Bitte wählen Sie einen Exporttyp aus** den Typ (**Vollständig**, **DSGVO (Artikel 30)**, **Standard-Datenschutzerklärung** oder **Richtlinie zur Datenspeicherung**). Klicken Sie dann auf **Datei herunterladen**. Ihr Verzeichnis ist exportiert.
+Wählen Sie im sich öffnenden Fenster unter **Bitte wählen Sie das gewünschte Exportformat aus.** das Format: PDF, Word, HTML, CSV, Excel, JSON oder Markdown. Bei PDF, Word und HTML wählen Sie außerdem unter **Bitte wählen Sie einen Exporttyp aus** den Typ (**Vollständig**, **DSGVO (Artikel 30)**, **Informationshinweise** oder **Richtlinie zur Datenspeicherung**). Klicken Sie dann auf **Datei herunterladen**. Ihr Verzeichnis ist exportiert.
 
 Je nach Format stehen weitere Optionen zur Verfügung, zum Beispiel:
 
@@ -25,6 +25,10 @@ Je nach Format stehen weitere Optionen zur Verfügung, zum Beispiel:
 PDF-, Word- und HTML-Exporte enthalten bis zu 500 Verarbeitungstätigkeiten, CSV-, Excel-, JSON- und Markdown-Exporte bis zu 10.000. Ist Ihre Auswahl größer, erscheint im Fenster eine Warnung.
 
 Bei einem großen Verzeichnis wird der JSON-Export im Hintergrund vorbereitet: Sie können weiterarbeiten, eine Benachrichtigung informiert Sie über den Fortschritt, und die Datei wird heruntergeladen, sobald sie fertig ist.
+
+{% hint style="info" %}
+Sie können auch nur eine oder mehrere Verarbeitungstätigkeiten des Verzeichnisses exportieren statt des gesamten Verzeichnisses. Aktivieren Sie dazu die Kontrollkästchen links neben den betreffenden Verarbeitungstätigkeiten und klicken Sie dann auf **Bitte wählen Sie eine Sammelaktion aus** und **Exportieren**. Um eine einzelne Verarbeitungstätigkeit zu exportieren, können Sie auch **Exportieren** im Menü am Ende ihrer Zeile verwenden.
+{% endhint %}
 
 ### Format DSGVO (Artikel 30)
 
@@ -40,9 +44,23 @@ Das Format DSGVO (Artikel 30) entspricht dem, was die DSGVO verlangt: Der Export
 
 Das vollständige Format ist das native Dastra-Format: Sie exportieren alle Felder, aus denen die Verarbeitungstätigkeit besteht. In den Exporten als PDF, Word und HTML führt der Abschnitt zu den Rechten der betroffenen Personen nur die Rechte auf, die in der Verarbeitungstätigkeit ausgefüllt sind. Ist keines ausgefüllt, entfällt der Abschnitt.
 
-{% hint style="info" %}
-Sie können auch nur eine oder mehrere Verarbeitungstätigkeiten des Verzeichnisses exportieren statt des gesamten Verzeichnisses. Aktivieren Sie dazu die Kontrollkästchen links neben den betreffenden Verarbeitungstätigkeiten und klicken Sie dann auf **Bitte wählen Sie eine Sammelaktion aus** und **Exportieren**. Um eine einzelne Verarbeitungstätigkeit zu exportieren, können Sie auch **Exportieren** im Menü am Ende ihrer Zeile verwenden.
-{% endhint %}
+### Format Informationshinweise
+
+Die Informationshinweise sind die Informationen, die den betroffenen Personen bei der Erhebung ihrer Daten zur Kenntnis gebracht werden, zum Beispiel unter einem Formular zur Datenerfassung. Sie können sie auch in Ihre Datenschutzerklärung aufnehmen.
+
+Für jede Verarbeitungstätigkeit enthält der Export die folgenden Abschnitte in dieser Reihenfolge:
+
+* die Identität des Verantwortlichen;
+* die Zwecke mit ihrer Rechtsgrundlage;
+* die verarbeiteten Daten, in Listen pro Datensatz;
+* die Speicherdauern, in einer Tabelle;
+* die Empfänger, in einer Tabelle;
+* die Übermittlungen außerhalb der EU, in einer Tabelle;
+* die Sicherheitsmaßnahmen;
+* die Rechte der betroffenen Personen, mit den Kontaktdaten des Datenschutzbeauftragten und dem Recht, bei der Aufsichtsbehörde Beschwerde einzulegen.
+
+Die übrigen Abschnitte entfallen, wenn die Verarbeitungstätigkeit sie nicht ausfüllt. Ist kein Recht ausgefüllt, listet der Export die Rechte auf Auskunft, Berichtigung, Löschung und Einschränkung auf. Der vom KI-Assistenten verfasste Hinweis folgt derselben Struktur: siehe [Einen Informationshinweis mit KI verfassen](activity/documents.md#einen-informationshinweis-mit-ki-verfassen).
+
 
 ## Verzeichnis importieren
 

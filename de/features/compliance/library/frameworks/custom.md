@@ -1,279 +1,138 @@
 ---
 description: >-
-  Mit Dastra erstellen Sie Ihr eigenes regulatorisches Framework und passen es
-  mithilfe künstlicher Intelligenz an Ihre Bedürfnisse an
+  Erstellen Sie Ihr eigenes Framework: Kapitel, Anforderungen,
+  Schlüsselmaßnahmen und Verknüpfung mit Kontrollen, mit KI-Hilfe für
+  Referenzen und Kontrollen.
 ---
 
 # Benutzerdefiniertes Framework erstellen
 
-## Einführung
+Ein benutzerdefiniertes Framework macht ein Framework, das Ihrer Organisation eigen ist, in Dastra nutzbar: interne Richtlinie, Branchenstandard, KI-Ansatz, Sicherheit, Qualität oder Governance. Diese Methode hängt von Ihrem Tarif ab. Sie verbraucht ein Framework-Guthaben, wie ein Import.
 
-Mit einem benutzerdefinierten Framework bauen Sie ein Compliance-Framework auf, das **an den spezifischen Kontext der Organisation angepasst** ist: interne Richtlinie, branchenspezifisches Framework, KI-Initiative, Sicherheit, Qualität oder Governance.
-
-Ein benutzerdefiniertes Framework kann:
-
-* **vollständig von Grund auf** aufgebaut werden,
-* oder als **gemeinsame Grundlage** für mehrere Compliance-Projekte dienen.
-
-***
-
-## Schritt 1: Das Framework erstellen
+## Das Framework erstellen
 
 {% columns %}
 {% column %}
-Beim Erstellen eines benutzerdefinierten Frameworks legen Sie fest:
+1. Klicken Sie unter **Compliance** > **Bibliothek** > **Frameworks** auf **Ein Framework erstellen** und dann auf **Von Grund auf**.
+2. Fügen Sie auf Wunsch ein Logo hinzu und füllen Sie dann den **Namen des Frameworks** (höchstens 120 Zeichen, zum Beispiel _Custom AI_ oder _AI-ISSP, Demo_) und die **Sprache des Frameworks** aus. Der Name und die Sprache sind Pflicht.
+3. Klicken Sie auf **Erstellen**.
 
-* **Den Namen des Frameworks** (z. B. _Custom AI_, _AI ISSP, Demo_)
-* **Die Sprache des Frameworks**, die die Standardsprache der Anforderungen und Kontrollen bestimmt
-
-Nach der Erstellung wird das Framework in der Bibliothek im Status **Entwurf** angelegt.
+Das Framework wird der Bibliothek als Entwurf hinzugefügt, und seine Seite öffnet sich. Die Sprache bleibt im Tab **Details** bearbeitbar.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-448.png" alt="Fenster zum Erstellen eines Frameworks mit Name, Sprache und Logo"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-1.png" alt="Fenster zum Erstellen eines Frameworks mit Logo, Name und Sprache"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+## Den Editor öffnen
 
-## Schritt 2: Ansicht und verfügbare Aktionen
+Ein neu erstelltes Framework ist leer, und seine Seite ist schreibgeschützt. Klicken Sie auf **Bearbeiten**: Der Editor öffnet sich und zeigt **Ihr Framework ist leer** mit den Schaltflächen **Kapitel erstellen** und **Anforderung erstellen**. Der Link **Zurück zur Detailansicht des Frameworks** führt Sie zur Seite zurück.
 
-Ein neu erstelltes Framework ist standardmäßig:
+Auf der Seite bleiben **Veröffentlichen** und das Menü **Aktionen** verfügbar: **Exportieren** (PDF, Word, Excel, JSON, HTML oder Markdown), **Duplizieren** und **In den Papierkorb verschieben**. **Wiederherstellen** holt ein Framework aus dem Papierkorb zurück, **Löschen** entfernt es endgültig.
 
-* **leer**
-* **schreibgeschützt**
-
-### Aktionen, die verfügbar sind, solange das Framework nicht geändert wurde
-
-* **Exportieren**: das Framework im Format JSON / Excel abrufen
-* **Duplizieren**: das Framework kopieren
-* **In den Papierkorb verschieben**: das Framework aus der Bibliothek entfernen (**Wiederherstellen** holt es zurück, **Löschen** entfernt es endgültig)
-
-**Solange sich das Framework nicht im Bearbeitungsmodus befindet, sind weder Ergänzungen noch Änderungen möglich.**
-
-***
-
-## Schritt 3: In den Bearbeitungsmodus wechseln
-
-{% columns %}
-{% column %}
-Um das Framework zu ergänzen (Kapitel, Anforderungen, Kontrollen usw.), gehen Sie wie folgt vor:
-
-1. Klicken Sie auf **Bearbeiten**
-2. Schalten Sie das Framework in den **Bearbeitungsmodus**
-
-Im Bearbeitungsmodus können Sie:
-
-* **Kapitel** erstellen
-* **Anforderungen** hinzufügen
-* das Framework schrittweise strukturieren
+<figure><img src="../../../../.gitbook/assets/compliance-custom-2.png" alt="Editor eines leeren Frameworks mit den Schaltflächen Kapitel erstellen und Anforderung erstellen"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-Der Bearbeitungsmodus ist nur für eine Entwurfsversion verfügbar. Die Anforderungen einer veröffentlichten Version sind gesperrt und die Schaltfläche **Bearbeiten** ist deaktiviert: Erstellen Sie eine Version des Frameworks, um sie weiterzuentwickeln (siehe [Framework-Versionen](versions.md)). Name, Logo und Beschreibung bleiben bearbeitbar.
+Der Editor ist nur für eine Entwurfsversion verfügbar. Die Anforderungen einer veröffentlichten Version sind gesperrt, und **Bearbeiten** ist deaktiviert: Erstellen Sie eine Version, um sie weiterzuentwickeln (siehe [Framework-Versionen](versions.md)). Der Name, das Logo und die Beschreibung bleiben bearbeitbar, ebenso die **Sprache des Frameworks**, die **URL der Website** und, je nach Tarif, die [Bewertungsmethode](scoring.md).
 {% endhint %}
 
+## Mit Kapiteln strukturieren
 
-{% endcolumn %}
-
-{% column %}
-
-
-<figure><img src="../../../../.gitbook/assets/image-449.png" alt="Seite eines neu erstellten Frameworks, leer und schreibgeschützt"><figcaption></figcaption></figure>
-
-
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Anforderungen erstellen und strukturieren
-
-Sobald das Framework erstellt und in den **Bearbeitungsmodus** geschaltet ist, können Sie beginnen, es in **Kapitel** und **Anforderungen** zu gliedern.\
-In diesem Schritt übertragen Sie ein regulatorisches, normatives oder internes Regelwerk in Elemente, die in Dastra verwendbar sind.
-
-***
-
-### Mit Kapiteln gliedern
+Dastra akzeptiert Stammkapitel und Unterkapitel, auf höchstens zwei Ebenen.
 
 {% columns %}
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-450.png" alt="Fenster zum Erstellen eines Kapitels"><figcaption></figcaption></figure>
+Klicken Sie auf **Kapitel erstellen** und füllen Sie aus:
+
+* **Referenz**: Pflichtfeld, höchstens 50 Zeichen. Sie muss im Framework eindeutig sein, und Dastra prüft ihre Verfügbarkeit während der Eingabe;
+* **Name**: Pflichtfeld, höchstens 200 Zeichen.
+
+Verwenden Sie Kapitel, um nach großen Themen zu gruppieren, zum Beispiel Governance, Sicherheit, Betrieb oder Nutzungen.
 {% endcolumn %}
 
 {% column %}
-Kapitel ermöglichen es, das Framework übersichtlich und stimmig zu organisieren.
+<figure><img src="../../../../.gitbook/assets/compliance-custom-3.png" alt="Fenster zum Erstellen eines Kapitels"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-#### Regeln der Gliederung
+## Eine Anforderung erstellen
 
-Dastra erlaubt:
-
-* **Kapitel der obersten Ebene**
-* **Unterkapitel**
-
-Die Tiefe ist bewusst auf **maximal zwei Ebenen** begrenzt, um:
-
-* die Lesbarkeit des Frameworks zu gewährleisten
-* zu komplexe Strukturen zu vermeiden
-* die Verwendung der Anforderungen in Compliance-Projekten zu erleichtern
-
-#### Auszufüllende Felder
-
-Beim Erstellen eines Kapitels:
-
-* **Referenz**: interne Kennung des Kapitels
-* **Name**: fachlicher Titel des Kapitels
-
-&#x20;
-
-{% hint style="info" %}
-_Bewährte Vorgehensweise_: Gliedern Sie die Kapitel nach großen Themen\
-(z. B. Governance, Sicherheit, Betrieb, Nutzungen usw.).
-{% endhint %}
-
-***
-
-### Eine Anforderung erstellen
+Eine Anforderung gibt an, was die Organisation einhalten muss. Sie verbindet das Framework mit Kontrollen.
 
 {% columns %}
 {% column %}
-Anforderungen drücken die **Compliance-Erwartungen** aus, die die Organisation erfüllen muss.\
-Sie bilden die direkte Verbindung zwischen dem Framework und den operativen Kontrollen.
+Klicken Sie auf **Anforderung erstellen** und füllen Sie aus:
+
+* **Referenz**: Pflichtfeld, höchstens 50 Zeichen;
+* **Name**: Pflichtfeld, höchstens 200 Zeichen;
+* **Beschreibung**: optional, höchstens 4.000 Zeichen.
+
+Dastra kann eine Referenz vorschlagen, die zum Namen der Anforderung, ihrem übergeordneten Kapitel und dem Kontext des Frameworks passt. Sie können sie ändern.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-451.png" alt="Fenster zum Erstellen einer Anforderung"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-4.png" alt="Fenster zum Erstellen einer Anforderung mit der vorgeschlagenen Referenz"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-#### Verfügbare Felder
+### Eine Anforderung als Schlüsselmaßnahme kennzeichnen
 
-* **Referenz (Pflichtfeld)**\
-  Eindeutige Kennung der Anforderung innerhalb des Frameworks
-* **Name (Pflichtfeld)**\
-  Knappe Formulierung der Anforderung
-* **Beschreibung (optional)**\
-  Details zu Inhalt, Geltungsbereich und Zielen der Anforderung
-
-***
-
-### KI-Unterstützung für die Referenz der Anforderung
+Der Schalter **Schlüsselmaßnahme** erscheint nicht im Erstellungsfenster.
 
 {% columns %}
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-452.png" alt="Fenster zum Erstellen einer Anforderung mit der von der KI vorgeschlagenen Referenz"><figcaption></figcaption></figure>
+1. Klicken Sie im Editor auf die Anforderung, um ihre Karte anzuzeigen.
+2. Klicken Sie auf der Karte auf **Bearbeiten**.
+3. Schalten Sie **Schlüsselmaßnahme** ein: Eine nicht konforme Schlüsselmaßnahme ist eine schwerwiegende Nichtkonformität.
+4. Klicken Sie auf **Speichern**.
+
+Im Baum erscheint dann ein Badge **Schlüssel** an der Anforderung. Nur Anforderungen können Schlüsselmaßnahmen sein, keine Kapitel. Die Wirkung in Audits ist unter [Bewertungsmethode](scoring.md) beschrieben.
 {% endcolumn %}
 
 {% column %}
-Beim Erstellen einer Anforderung bietet Dastra eine **KI-Unterstützung** an, die automatisch eine Referenz erzeugt, die stimmig ist mit:
-
-* dem Namen der Anforderung
-* dem übergeordneten Kapitel
-* dem Kontext des Frameworks
-
-
+<figure><img src="../../../../.gitbook/assets/compliance-custom-5.png" alt="Karte einer Anforderung im Bearbeitungsmodus mit dem Schalter Schlüsselmaßnahme"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Diese Funktion ermöglicht es,
+## Kapitel und Anforderungen organisieren
 
-* die Namenskonventionen zu vereinheitlichen
-* Inkonsistenzen oder Duplikate zu vermeiden
-* beim Erstellen benutzerdefinierter Frameworks Zeit zu sparen
+Das Menü jedes Elements im Baum bietet:
 
-Sie können die vorgeschlagene Referenz weiterhin frei ändern.
+* **Umbenennen**, bei einem Kapitel;
+* **Verschieben zu**, um ein anderes Kapitel oder die **Wurzel des Frameworks** zu wählen;
+* **Löschen**.
 
-***
+Sie können Elemente auch per Drag-and-drop neu anordnen. Jede Anforderung zeigt die Anzahl der verknüpften Kontrollen, Tests und Risiken, was ihren Abdeckungsgrad angibt.
 
-### Anforderungen organisieren und verwalten
+<figure><img src="../../../../.gitbook/assets/compliance-custom-6.png" alt="Menü zum Verschieben einer Anforderung im Framework-Baum" width="730"><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image-476.png" alt="Menü zum Verschieben einer Anforderung in der Baumstruktur des Frameworks"><figcaption></figcaption></figure>
+## Kontrollen mit einer Anforderung verknüpfen
 
-Nach dem Erstellen können Anforderungen:
+Kontrollen sind die konkreten Maßnahmen, die die Einhaltung einer Anforderung belegen. Öffnen Sie die Anforderung: Die Schaltfläche **Kontrollen verknüpfen** öffnet ein Fenster mit zwei Optionen. Ihr Menü bietet außerdem **Eine Kontrolle erstellen**, um eine neue anzulegen.
 
-* in ein anderes Kapitel verschoben werden
-* gelöscht werden
-* schrittweise ergänzt werden
+<figure><img src="../../../../.gitbook/assets/compliance-custom-7.png" alt="Auswahl zwischen dem Verknüpfen bestehender Kontrollen und dem Erstellen oder Verknüpfen mit KI"><figcaption></figcaption></figure>
 
-Jede Anforderung zeigt außerdem Kennzahlen im Überblick (Verknüpfungen mit Kontrollen, Risiken, Tests), die den Grad ihrer Abdeckung leichter erkennen lassen.
-
-***
-
-### Kontrollen einer Anforderung zuordnen
+### Bestehende Kontrollen verknüpfen
 
 {% columns %}
 {% column %}
-Kontrollen sind die **operativen** Elemente, mit denen sich die Einhaltung einer oder mehrerer Anforderungen nachweisen lässt.
-
-Um einer Anforderung Kontrollen zuzuordnen, gibt es zwei Vorgehensweisen.
+Wählen Sie **Kontrollen verknüpfen**, wählen Sie eine oder mehrere Kontrollen aus, die bereits in der Bibliothek vorhanden sind, und ordnen Sie sie der Anforderung zu. Eine einzelne Kontrolle kann mehrere Anforderungen beantworten: Sie wird dann zwischen ihnen geteilt.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-453.png" alt="Auswahl zwischen dem Zuordnen bestehender Kontrollen und dem Erstellen von Kontrollen mit der KI"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-custom-8.png" alt="Liste der bestehenden Kontrollen, die mit einer Anforderung verknüpft werden können"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
-
-#### Option 1: Bestehende Kontrollen zuordnen
+### Mit KI erstellen oder verknüpfen
 
 {% columns %}
 {% column %}
-
-
-Sie können eine oder mehrere Kontrollen auswählen, die bereits in der Bibliothek vorhanden sind, und sie der Anforderung zuordnen.
-
-
+<figure><img src="../../../../.gitbook/assets/compliance-custom-9.png" alt="Fenster Erstellen oder verknüpfen Sie mit KI mit den bestehenden Kontrollen und den vorgeschlagenen neuen Kontrollen"><figcaption></figcaption></figure>
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../../.gitbook/assets/image-454.png" alt="Liste der bestehenden Kontrollen, die einer Anforderung zugeordnet werden können"><figcaption></figcaption></figure>
+Wählen Sie **Erstellen oder verknüpfen Sie mit KI**. Anhand des Inhalts der Anforderung, des Kontexts des Frameworks und der Kontrollen der Bibliothek erkennt der Assistent die passenden bestehenden Kontrollen und schlägt vor, die fehlenden zu erstellen. Eine so erstellte Kontrolle übernimmt ihre Beschreibung, ihre Verknüpfung mit der Anforderung und die zugehörigen Tests. Die Option setzt das KI-Abonnement für das Modul Compliance und Schreibzugriff auf die Bibliothek voraus, und jeder Aufruf verbraucht 1 KI-Guthaben.
 {% endcolumn %}
 {% endcolumns %}
-
-Eine einzelne Kontrolle kann **mehreren Anforderungen** zugeordnet werden, was fördert:
-
-* die gemeinsame Nutzung
-* die Kohärenz des Frameworks
-* eine bessere Nachvollziehbarkeit
-
-***
-
-#### Option 2: Kontrollen mit KI erstellen oder zuordnen
-
-{% columns %}
-{% column %}
-<figure><img src="../../../../.gitbook/assets/image-455.png" alt="Kontrollen für eine Anforderung mit der KI erstellen oder zuordnen"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-Dastra bietet eine KI-Unterstützung, die es ermöglicht,
-
-* automatisch **relevante bestehende Kontrollen** zu identifizieren
-* bei Bedarf die **Erstellung neuer Kontrollen** vorzuschlagen
-
-Die KI stützt sich auf:
-
-* den Inhalt der Anforderung
-* den Kontext des Frameworks
-* die bereits in der Bibliothek vorhandenen Kontrollen
-{% endcolumn %}
-{% endcolumns %}
-
-Mit der KI erstellte Kontrollen können automatisch enthalten:
-
-* ihre Beschreibung
-* ihre Zuordnung zur Anforderung
-* die zugehörigen Tests
-
-***
-
-### Vorteile dieses Ansatzes
-
-Dieser Ansatz ermöglicht:
-
-* eine **schrittweise Strukturierung** des Frameworks
-* **gewollte Überschneidungen** zwischen Anforderungen
-* die Erstellung übergreifender Kontrollen, die mehrere Anforderungen abdecken
-* eine solide Grundlage für das Risikomanagement und die Compliance-Projekte

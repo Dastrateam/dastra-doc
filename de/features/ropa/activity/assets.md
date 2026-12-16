@@ -25,9 +25,13 @@ Hinweis: Assets sind nicht zwangsläufig mit Auftragsverarbeitern verknüpft. Es
 
 Die verknüpften Assets werden in einer Tabelle aufgelistet. Für jedes Asset können Sie:
 
-* auf **Beschreibung hinzufügen** klicken, um die Rolle dieses Assets in dieser Verarbeitungstätigkeit zu beschreiben;
+* auf das Stiftsymbol (Tooltip **Beschreibung hinzufügen**) klicken, das angezeigt wird, solange das Asset keine Beschreibung hat, um die Rolle dieses Assets in dieser Verarbeitungstätigkeit zu beschreiben;
 * auf **Synchronisierung von Daten** klicken, um die Daten des Assets in die Verarbeitungstätigkeit zu übernehmen (siehe unten);
-* im Menü **...** das Asset **Bearbeiten** oder aus der Verarbeitungstätigkeit **Löschen**.
+* im Menü **...** das Asset **Bearbeiten**, **Beschreibung hinzufügen** oder **Beschreibung bearbeiten** oder es aus der Verarbeitungstätigkeit **Löschen**.
+
+Die Beschreibung jedes Assets erscheint unter seinem Namen, auf höchstens zwei Zeilen. Um sie zu ändern, klicken Sie darauf oder verwenden Sie das Menü **...**.
+
+<figure><img src="../../../.gitbook/assets/ropa-assets-1.png" alt="Asset-Tabelle einer Verarbeitungstätigkeit mit der Beschreibung jedes Assets unter seinem Namen" width="1064"><figcaption><p>Die Beschreibung des Assets in dieser Verarbeitungstätigkeit, unter dem Namen des Assets</p></figcaption></figure>
 
 ## Die Daten des Assets mit der Verarbeitungstätigkeit synchronisieren
 
@@ -43,4 +47,4 @@ Ein Asset kann bereits in Ihrer Datenkartierung dokumentiert sein, mit seinem He
 
 Die ausgewählten Elemente werden in die entsprechenden Abschnitte der Verarbeitungstätigkeit übernommen: Der Herausgeber wird im Abschnitt **Empfänger** zu einem Empfänger der Kategorie **Auftragsverarbeiter**, die Datensätze kommen in den Abschnitt **Daten**, die Kategorien betroffener Personen in den Abschnitt **Betroffene Person** und die Sicherheitsmaßnahmen in den Abschnitt **Maßnahmen**. Ist für das Asset oder seinen Herausgeber ein Land angegeben, wird dem Empfänger außerdem eine Übermittlung in dieses Land hinzugefügt: Prüfen Sie sie im Abschnitt **Empfänger**.
 
-Die Zeile des Assets zeigt, ob seine Daten **Synchronisiert** oder **Nicht synchronisiert** sind, oder den Zeitpunkt der letzten Synchronisierung, wenn sich das Asset seither geändert hat.
+Ein Symbol in der Schaltfläche **Synchronisierung von Daten** zeigt in einem Tooltip, ob die Daten des Assets **Synchronisiert** oder **Nicht synchronisiert** sind, oder den Zeitpunkt der letzten Synchronisierung, wenn sich das Asset seither geändert hat.

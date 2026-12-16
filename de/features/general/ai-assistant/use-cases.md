@@ -39,10 +39,10 @@ Erstellen Sie aus einer kurzen Beschreibung schnell eine Verarbeitungstätigkeit
 {% columns %}
 {% column %}
 1. Öffnen Sie die Bearbeitungsseite einer Verarbeitungstätigkeit
-2. Klicken Sie im Abschnitt **11. Dokumentation** auf **Informationsblatt erstellen**
-3. Wählen Sie das gewünschte Format (Sie können die Anweisungen anpassen, indem Sie **Personalisiert** auswählen) und die **Sprache der Anleitung**; standardmäßig wird die Sprache der Oberfläche angeboten
-4. Klicken Sie auf **Generieren**: In der Vorschau können Sie den Text jedes Tabs kopieren oder auf **Exportieren** klicken, um eine PDF-, Word-, HTML- oder Markdown-Datei zu erhalten
-5. Im Fenster **Die Informationsnotiz exportieren** fügt die standardmäßig aktivierte Option **Add this file to the attachments of this data processing** die exportierte Datei den Anhängen der Verarbeitungstätigkeit hinzu; jeder Export erzeugt einen neuen Anhang
+2. Klicken Sie im Abschnitt **11. Dokumentation** auf **Informationshinweis mit KI verfassen**
+3. Wählen Sie die **Länge**, das **Sprachniveau**, die **Zielgruppe** und die **Sprache der Anleitung**; standardmäßig wird die Sprache der Oberfläche angeboten. Ergänzen Sie bei Bedarf **Weitere Angaben (optional)**. Die Optionen sind unter [Einen Informationshinweis mit KI verfassen](../../ropa/activity/documents.md#einen-informationshinweis-mit-ki-verfassen) beschrieben
+4. Klicken Sie auf **Generieren** und kopieren Sie dann den Text eines Tabs (**Html**, **Reiner Text**, **Markdown**) oder klicken Sie auf **Exportieren**, um eine PDF-, Word-, HTML- oder Markdown-Datei zu erhalten
+5. Im Fenster **Die Informationsnotiz exportieren** fügt die standardmäßig aktivierte Option **Diese Datei zu den Anhängen dieser Verarbeitung hinzufügen** die exportierte Datei den Anhängen der Verarbeitungstätigkeit hinzu; jeder Export erzeugt einen neuen Anhang
 {% endcolumn %}
 
 {% column %}

@@ -32,6 +32,7 @@ Erfassen Sie jeden Stakeholder einmal in dieser Referenzliste. Assets, Verarbeit
 | | **Inhaber des Stakeholders** | Der Nutzer, der für den Stakeholder zuständig ist. |
 | | **Beschreibung**, **URL der Website** | Eine freie Beschreibung und die Adresse der Website. |
 | | **Unternehmensidentifikationsnummer** | Nur bei Unternehmen. Ist die SIRET-Integration aktiviert, können Sie die SIRET-Datenbank durchsuchen, und die Adresse wird für Sie ausgefüllt. |
+| | **URL der Datenschutzinformation** | Neu in 3.0.1: die Webadresse der Datenschutzinformation des Stakeholders, höchstens 255 Zeichen. Das Feld ist auch im Import und im Export enthalten, und die gleichnamige Spalte steht unter **Spalten anpassen** zur Verfügung. Das Portal stellt sie im Tab [Auftragsverarbeiter](../../trust-center/configuration/subprocessors.md) eines Trust Centers als Link dar. |
 | | **Adresse** | **Land**, **Adresse**, **Stadt**, **Postleitzahl** und **Region**. |
 | | **Kontaktdaten** | **Name des Ansprechpartners**, **Position des Ansprechpartners**, **E-Mail-Adresse des Ansprechpartners** und **Telefonnummer des Ansprechpartners**. |
 | **Unterauftragsverarbeiter** | | Die Unterauftragsverarbeiter des Stakeholders, oft im DPA genannt. Wählen Sie sie in der Liste aus oder erstellen Sie sie, und geben Sie dann für jeden das **Land, in dem sich die Daten befinden**, und eine Beschreibung ein. So kartieren Sie die gesamte Unterauftragskette. |
@@ -64,6 +65,7 @@ Bei einer Auswahl stehen unter den Sammelaktionen **Verknüpfung mit Verarbeitun
 
 * In einer Verarbeitungstätigkeit kann ein Stakeholder Verantwortlicher, gemeinsam Verantwortlicher, Auftragsverarbeiter oder ein anderer Empfänger sein. Siehe [Stakeholder](../../ropa/activity/stakeholders.md) und [Empfänger](../../ropa/activity/recipients/README.md) der Tätigkeit.
 * Als **Herausgeber** eines Assets. Siehe [Assets](assets.md).
+* Als Auftragsverarbeiter, der in einem Trust Center angezeigt wird. Siehe [Auftragsverarbeiter](../../trust-center/configuration/subprocessors.md).
 * In Verträgen, Datenschutzverletzungen, Risiken und Fragebögen.
 
 {% hint style="warning" %}

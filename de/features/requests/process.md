@@ -99,7 +99,7 @@ Der Abschnitt **Ausführung der Anfrage** fasst alle Aktionen zusammen, die mit 
 ### Anhänge
 
 Sie können Nachweisdateien oder Exporte mit den Daten des Antragstellers hochladen.\
-Diese Dateien können anschließend bei der Antwort beigefügt werden. Jede Datei hat Schaltflächen zum Ansehen, Schwärzen (je nach Abonnement), Herunterladen oder Löschen, und **Alles herunterladen (.zip)** lädt alle Dateien auf einmal herunter. Dateien dürfen bis zu 100 MB groß sein.
+Diese Dateien können anschließend bei der Antwort beigefügt werden. Jede Datei hat Schaltflächen zum Ansehen, Schwärzen (je nach Abonnement), Herunterladen oder Löschen, und **Alles herunterladen (.zip)** lädt alle Dateien auf einmal herunter. Dateien dürfen bis zu 100 MB groß sein. Wenn Sie eine größere PDF-Datei ablegen, bietet Dastra an, sie in mehrere PDF-Dateien aufzuteilen: Jeder Teil wird als eigene Datei hochgeladen, benannt `<Name>_part1.pdf`, `<Name>_part2.pdf` usw., und eine digitale Signatur der ursprünglichen PDF-Datei ist nicht mehr gültig. Eine geschützte PDF-Datei oder eine mit einer einzelnen Seite über dem Limit kann nicht aufgeteilt werden.
 
 <figure><img src="../../.gitbook/assets/requests-process-3.png" alt="Der Reiter Anhänge einer Anfrage mit dem Bereich zum Ablegen von Dateien"><figcaption><p>Dateien zur Anfrage hinzufügen</p></figcaption></figure>
 

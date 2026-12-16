@@ -48,14 +48,20 @@ Die ersten Zeilen der Stakeholder-Tabelle werden von der Entität der Organisati
 
 Um sie zu ändern, bearbeiten Sie die Entität in der Verwaltung der Organisationseinheiten.
 
+Die Umschlag-Schaltflächen unter der Liste der Nutzer und unter der Liste der Stakeholder öffnen das Fenster **E-Mail senden**, um diese Personen anzuschreiben. Der Umschlag der Stakeholder umfasst auch die geerbten Zeilen: den Datenschutzbeauftragten, den Vertreter und die Entität (über ihre verantwortliche Person). Siehe [E-Mails an Verantwortliche senden](../processor.md#e-mails-an-verantwortliche-senden), das das Fenster beschreibt.
+
 ## Einen bestimmten Stakeholder hinzufügen
 
 1. Klicken Sie im Abschnitt **Interessengruppen** auf **Spezifische Interessengruppe hinzufügen**.
-2. Durchsuchen Sie unter **Einen Stakeholder auswählen** das Stakeholder-Verzeichnis oder klicken Sie auf **Stakeholder erstellen**, um einen neuen hinzuzufügen.
-3. Wählen Sie unter **Bitte wählen Sie einen Titel** die Rolle dieses Stakeholders: **Gemeinsam verantwortlich**, **Vertreter des Verantwortlichen für die Verarbeitung**, **Verantwortlich für die Umsetzung der Verarbeitung**, **Verantwortlicher für die operative Verarbeitung** oder **Sonstiges**. Wenn Sie **Sonstiges** wählen, geben Sie die Rolle unter **Stellenbezeichnung** ein.
-4. Klicken Sie auf **Hinzufügen**.
+2. Durchsuchen Sie unter **Einen Stakeholder auswählen** das Stakeholder-Verzeichnis nach einem oder mehreren Stakeholdern oder klicken Sie auf **Stakeholder erstellen**, um einen neuen hinzuzufügen.
+3. Wählen Sie unter **Bitte wählen Sie einen Titel** die Rolle dieser Stakeholder: **Gemeinsam verantwortlich**, **Vertreter des Verantwortlichen für die Verarbeitung**, **Verantwortlich für die Umsetzung der Verarbeitung**, **Verantwortlicher für die operative Verarbeitung** oder **Sonstiges**. Wenn Sie **Sonstiges** wählen, geben Sie die Rolle unter **Stellenbezeichnung** ein.
+4. Klicken Sie auf **Hinzufügen**. Haben Sie mehrere Stakeholder ausgewählt, zeigt die Schaltfläche ihre Anzahl: **Hinzufügen (n)**.
+
+Jeder ausgewählte Stakeholder wird der Verarbeitungstätigkeit hinzugefügt, alle mit derselben Kategorie. Sie können zum Beispiel mehrere Einträge **Gemeinsam verantwortlich** auf einmal hinzufügen. Ein Stakeholder, der der Verarbeitungstätigkeit bereits mit derselben Kategorie zugeordnet ist, wird nicht ein zweites Mal hinzugefügt. Bei **Sonstiges** muss auch die Stellenbezeichnung identisch sein.
 
 <figure><img src="../../../.gitbook/assets/ropa-stakeholders-1.png" alt="Geöffnete Auswahlliste für die Kategorie im Fenster zum Hinzufügen eines bestimmten Stakeholders"><figcaption><p>Verfügbare Kategorien für einen bestimmten Stakeholder</p></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/ropa-stakeholders-3.png" alt="Fenster zum Hinzufügen eines bestimmten Stakeholders mit zwei ausgewählten Stakeholdern und der Schaltfläche Hinzufügen (2)" width="1000"><figcaption><p>Mehrere Stakeholder gleichzeitig mit derselben Kategorie hinzufügen</p></figcaption></figure>
 
 ## Einen gemeinsam Verantwortlichen hinzufügen
 

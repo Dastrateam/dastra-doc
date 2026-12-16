@@ -123,7 +123,7 @@ Bei einem benutzerdefinierten KI-Anbieter gelten die in dieser Dokumentation bes
 
 Die Anwendung hat keinen Schalter, um den KI-Assistenten zu deaktivieren: Seine Verfügbarkeit hängt vom Tarif Ihrer Organisation ab. Die KI-Funktionen werden Modul für Modul freigeschaltet (Verarbeitungstätigkeiten und Referenzdaten, Compliance, Risiken, Datenschutzvorfälle, Fragebögen, Verträge, Betroffenenanfragen, Analysen). In einem Modul, das Ihr Tarif nicht enthält, sind die KI-Schaltflächen ausgegraut. Um diesen Umfang zu ändern, wenden Sie sich an unser Team. Um Dastra AI einzelnen Nutzern vorzuenthalten, entfernen Sie die Berechtigung **AI Assistant** aus deren Rolle.
 
-Eine Einstellung liegt in der Hand der Administratoren: die **Automatische KI-Analyse von Beweismitteln**, standardmäßig aktiviert, die Sie pro Mandant unter **Mandanteneinstellungen** > **Compliance** ausschalten.
+Eine Einstellung liegt in der Hand der Administratoren: die **Automatische KI-Analyse von Nachweisen**, die vom KI-Abonnement für das Modul Compliance abhängt. In Mandanten, die seit Version 2.0.3 erstellt wurden, ist sie standardmäßig aktiviert; in einem älteren Mandanten bleibt sie deaktiviert, bis ein Administrator sie einschaltet. Sie legen sie pro Mandant unter **Mandanteneinstellungen** > **Compliance** fest.
 
 </details>
 

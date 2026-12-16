@@ -19,6 +19,7 @@ Sie wählen die anzuzeigenden Funktionen aus der folgenden Liste:
 * [Verarbeitungsverzeichnis](configuration/ropa.md) (optional, erfordert die Funktion [Verarbeitungsverzeichnis](../ropa/README.md))
 * [KI-Systeme](configuration/ai-systems.md) (optional, erfordert das Modul KI-Systeme in Ihrem Abonnement)
 * [Das Compliance-Projekt anzeigen](configuration/README.md#das-compliance-projekt-anzeigen) (optional, erfordert die Funktion [Compliance](../compliance/README.md))
+* [Auftragsverarbeiter](configuration/subprocessors.md) (optional)
 
 Die Startseite ist optional. Auf dieser Seite werden die Schnellzugriff-Links, die Willkommensnachricht und der Bereich Kontakte angezeigt: Ohne Startseite erscheinen sie nicht im Portal.
 

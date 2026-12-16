@@ -1,100 +1,56 @@
 ---
 description: >-
-  Scopes ermöglichen es, den organisatorischen Anwendungsbereich von
-  Compliance-Projekten festzulegen.
+  Ein Scope fasst Organisationseinheiten zusammen, um den Anwendungsbereich
+  eines Compliance-Projekts festzulegen. Erstellen und verwenden Sie ihn
+  wieder.
 ---
 
 # Scopes
 
-Mit ihnen werden **Organisationseinheiten** gruppiert, um einen Compliance-Ansatz auf die gesamte Organisation oder auf Teile davon anzuwenden.
+Ein Scope fasst Organisationseinheiten zusammen, um anzugeben, für welchen Teil der Organisation ein Compliance-Projekt gilt. Er legt fest, wo die Compliance gilt, nicht was gilt: Er ändert die Frameworks nicht.
 
-Ein Scope beantwortet eine einfache Frage:
+Ein Scope wird aus den Organisationseinheiten des Mandanten gebildet. Er kann das gesamte Unternehmen darstellen (zum Beispiel _Global_), einen Geschäftsbereich oder eine Abteilung (_IT_, _HR_), einen Standort, eine Tochtergesellschaft oder eine Tätigkeit. Organisationseinheiten können einzeln oder gruppenweise ausgewählt werden, unter Berücksichtigung ihrer Hierarchie.
 
-> _Für welche organisatorischen Einheiten gilt dieses Compliance-Projekt?_
+## Wo der Scope verwendet wird
 
-***
+* Jedes Compliance-Projekt hat einen Scope, der Pflicht ist. Sie wählen ihn beim Erstellen des Projekts aus, wo die Auswahl auch **Einen Scope erstellen** anbietet, und können ihn danach in den Projekteinstellungen ändern.
+* Das Compliance-Dashboard lässt sich nach **Scopes** filtern und zeigt das Widget **Anforderungen nach Scope** (siehe [Compliance](README.md#statistiken)).
+* Audits zeigen den Scope des Projekts an.
 
-## Rolle der Scopes in Dastra
+Ein einzelner Scope kann mehrere Projekte bedienen: So wenden Sie dasselbe Framework auf mehrere Teile der Organisation an und vergleichen deren Ergebnisse.
 
-In Dastra werden Scopes ausschließlich in **Compliance-Projekten** verwendet.\
-Sie ermöglichen es:
+## Liste der Scopes
 
-* die betroffenen Einheiten genau zu bestimmen,
-* die Anforderungen, Kontrollen und Tests an die richtige Ebene anzupassen,
-* die Compliance an der organisatorischen Realität auszurichten.
-
-Ein Scope ändert die Frameworks nicht:\
-Er legt fest, **wo** die Compliance gilt, nicht **was** gilt.
-
-***
-
-## Eine flexible organisatorische Gliederung
-
-Ein Scope wird aus den **Organisationseinheiten** gebildet, die im Mandanten vorhanden sind.
-
-Er kann Folgendes darstellen:
-
-* das gesamte Unternehmen (z. B. _Global_)
-* einen Geschäftsbereich oder eine Abteilung (z. B. _IT_, _HR_)
-* einen Standort, eine Tochtergesellschaft oder eine bestimmte Tätigkeit
-
-Organisationseinheiten können einzeln oder gruppenweise ausgewählt werden, unter Berücksichtigung ihrer Hierarchie.
-
-***
+**Compliance** > **Scopes** zeigt die Scopes des Mandanten in einer Tabelle, insbesondere mit ihrem Namen, ihren Organisationseinheiten, ihrem Ersteller und ihrem Erstellungsdatum. Klicken Sie auf eine Zeile, um den Scope zu öffnen. Das Zeilenmenü bietet **Bearbeiten** und **Löschen**.
 
 ## Einen Scope erstellen
 
-Beim Erstellen eines Scopes geben Sie an:
+{% columns %}
+{% column %}
+1. Klicken Sie unter **Compliance** > **Scopes** auf **Einen Scope erstellen**. Rechts öffnet sich ein Panel.
+2. Füllen Sie den **Namen** des Scopes aus (Pflichtfeld), zum Beispiel _Global_ oder _IT & Sicherheit_.
+3. Fügen Sie auf Wunsch eine **Beschreibung** hinzu.
+4. Wählen Sie die **Organisationseinheiten, die mit dem Scope verbunden sind**. Ein Scope muss mindestens eine Einheit enthalten. Die Auswahl bietet **Bitte wählen Sie alle Entitäten aus.** und **Löschen**.
+5. Speichern Sie.
 
-* **den Namen des Scopes** (z. B. _Global_, _IT & Sicherheit_)
-* eine **optionale Beschreibung**
-* die **Organisationseinheiten**, die zum Scope gehören (Pflichtangabe)
+Bei einem bereits verwendeten Scope listet das Panel außerdem die **Verwandte Projekte** auf: Klicken Sie auf ein Projekt, um es zu öffnen.
+{% endcolumn %}
 
-<figure><img src="../../.gitbook/assets/image-456.png" alt="Fenster zum Erstellen eines Scopes"><figcaption></figcaption></figure>
+{% column %}
+<figure><img src="../../.gitbook/assets/compliance-scopes-1.png" alt="Panel zum Erstellen eines Scopes mit Name, Beschreibung und Organisationseinheiten"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
-Ein Scope muss immer **mindestens eine Organisationseinheit** enthalten.
+Beispiel für einen Scope für das gesamte Unternehmen:
 
-***
-
-## Beispiel für einen Scope
-
-Beispiel:
-
-* **Name**: Global
-* **Beschreibung**: Das gesamte Unternehmen
-* **Organisationseinheiten**:
-  * Global
-  * HR
-  * IT
-  * Fabrik
-  * Sub / Service
-
-Dieser Scope kann anschließend in einem Compliance-Projekt ausgewählt werden, um anzugeben, dass das Projekt für die gesamte Organisation gilt.
-
-***
+| Feld | Wert |
+| --- | --- |
+| Name | Global |
+| Beschreibung | Das gesamte Unternehmen |
+| Organisationseinheiten | Global, HR, IT, Fabrik, Sub / Service |
 
 ## Bewährte Vorgehensweisen
 
-* Legen Sie einen **globalen Scope** für bereichsübergreifende Ansätze an
-* Legen Sie **enger gefasste Scopes** für gezielte Projekte an
-* Verwenden Sie Scopes projektübergreifend wieder, um die Konsistenz zu gewährleisten
-* Benennen Sie Scopes eindeutig und fachlich orientiert
-
-***
-
-## Verknüpfung mit Compliance-Projekten
-
-Scopes werden **beim Erstellen eines Compliance-Projekts** ausgewählt.
-
-Sie ermöglichen es:
-
-* dasselbe Framework auf mehrere Einheiten anzuwenden,
-* die Compliance nach Scope zu verfolgen,
-* die Ergebnisse verschiedener Teile der Organisation zu vergleichen.
-
-***
-
-## Zusammenfassung
-
-Scopes sind ein Werkzeug zur **organisatorischen Abgrenzung**.\
-Sie ermöglichen es, die Compliance an der tatsächlichen Struktur des Unternehmens auszurichten, ohne die Referenzdaten komplizierter zu machen.
+* Legen Sie einen globalen Scope für bereichsübergreifende Ansätze und enger gefasste Scopes für gezielte Projekte an.
+* Verwenden Sie Scopes projektübergreifend wieder, um die Ergebnisse vergleichbar zu halten.
+* Benennen Sie Scopes eindeutig, sodass die Fachbereiche sie wiedererkennen.

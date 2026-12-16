@@ -52,10 +52,10 @@ Das Projekt öffnet sich auf seiner Übersicht in der Phase **Scope**. Der Assis
 Verschieben Sie das Projekt in die Phase **Design** und folgen Sie der Checkliste.
 
 1. Fügen Sie das Framework ISO 27001 zum Projekt hinzu. Behalten Sie die vorausgewählte Version unter **Zu installierende Version** bei.
-2. Importieren Sie alle Kontrollen des Frameworks. Die Kontrollen sind standardmäßig als umgesetzt markiert, und ihre Tests werden mit dem Status **Beweis fehlt** angehängt.
+2. Importieren Sie alle Kontrollen des Frameworks. Die Kontrollen werden mit dem Status **Nicht umgesetzt** angelegt, und ihre Tests werden mit dem Status **Nachweis fehlt** angehängt.
 3. Fügen Sie die Risiken des Frameworks zum Projekt hinzu. Sie sind die Grundlage der anfänglichen Risikobewertung.
 
-Fügt Brightmoor später ein weiteres Framework hinzu, etwa die DSGVO, erkennt Dastra die gemeinsamen Kontrollen und importiert sie nur einmal (siehe [Projektgestaltung](../features/compliance/projects/design.md#4.-kontrollen-zwischen-frameworks-gemeinsam-nutzen)).
+Fügt Brightmoor später ein weiteres Framework hinzu, etwa die DSGVO, erkennt Dastra die gemeinsamen Kontrollen und importiert sie nur einmal (siehe [Projektgestaltung](../features/compliance/projects/design.md#kontrollen-zwischen-frameworks-gemeinsam-nutzen)).
 
 <figure><img src="../.gitbook/assets/examples-iso-1.png" alt="Übersicht des Projekts ISO 27001 certification mit der Framework-Karte und der Checkliste des Assistenten"><figcaption><p>Das Projekt in der Phase Design</p></figcaption></figure>
 
