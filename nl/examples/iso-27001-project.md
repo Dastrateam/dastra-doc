@@ -52,10 +52,10 @@ Het project opent op het overzicht ervan, in de fase **Perimeter**. De assistent
 Verplaats het project naar **Design** en volg de checklist.
 
 1. Voeg het kader ISO 27001 aan het project toe. Behoud de versie die vooraf is geselecteerd bij **Te installeren versie**.
-2. Importeer alle controles van het kader. De controles zijn standaard gemarkeerd als geïmplementeerd en hun tests worden gekoppeld met de status **Ontbrekend bewijs**.
+2. Importeer alle controles van het kader. De controles worden aangemaakt met de status **Niet geïmplementeerd** en hun tests worden gekoppeld met de status **Ontbrekend bewijs**.
 3. Voeg de risico's van het kader aan het project toe. Ze vormen de basis van de initiële risicobeoordeling.
 
-Voegt Brightmoor later een ander kader toe, zoals de AVG, dan detecteert Dastra de gemeenschappelijke controles en importeert ze slechts één keer (zie [Projectontwerp](../features/compliance/projects/design.md#4.-controles-delen-tussen-kaders)).
+Voegt Brightmoor later een ander kader toe, zoals de AVG, dan detecteert Dastra de gemeenschappelijke controles en importeert ze slechts één keer (zie [Projectontwerp](../features/compliance/projects/design.md#controles-delen-tussen-kaders)).
 
 <figure><img src="../.gitbook/assets/examples-iso-1.png" alt="Overzicht van het project ISO 27001 certification met de kaderkaart en de checklist van de assistent"><figcaption><p>Het project in de fase Design</p></figcaption></figure>
 

@@ -35,6 +35,7 @@ Vink bij **Kies de functies die in het vertrouwenscentrum moeten worden weergege
 * **organigram**: zie [Organigram](org-chart.md).
 * **Contacten**: zie [Contacten](contacts.md).
 * **Conformiteitsproject weergeven**: zie [Het conformiteitsproject weergeven](README.md#het-conformiteitsproject-weergeven).
+* **Verwerkers**: zie [Subverwerkers](subprocessors.md).
 
 Functies waarvoor een configuratie nodig is, ontgrendelen een sectie op de bewerkingspagina. Voor de andere volstaat het selectievakje.
 

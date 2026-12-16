@@ -31,6 +31,7 @@ Open **Data inventory** > **Repository's** > **Actoren**. U kunt:
 | | **Eigenaar van de Actor** | De gebruiker die verantwoordelijk is voor de stakeholder. |
 | | **Beschrijving/biografie**, **Website url** | Een vrije beschrijving en het adres van de website. |
 | | **Bedrijfsregistratienummer** | Alleen voor een bedrijf. Is de SIRET-integratie ingeschakeld, dan kunt u in de SIRET-database zoeken en wordt het adres voor u ingevuld. |
+| | **URL van het privacybeleid** | Nieuw in 3.0.1: het webadres van het privacybeleid van de stakeholder, maximaal 255 tekens. Het veld staat ook in de import en de export, en de kolom met dezelfde naam is beschikbaar in **Kolommen aanpassen**. Het portaal toont het als een link in het tabblad [verwerkers](../../trust-center/configuration/subprocessors.md) van een Trust Center. |
 | | **Postadres** | **Land**, **Postadres**, **Stad**, **Postcode** en **Regio**. |
 | | **Contactgegevens** | **Naam van de contactpersoon**, **Functie van de contactpersoon**, **E-mailadres van de contactpersoon** en **Telefoonnummer van de contactpersoon**. |
 | **Sub-verwerkers** | | De sub-verwerkers van de stakeholder, vaak genoemd in de verwerkersovereenkomst. Selecteer ze in de lijst of maak ze aan en voer daarna bij elk het **Land waar de gegevens zich bevinden** en een beschrijving in. Zo brengt u de hele keten van onderaanneming in kaart. |
@@ -63,6 +64,7 @@ Bij een selectie omvatten de bulkacties **Koppelen aan een verwerking**, **Vrage
 
 * In een verwerkingsactiviteit kan een stakeholder een verwerkingsverantwoordelijke, een gezamenlijke verwerkingsverantwoordelijke, een verwerker of een andere ontvanger zijn. Zie [Stakeholders](../../ropa/activity/stakeholders.md) en [Ontvangers](../../ropa/activity/recipients/README.md) van de activiteit.
 * Als **Uitgever** van een actief. Zie [Activa](assets.md).
+* Als verwerker die in een Trust Center wordt getoond. Zie [Verwerkers](../../trust-center/configuration/subprocessors.md).
 * In contracten, datalekken, risico's en vragenlijsten.
 
 {% hint style="warning" %}

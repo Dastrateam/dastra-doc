@@ -1,154 +1,55 @@
 ---
 description: >-
-  De ontwerpfase is het vertrekpunt van uw conformiteitsproject.
+  Voeg de kaders van een conformiteitsproject toe en kies de controles, tests en
+  risico's die u importeert.
 ---
 
 # Projectontwerp
 
-In de fase **Design** bepaalt u de **organisatorische perimeter** van het project, selecteert u de **toepasselijke kaders** en initialiseert u automatisch de bijbehorende controles, tests en risico's.
+In de fase **Design** voegt u de kaders van het project toe en kiest u de controles, tests en risico's die u importeert. Voor een overzicht van de fasen, zie [Projecten](README.md).
 
-Deze stap legt de basis van het project en bepaalt de kwaliteit van de opvolging in de volgende fasen. Voor een overzicht van de fasen, zie [Projecten](README.md).
+De perimeter en de gebruikers van het project worden bepaald bij het aanmaken ervan: zie [Een project aanmaken](README.md#een-project-aanmaken).
 
-***
+<figure><img src="../../../.gitbook/assets/image-433.png" alt="De fasen van het conformiteitsproject, met de fase Design" width="500"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image-432.png" alt="De fasen van het conformiteitsproject, met de fase Perimeter in uitvoering"><figcaption></figcaption></figure>
+## Een kader toevoegen
 
-## 1. Het project aanmaken en de perimeter bepalen
+Een conformiteitsproject is gebaseerd op een of meer kaders: standaarden, of interne of eigen kaders. Als u een kader toevoegt, importeert u de vereisten ervan en, afhankelijk van uw keuzes, de controles, tests en risico's. U kunt meerdere kaders na elkaar aan hetzelfde project toevoegen.
 
-Bij het aanmaken van het project moet u een **organisatorische perimeter** selecteren.\
-De perimeter groepeert een of meer organisatorische eenheden en bepaalt **het toepassingsgebied van het conformiteitsproject**.
-
-{% columns %}
-{% column %}
-Zodra het project is aangemaakt, wordt de perimeter weergegeven in de projectkop en gebruikt tijdens de hele conformiteitscyclus.
-{% endcolumn %}
-
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-490.png" alt="Venster voor het aanmaken van een project met de titel en de perimeter"><figcaption></figcaption></figure>
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## 2. Gebruikers aan het project toewijzen
-
-{% columns %}
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-491.png" alt="Venster voor het aanmaken van een project met de toewijzing van gebruikers"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-In de ontwerpfase wijst u ook **de gebruikers aan die het project mogen beheren**.
-
-* U kunt aan elke gebruiker een rol toewijzen: **Goedkeurder** of **Op de hoogte**.
-* Deze gebruikers mogen de controles, tests en audits van het project aansturen.
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-<figure><img src="../../../.gitbook/assets/image-433.png" alt="De fasen van het conformiteitsproject, met de fase Design"><figcaption></figcaption></figure>
-
-## 3. Conformiteitskaders toevoegen
-
-Een conformiteitsproject steunt op een of meer **kaders** (normen, interne of aangepaste referentiekaders).
-
-Door een kader toe te voegen importeert u:
-
-* de **vereisten**,
-* de **controles**,
-* de **tests**,
-* en de bijbehorende **risico's**.
+1. Klik op het **Overzicht** van het project op **Een kader aan het project toevoegen**.
+2. Klik bij de stap **Selectie van het kader** op **Toevoegen** op de kaart van het kader. **Voorbeeld** toont de inhoud ervan.
+3. Kies bij de stap **Controles selecteren** voor **Importeer alle controles van het kader** of **Geen enkele controle importeren, ik wil het kader zelf implementeren** en klik op **Volgende**.
+4. Kies bij de stap **Risico's selecteren** voor **Importeer alle risico's van het kader** of **Importeer geen risico, ik wil het kader zelf implementeren** en klik op **Volgende**.
+5. Controleer bij de stap **Voorbeeld** de elementen die aan uw project worden toegevoegd: controles, tests, risico's en bedreigingen, elk met zijn status. Klik op **Valideren**.
 
 <figure><img src="../../../.gitbook/assets/image-434.png" alt="Selectie van een kader om aan het project toe te voegen"><figcaption></figcaption></figure>
 
-Alleen de gepubliceerde versies van een kader worden aangeboden. Als er meerdere gepubliceerde versies bestaan, kiest u de versie in de lijst **Te installeren versie** naast de naam van het kader. De huidige versie is vooraf geselecteerd.
+<figure><img src="../../../.gitbook/assets/compliance-design-1.png" alt="Stap Controles selecteren met de opties om de controles van het kader te importeren"><figcaption></figcaption></figure>
 
-Het project blijft gekoppeld aan de geïnstalleerde versie. Wanneer dat niet meer de huidige versie is, toont de kaderkaart in het projectoverzicht de badge **Beschikbare update**. U schakelt handmatig over naar een andere versie met de actie **De versie van het kader bijwerken**. Dat is niet mogelijk zolang er een audit loopt in het project (zie [Versies van een kader](../library/frameworks/versions.md)).
+Alleen gepubliceerde versies van een kader worden aangeboden. Bestaan er meerdere gepubliceerde versies, kies dan de versie in de lijst **Te installeren versie** die bij de stap **Controles selecteren** naast de naam van het kader staat; de huidige versie is vooraf geselecteerd.
 
-U kunt achtereenvolgens meerdere kaders aan hetzelfde project toevoegen.
+Het project blijft gekoppeld aan de geïnstalleerde versie. Wanneer dat niet meer de huidige versie is, toont de kaderkaart in het projectoverzicht het label **Beschikbare update**. Overstappen naar een andere versie gebeurt handmatig met de actie **De versie van het kader bijwerken**, die niet mogelijk is zolang er een audit loopt in het project (zie [Versies van een kader](../library/frameworks/versions.md)).
 
-***
+## Controles delen tussen kaders
 
-## 4. Controles delen tussen kaders
+Wanneer er meerdere kaders aan het project worden toegevoegd, detecteert Dastra de gemeenschappelijke controles. Een controle die al in het project staat, wordt niet een tweede keer geïmporteerd: door haar uit te voeren dekt u ook de vereisten van het nieuwe kader. Op de kaart van een kader bij de stap **Selectie van het kader** toont het percentage het aandeel van zijn controles dat al in het project staat.
 
-Wanneer u meerdere kaders aan het project toevoegt, detecteert Dastra automatisch de **gemeenschappelijke controles**.
+## Initialisatie van controles en tests
 
-* Een controle die door meerdere kaders wordt gedeeld, **wordt maar één keer geïmporteerd**.
-* De invoering ervan dekt tegelijk alle bijbehorende vereisten.
-* Zo vergroot u de conformiteitsdekking zonder acties te vermenigvuldigen.
+De geïmporteerde controles worden met de status **Niet geïmplementeerd** aan het project toegevoegd: u moet ze nog invoeren en daarna hun status op **Geïmplementeerd** zetten (zie [Status en uitsluiting van een controle](implement.md#status-en-uitsluiting-van-een-controle)). Hun tests worden aan de controles gekoppeld met het resultaat **Ontbrekend bewijs**: er is nog geen bewijs verzameld.
 
-<figure><img src="../../../.gitbook/assets/image-435.png" alt="Import van de controles die tussen meerdere kaders worden gedeeld"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image-438.png" alt="Projectoverzicht met de geïmporteerde kaders" width="551"><figcaption></figcaption></figure>
 
-***
+## Voorbereiding van de risicoanalyse
 
-## 5. De te importeren controles selecteren
+De risico's die met een kader worden geïmporteerd, vormen de basis van de initiële risicobeoordeling en het referentiepunt voor de berekening van het restrisico nadat de controles zijn toegepast. Om ze te beoordelen, zie [Projectimplementatie](implement.md#risicos-koppelen-en-beoordelen).
 
-Wanneer u een kader toevoegt, hebt u meerdere opties:
-
-* **alle controles** van het kader importeren,
-* **alleen bepaalde controles** importeren,
-* of **geen controles importeren**, om ze handmatig in te voeren.
-
-<figure><img src="../../../.gitbook/assets/image-437.png" alt="Keuze van de controles die met het kader worden geïmporteerd"><figcaption></figcaption></figure>
-
-Dankzij deze flexibiliteit stemt u het project af op de maturiteit van de organisatie.
-
-***
-
-## 6. Controles en tests initialiseren
-
-{% columns %}
-{% column %}
-Zodra de kaders zijn geïmporteerd:
-
-* worden de **geselecteerde controles** automatisch aan het project toegevoegd,
-* gelden ze **standaard als ingevoerd**,
-* worden de **bijbehorende tests** ook aan de controles gekoppeld.
-
-In dit stadium:
-
-* hebben de tests de status **Ontbrekend bewijs**,
-* is er nog geen bewijs verzameld.
-{% endcolumn %}
-
-{% column %}
-<div align="center"><img src="../../../.gitbook/assets/image-438.png" alt="Projectoverzicht met de geïmporteerde kaders"></div>
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## 7. De risicoanalyse voorbereiden
-
-U kunt tijdens het importeren de **risico's van de kaders** selecteren.
-
-Ze vormen:
-
-* de basis voor de **initiële risicobeoordeling**,
-* het referentiepunt voor de berekening van het **restrisico** na toepassing van de controles.
-
-<figure><img src="../../../.gitbook/assets/image-439.png" alt="Risicomatrix van het project"><figcaption></figcaption></figure>
-
-***
+<figure><img src="../../../.gitbook/assets/image-439.png" alt="Risicomatrix van het project" width="508"><figcaption></figcaption></figure>
 
 ## Een kader uit het project verwijderen
 
-Op het tabblad **Statistieken** van het project biedt het menu **⋯** van een kaderkaart de actie **Verwijder het framework**. Dastra verwijdert dan uit het project de controles, tests, risico's en bedreigingen die alleen aan dat kader zijn gekoppeld. Een controle die het project nog via een ander kader toepast, blijft behouden.
+Op het **Overzicht** van het project biedt het menu **⋯** van een kaderkaart **Verwijder het kader**. Dastra verwijdert dan uit het project de controles, tests, risico's en bedreigingen die alleen aan dat kader zijn gekoppeld. Een controle die het project nog via een ander kader toepast, blijft behouden. De gearchiveerde audits van dat kader worden samen met het kader verwijderd, beoordelingen inbegrepen.
 
 Verwijderen is niet mogelijk zolang een audit van dat kader niet is gearchiveerd (zie [Audits](audits.md)).
 
-***
-
-## Resultaat van de ontwerpfase
-
-Na de ontwerpfase heeft het project:
-
-* een duidelijk bepaalde perimeter,
-* aangewezen eigenaars,
-* de toepasselijke geïmporteerde kaders,
-* gedeelde controles die klaar zijn voor opvolging,
-* geïnitialiseerde tests,
-* en een gestructureerde risicobasis.
-
-Het project is dan klaar voor de volgende fase: **Implementatie**.
+Ga daarna verder met de fase **Implementatie** (zie [Projectimplementatie](implement.md)).

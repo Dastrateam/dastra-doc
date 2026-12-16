@@ -1,127 +1,74 @@
 ---
 description: >-
-  Leer hoe u tests beheert in de bibliotheek van de module Conformiteit:
-  handmatige tests, geautomatiseerde tests met connectoren, bewijs, samenvoegen
-  en koppeling aan documenten.
+  Definieer de tests die uw controles verifiëren: procedure, frequentie,
+  bewijs, automatische connectoren en AI-analyse van bewijs.
 ---
 
 # Tests
 
-Een test bepaalt hoe en hoe vaak een controle wordt geëvalueerd, en op welk bewijs die evaluatie steunt.
+Een test bepaalt hoe en hoe vaak een controle wordt geverifieerd en op welk bewijs die verificatie steunt. Hij verbindt controles, verzameld bewijs en de conformiteitsresultaten die in de loop van de tijd worden waargenomen. Hij beantwoordt één vraag: wordt de controle echt toegepast en is ze doeltreffend?
 
-Tests vormen de operationele schakel tussen:
+Een test is gekoppeld aan een of meer referentiecontroles, wordt uitgevoerd volgens een vastgelegde frequentie en wordt in conformiteitsprojecten gebruikt om bewijs en bruikbare resultaten te leveren.
 
-* de controles (de ingevoerde maatregelen),
-* het verzamelde bewijs,
-* de conformiteitsresultaten die in de loop van de tijd worden waargenomen.
+## Lijst van tests
 
-***
+**Conformiteit** > **Bibliotheek** > **Tests** toont alle beschikbare tests: hun type (handmatig of geautomatiseerd), hun aanmaakdatum en hun gekoppelde controles. De filters zijn **Niet-gekoppelde items**, **Vereisten**, **Type** en **Kader**. Ze helpen u tests te herkennen die in meerdere contexten worden hergebruikt en tests die aan geen enkele controle zijn gekoppeld.
 
-## De rol van tests in Dastra
+<figure><img src="../../../.gitbook/assets/compliance-tests-1.png" alt="Testbibliotheek met het type, de gekoppelde controles en de filters"><figcaption></figcaption></figure>
 
-Een test beantwoordt één vraag:
+* **Een test aanmaken** maakt een test aan. De pijl ernaast biedt **Importeren** (zie [Uw gegevens importeren](../../general/import.md)).
+* Selecteer rijen om de bulkacties weer te geven: **Velden bewerken...**, **Exporteren**, **Samenvoegen** en **Verwijderen**.
 
-> _Wordt de controle echt toegepast en is ze doeltreffend?_
+## Een test aanmaken en configureren
 
-Elke test is:
-
-* gekoppeld aan een referentiecontrole,
-* uitgevoerd volgens een vastgelegde frequentie,
-* gebruikt in conformiteitsprojecten om bruikbaar bewijs en resultaten te leveren.
-
-***
-
-## Weergave van de testbibliotheek
-
-<figure><img src="../../../.gitbook/assets/image-492.png" alt="Weergave van de testbibliotheek met het type, de gekoppelde controles en de filters"><figcaption></figcaption></figure>
-
-De testbibliotheek biedt een overkoepelend overzicht van alle beschikbare tests, met onder meer:
-
-* hun type (handmatig of geautomatiseerd),
-* de aanmaakdatum,
-* de gekoppelde controles,
-* geavanceerde filters (kader, type, vereisten, wezen-tests).
-
-Met deze weergave kunt u:
-
-* tests herkennen die in meerdere contexten worden hergebruikt,
-* tests opsporen die nergens aan gekoppeld zijn,
-* verificatiemethoden standaardiseren.
-
-***
-
-## Handmatige tests (standaard)
-
-Een test is standaard handmatig.
-
-Een handmatige test steunt op een menselijke handeling, bijvoorbeeld:
-
-* een documentenonderzoek,
-* een gesprek met de teams,
-* de controle van een register,
-* een eenmalige audit van een proces.
-
-### Werking binnen een conformiteitsproject
-
-Wanneer u een handmatige test aan een project toevoegt:
-
-* moet het bewijs regelmatig worden bijgewerkt,
-* volgens de frequentie die in de test is vastgelegd (maandelijks, driemaandelijks, jaarlijks enzovoort).
-
-Zo blijft de conformiteit actueel en wordt ze in de loop van de tijd bijgehouden.
-
-***
-
-## Een test configureren
+Klik op **Een test aanmaken**, vul de **Referentie** en de **Naam van de test** in en bevestig: het paneel **Test bewerken** opent.
 
 {% columns %}
 {% column %}
-Bij het aanmaken of bewerken van een test legt de gebruiker vast:
+Het paneel bevat:
 
-* de naam en de referentie van de test (met referentiegenerator),
-* de **Frequentie van de test**,
-* de gedetailleerde beschrijving, met onder meer:
-  * het doel van de test
-  * de te volgen procedure
-  * het verwachte bewijs
+* de **Naam** en de **Referentie** van de test, met een knop om een referentie voor te stellen;
+* de **Frequentie van de test**, voor een handmatige test;
+* de **Samenvatting**: het doel van de test, de te volgen procedure en het verwachte bewijs;
+* de sectie **Automatisering**, met **Koppeling toevoegen** (zie hieronder);
+* bovenaan het paneel de knop **Bijbehorende referentiecontroles**, waarmee u controles koppelt en ontkoppelt.
+
+Deze informatie stuurt de uitvoering van de test in een project.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-493.png" alt="Venster voor het bewerken van een test met de naam, de referentie, de frequentie en de beschrijving"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-tests-2.png" alt="Testpaneel met de naam, de referentie, de frequentie, de samenvatting en de sectie Automatisering"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Deze informatie dient als operationele leidraad wanneer u de test binnen een project uitvoert.
+## Handmatige tests
+
+Een test is standaard handmatig. Hij steunt op een menselijke handeling: een documentenonderzoek, een gesprek met de teams, de controle van een register, een eenmalige audit van een proces.
+
+Wanneer een handmatige test aan een project wordt toegevoegd, moet het bewijs regelmatig worden bijgewerkt, volgens de frequentie die in de test is vastgelegd (maandelijks, driemaandelijks, jaarlijks enzovoort). Zo blijft het bewijs actueel.
 
 ### Testvenster in een project
 
 In een project opent een test in een venster met tabbladen:
 
 * **Testdetails**: label, **Eigenaar van de test**, status, **Testprocedure**, **Frequentie van de test** en bewijs;
-* **Geassocieerde controles**: de controles die de test verifieert;
+* **Gerelateerde controles**: de controles die de test verifieert;
 * **Testbevindingen**: de problemen die auditors bij deze test hebben gemeld (zie [Audits](../projects/audits.md));
 * **Context**: het project, de kaders en de perimeter waartoe de test behoort.
 
-***
+Hoe u bewijs toevoegt en een test uitvoert en valideert, staat beschreven in [Conformiteitsmonitoring](../projects/monitoring.md). In een project biedt het menu **⋯** van een test in het paneel van een controle ook **Kopie maken**, dat een kopie van de test maakt die aan dezelfde controle is gekoppeld (zie [Projectimplementatie](../projects/implement.md)).
 
-## Geautomatiseerde tests met Dastra-connectoren
+## Geautomatiseerde tests met connectoren
 
-Dastra biedt kant-en-klare connectoren (vragenlijsten, registers, beleidsdocumenten enzovoort), en een generieke connector voor HTTP-verzoeken. Deze connectoren, ook automatische bewijsverzamelaars genoemd, worden rechtstreeks gebruikt in de geautomatiseerde tests van de module Conformiteit.
-
-<figure><img src="../../../.gitbook/assets/image-494.png" alt="Dialoogvenster om een automatische bewijsverzamelaar te kiezen die op een test wordt geïnstalleerd"><figcaption></figcaption></figure>
-
-Naast handmatige tests kunt u met connectoren geautomatiseerde tests configureren.
-
-Een geautomatiseerde test gebruikt een Dastra-connector om:
-
-* elementen van de werkruimte rechtstreeks te bevragen,
-* automatisch bewijs te verzamelen,
-* de conformiteit te verifiëren aan de hand van vastgelegde criteria.
+Naast handmatige tests kunt u geautomatiseerde tests configureren met de connectoren van Dastra, ook automatische bewijsverzamelaars genoemd. Een geautomatiseerde test bevraagt rechtstreeks elementen van de werkruimte, verzamelt bewijs en verifieert de conformiteit aan de hand van vastgelegde criteria. Hij is geschikt voor terugkerende of gestructureerde controles.
 
 ### Een connector op een test installeren
 
 1. Open een handmatige test en klik op **Koppeling toevoegen**.
 2. Selecteer de connector in **Kies een automatische bewijsverzamelaar om te installeren**.
+
+<figure><img src="../../../.gitbook/assets/compliance-tests-3.png" alt="Venster om een automatische bewijsverzamelaar te kiezen die op een test wordt geïnstalleerd"><figcaption></figcaption></figure>
+
 3. Stel de **Frequentie van de test** in (in dagen, maanden of jaren) en configureer de standaardwaarden van de connector.
 4. Klik op **Valideren**. Het verzamelen van bewijs start onmiddellijk met deze configuratie.
 
@@ -140,93 +87,61 @@ Klik vervolgens op **Uitvoeren** om het verzamelen op aanvraag opnieuw uit te vo
 | **Verzamelt verwerkingsactiviteiten** | De verwerkingsactiviteiten van het register. |
 | **HTTP-verzoek** | Het resultaat van een verzoek aan een willekeurige API of een willekeurig eindpunt (zie hieronder). |
 
-Voorbeeld: een geautomatiseerde test kan nagaan of elk AI-systeem conforme en actuele documentatie heeft, zonder handmatige tussenkomst.
+Een geautomatiseerde test kan bijvoorbeeld nagaan of elk AI-systeem actuele, conforme documentatie heeft, zonder handmatige tussenkomst.
 
-## Een aangepaste connector toevoegen
+## Connector HTTP-verzoek
 
-Naast de standaardconnectoren kunt u in Dastra aangepaste connectoren maken om het verzamelen van bewijs in conformiteitstests te automatiseren.
+Dastra laat u geen andere connectoren aanmaken: de connector **HTTP-verzoek** is de generieke. Hij bevraagt elke beschikbare API of elk eindpunt, bijvoorbeeld om een tool van derden te bevragen, het bestaan of de status van een resource te controleren of een technische of documentaire controle te automatiseren.
 
-Met een aangepaste connector kunt u:
+<figure><img src="../../../.gitbook/assets/compliance-tests-4.png" alt="Configuratievenster van de connector HTTP-verzoek met de velden URL en HTTP Method en de tabbladen Auth, Headers, URL-parameters en Body"><figcaption><p>De configuratie van de connector HTTP-verzoek, met de tabbladen Auth, Headers, URL-parameters en Body</p></figcaption></figure>
 
-* een technische query uitvoeren (bijvoorbeeld een HTTP-verzoek),
-* een interne of externe bron bevragen,
-* automatisch feitelijke gegevens verzamelen,
-* bewijs opleveren dat in audits bruikbaar is.
-
-De connector wordt zo een terugkerende en traceerbare bron van bewijs.
-
-### HTTP-verzoek
-
-Met de connector **HTTP-verzoek** bevraagt u elke beschikbare API of elk eindpunt.
-
-De connector is vooral geschikt om:
-
-* tools van derden te bevragen,
-* het bestaan of de status van een resource te controleren,
-* technische of documentaire controles te automatiseren.
-
-## De HTTP-connector configureren
-
-<figure><img src="../../../.gitbook/assets/compliance-test-http-connector-form.png" alt="Venster voor het aanmaken van de HTTP-connector met de velden URL, HTTP-methode, Auth, Headers, URL-parameters en Body"><figcaption><p>De configuratie-interface van de HTTP-connector met de tabbladen Auth, Headers, URL-parameters en Body</p></figcaption></figure>
-
-Met de configuratie-interface van de HTTP-connector bouwt u een verzoek op zonder de JSON-syntaxis te kennen.
+U bouwt het verzoek op zonder JSON te schrijven:
 
 | Veld | Beschrijving |
 | --- | --- |
 | **URL** | Het te bevragen eindpunt. Verplicht, in de indeling `http://` of `https://`. |
 | **HTTP Method** | `GET` of `POST`. |
-| Tabblad **Auth** | Kies de **Authenticatie**: **Geen**, **API-sleutel**, **Autorisatietoken (Bearer)** of **Basisauthenticatie (Basic)**. De bijbehorende header wordt automatisch aan elk verzoek toegevoegd, zonder dat u JSON hoeft in te voeren. |
+| Tabblad **Auth** | Kies de **Authenticatie**: **Geen**, **API-sleutel**, **Autorisatietoken (Bearer)** of **Basisauthenticatie (Basic)**. De bijbehorende header wordt automatisch aan elk verzoek toegevoegd. |
 | Tabblad **Headers** | Eigen headers als sleutel/waarde-paren, verzonden naast de authenticatie. |
 | Tabblad **URL-parameters** | Queryparameters als sleutel/waarde-paren, aan de URL toegevoegd. |
 | Tabblad **Body** | **Hoofdtekst van het verzoek** in JSON-indeling. |
 
-Gevoelige velden (API-sleutel, token, wachtwoord) zijn standaard afgeschermd. Met een oogpictogram maakt u ze tijdelijk zichtbaar. Alleen-lezen voorbeelden tonen wat er werkelijk wordt verzonden: **Headers die worden verzonden**, **URL die wordt aangeroepen** en **Hoofdtekst van het verzoek die wordt verzonden**, waarbij gevoelige waarden afgeschermd blijven.
+Gevoelige velden (API-sleutel, token, wachtwoord) zijn standaard afgeschermd; met een oogpictogram maakt u ze tijdelijk zichtbaar. Alleen-lezen voorbeelden tonen wat er wordt verzonden: **Headers die worden verzonden**, **URL die wordt aangeroepen** en **Hoofdtekst van het verzoek die wordt verzonden**, waarbij gevoelige waarden afgeschermd blijven.
 
 ### Resultaat van het verzoek
 
-De test slaagt wanneer het eindpunt met HTTP-code 200 antwoordt. Elke uitvoering wordt als bewijs opgeslagen in het conformiteitsproject, en de test wordt opnieuw uitgevoerd volgens de **Frequentie van de test** die u bij de installatie van de connector hebt gekozen. De succescriteria kunt u niet configureren.
-
-## Voordelen van geautomatiseerde tests
-
-Met geautomatiseerde tests kunt u:
-
-* continu bewijs verzamelen,
-* de operationele werklast verlagen,
-* de betrouwbaarheid van de controles verbeteren,
-* afwijkingen sneller opsporen.
-
-Ze zijn vooral geschikt voor terugkerende of gestructureerde controles.
-
-***
+De test slaagt wanneer het eindpunt antwoordt met een HTTP-code uit de 2xx-reeks. Een antwoord groter dan 10 MB wordt geweigerd en het verzoek wordt na 30 seconden onderbroken. Elke uitvoering wordt als bewijs opgeslagen in het conformiteitsproject en de test wordt opnieuw uitgevoerd volgens de **Frequentie van de test** die u bij de installatie van de connector hebt gekozen. De succescriteria kunt u niet configureren.
 
 ## Bewijs bijvoegen vanuit Bestandsbeheer
 
-Wanneer u bewijs aan een test toevoegt, kunt u een bestand rechtstreeks selecteren in het **Bestandsbeheer** van Dastra, zonder het opnieuw te hoeven uploaden. Klik in het venster **Bewijs toevoegen** op **Bestandsverkenner**.
+{% columns %}
+{% column %}
+Om bewijs aan een test toe te voegen, kunt u een bestand selecteren dat al in het **Bestandsbeheer** van Dastra staat, zonder het opnieuw te importeren. Klik in het venster **Bewijs toevoegen** op **Bestandsverkenner**.
+{% endcolumn %}
 
-<figure><img src="../../../.gitbook/assets/compliance-test-evidence-file-explorer.png" alt="Venster Bewijs toevoegen met de knop Bestandsverkenner"><figcaption><p>Met de knop Bestandsverkenner selecteert u bewijs dat al in het Bestandsbeheer van Dastra staat</p></figcaption></figure>
-
-***
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-tests-5.png" alt="Venster Bewijs toevoegen met de knop Bestandsverkenner"><figcaption><p>Met de knop Bestandsverkenner selecteert u bewijs dat al in Bestandsbeheer staat</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 ## AI-analyse van bewijs
 
-Dastra kan het bewijs dat aan een test is gekoppeld automatisch analyseren en aangeven of het overeenkomt met wat de procedure verwachtte. Deze functie is een hulpmiddel voor de auditor: ze vervangt het menselijke oordeel nooit en accepteert of weigert geen bewijs namens u.
+Dastra kan het bewijs dat aan een test is gekoppeld analyseren en aangeven of het overeenkomt met wat de procedure verwachtte. Deze analyse helpt de auditor beslissen: ze vervangt zijn oordeel nooit en accepteert of weigert geen bewijs namens hem.
 
-### Werking
+### Werking van de analyse
 
-Wanneer u bewijs aan een test toevoegt, vergelijkt de AI de inhoud van het bewijs met het label en de beschrijving van de testprocedure. Het resultaat verschijnt in de kolom **AI-beoordeling** van de bewijstabel, als een gekleurde badge:
+Wanneer u bewijs aan een test toevoegt, vergelijkt de AI de inhoud ervan met het label en de beschrijving van de testprocedure. Het resultaat verschijnt in de kolom **AI-beoordeling** van de bewijstabel, als een gekleurde badge:
 
-| Waardering | Betekenis |
+| Beoordeling | Betekenis |
 | --- | --- |
 | **Correct** | Het bewijs komt overeen met de procedure. |
 | **Waarschijnlijk correct** | Het bewijs lijkt overeen te komen, een menselijke controle wordt aanbevolen. |
-| **Niet conform** | Het bewijs komt niet overeen met de procedure. |
+| **Niet correct** | Het bewijs komt niet overeen met de procedure. |
 | **Onbekend** | De AI kan geen conclusie trekken. |
 
-Houd de muisaanwijzer boven de badge om het **Document** (samenvatting van het geanalyseerde document), het **Vertrouwen in de analyse** (van 0 tot 100 %) en de **Details** weer te geven die de waardering onderbouwen.
+Houd de muisaanwijzer boven de badge om het **Document** (samenvatting van het geanalyseerde document), het **Vertrouwen in de analyse** (van 0 tot 100%) en de **Details** weer te geven die de beoordeling onderbouwen.
 
-### Ondersteunde soorten bewijs
-
-De analyse past zich aan het type aangeleverd bewijs aan:
+De analyse past zich aan het type bewijs aan:
 
 | Soort bewijs | Analysemethode |
 | --- | --- |
@@ -237,51 +152,45 @@ De tooltip van de kolomkop **AI-beoordeling** herinnert aan deze methode.
 
 ### Activering en instellingen
 
-De functie is optioneel en standaard uitgeschakeld. Om ze te activeren gaat u naar **Instellingen van de werkruimte** > **Conformiteit** en schakelt u de optie **Automatische AI-analyse van bewijzen** in.
+De functie hangt af van het AI-abonnement voor de module Conformiteit. Ze is standaard ingeschakeld in werkruimten die sinds versie 2.0.3 zijn aangemaakt. In een oudere werkruimte blijft ze uitgeschakeld totdat een beheerder ze inschakelt: open **Instellingen van de werkruimte** > **Conformiteit** (de pagina met de conformiteitsinstellingen) en schakel de optie **Automatische AI-analyse van bewijzen** in.
 
 {% hint style="info" %}
-Zolang de functie niet is geactiveerd, worden er geen bewijsgegevens naar het AI-model verzonden.
+Zolang de optie niet is ingeschakeld, worden er geen bewijsgegevens naar het AI-model verzonden.
 {% endhint %}
 
-Om de analyse uit te schakelen klikt u op **Ik wil deze analyse uitschakelen** in de tooltip van een resultaat: de link leidt naar de conformiteitsinstellingen. Het AI-model dat wordt gebruikt, kunt u naar keuze van uw organisatie configureren via de instellingen van de AI-assistent (modelfamilie of aangepaste AI-provider).
+Om de analyse uit te schakelen klikt u op **Ik wil deze analyse uitschakelen** in de tooltip van een resultaat: de link leidt naar de conformiteitsinstellingen. Het AI-model dat wordt gebruikt, wordt geconfigureerd volgens de keuze van uw organisatie, in de instellingen van de AI-assistent (modelfamilie of aangepaste AI-provider).
 
-### Wat de analyse niet doet
+### Grenzen van de analyse
 
-* Ze accepteert of weigert bewijs niet automatisch: de eindbeslissing blijft altijd bij de auditor.
+* Ze accepteert of weigert bewijs niet automatisch: de eindbeslissing blijft bij de auditor.
 * Ze wijzigt de status van de test niet.
-* Ze is niet bindend: een waardering **Onbekend** of **Waarschijnlijk correct** geeft alleen aan dat een menselijke controle aanbevolen is.
-
-***
+* Ze is niet bindend: een beoordeling **Onbekend** of **Waarschijnlijk correct** geeft aan dat een menselijke controle wordt aanbevolen.
 
 ## Tests samenvoegen
 
-Net als bij controles kan de testbibliotheek overbodige tests verzamelen, vooral na het importeren van meerdere kaders. Met de functie voor het samenvoegen van tests voegt u deze dubbele tests samen tot één referentietest.
+Na het importeren van meerdere kaders kan de bibliotheek overbodige tests bevatten. Voeg ze samen tot één referentietest.
 
-### Werking van het samenvoegen
+1. Selecteer in de testbibliotheek 2 tot 29 tests. De bulkactie **Samenvoegen** verschijnt alleen als er minder dan 30 rijen zijn geselecteerd. U kunt ook een test openen en **⋯** > **Samenvoegen** kiezen.
+2. Klik op **Samenvoegen**.
+3. Kies in de **Samenvoegtool** de **Referentieversie**, dat wil zeggen de test die u wilt behouden.
+4. Vink in de kolommen **Geselecteerde velden behouden** de velden aan die moeten worden overgenomen. Voor een bibliotheektest neemt het samenvoegen de gekoppelde controles over.
+5. Bevestig. De andere tests worden verwijderd en de projecttests die uit de verwijderde tests afkomstig waren, worden aan de behouden test gekoppeld.
 
-Selecteer in de testbibliotheek de tests die u wilt samenvoegen en klik op **Samenvoegen**. Kies de **Reference version**, dat wil zeggen de test die u wilt behouden: de koppelingen van de andere tests (gekoppelde controles, uitvoeringsresultaten, frequentie) worden overgenomen door die test, waarna de andere tests worden verwijderd. Vink in de vergelijkingstabel de velden aan die u wilt overnemen in de kolommen **Keep selected fields**.
+Het werkt op dezelfde manier als bij controles (zie [Controles](controls.md)).
 
 {% hint style="warning" %}
 Het samenvoegen is onomkeerbaar. Controleer de koppelingen van elke brontest voordat u bevestigt.
 {% endhint %}
 
-### Typische gebruiksscenario's
-
-* Ontdubbeling: twee kaderimports hebben een dubbele test "Verificatie van het privacybeleid" aangemaakt. Het samenvoegen voegt ze samen.
-* Rationalisatie: meerdere sterk op elkaar lijkende handmatige tests kunt u groeperen tot één completere test.
-* Opruimen vóór een audit: minder wezen-tests verbetert de leesbaarheid van het dashboard.
-
-***
-
 ## Een test aan een document koppelen
 
-Een conformiteitstest kunt u koppelen aan een of meer documenten uit het Bestandsbeheer van Dastra: contracten, beleidsdocumenten, documentair bewijs, verwerkersovereenkomsten voor subverwerking. Dankzij deze koppeling vindt u de tests die bij elk document horen, en omgekeerd.
+Een conformiteitstest kunt u koppelen aan een of meer documenten uit het Bestandsbeheer van Dastra (contracten, beleidsdocumenten, documentair bewijs, verwerkersovereenkomsten). Dankzij deze koppeling vindt u de tests die bij een document horen, en omgekeerd.
 
 ### Vanuit de weergave van een document
 
-Wanneer een test aan een document is gekoppeld, verschijnt in de bewerkingsweergave van het betrokken document of contract een paneel **Tests**, met de referentie, de naam en de status van elke gekoppelde test.
+Wanneer een test aan een document is gekoppeld, verschijnt in de bewerkingsweergave van het document of contract een paneel **Tests**. Het toont de referentie, de naam en de status van elke gekoppelde test.
 
-<figure><img src="../../../.gitbook/assets/compliance-test-linked-document.png" alt="Weergave van een contract met het paneel Tests, dat de gekoppelde conformiteitstests toont"><figcaption><p>Een gekoppelde test verschijnt in het paneel Tests rechts van het document (hier: G-T2 Lawful Basis Spot Check, status Done en resultaat Pass)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-test-linked-document.png" alt="Weergave van een contract met het paneel Tests, dat de gekoppelde conformiteitstests toont"><figcaption><p>Een gekoppelde test verschijnt in het paneel Tests rechts van het document (hier: G-T2 Lawful Basis Spot Check, Done / Pass)</p></figcaption></figure>
 
 ### Vanuit Bestandsbeheer
 
@@ -289,15 +198,4 @@ In Bestandsbeheer toont het detailblad van een document in de zijkolom alle Dast
 
 <figure><img src="../../../.gitbook/assets/file-manager-document-with-test.png" alt="Documentblad in Bestandsbeheer met de sectie Tests in de zijkolom"><figcaption><p>Bestandsbeheer toont de tests die bij elk document horen in de detailkolom</p></figcaption></figure>
 
-Dankzij deze tweerichtingstraceerbaarheid controleert u welke tests op welk document steunen en vindt u al het documentaire bewijs vanuit Bestandsbeheer.
-
-***
-
-## Een combinatie van benaderingen
-
-In Dastra kunt u combineren:
-
-* handmatige tests voor controles die analyse of menselijk oordeel vereisen,
-* geautomatiseerde tests voor objectieve en repetitieve verificaties.
-
-Deze combinatie zorgt voor een evenwicht tussen striktheid, efficiëntie en pragmatisme.
+Dankzij deze tweerichtingskoppeling ziet u welke tests op welk document steunen en vindt u documentair bewijs vanuit Bestandsbeheer.

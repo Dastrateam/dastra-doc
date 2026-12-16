@@ -1,6 +1,6 @@
 # Gebruiksscenario's van de API
 
-Deze pagina geeft drie Python-voorbeelden voor verzoeken van betrokkenen: een bestand aan een verzoek koppelen, de aanvrager een bericht met dat bestand sturen en de nieuwe verzoeken weergeven. De voorbeelden gebruiken de bibliotheek `requests` en authenticeren met de header `X-API-Key` (zie [Authenticatie](authentication.md)).
+Deze pagina geeft vier Python-voorbeelden voor verzoeken van betrokkenen: een bestand aan een verzoek koppelen, de aanvrager een bericht met dat bestand sturen, de nieuwe verzoeken weergeven en filteren op de naam van de organisatorische eenheid. De voorbeelden gebruiken de bibliotheek `requests` en authenticeren met de header `X-API-Key` (zie [Authenticatie](authentication.md)).
 
 ```sh
 pip install requests
@@ -92,5 +92,33 @@ def list_new_requests():
 for request in list_new_requests():
     print(request["id"], request["title"])
 ```
+
+## 4. Filteren op de naam van de organisatorische eenheid
+
+De parameter `filters` van een lijst accepteert een voorwaarde in JSON-indeling. Om de verzoeken te vinden waarvan de organisatorische eenheid een naam heeft die een tekst bevat, filtert u op het veld `Area.Label`:
+
+| Veld | Waarden |
+| --- | --- |
+| `field` | `Area.Label` |
+| `operator` | `contains`, `doesNotContains`, `equal` of `notEqual` |
+| `value` | De te vergelijken tekst, verplicht: een voorwaarde zonder waarde wordt genegeerd en de lijst wordt zonder dit filter geretourneerd. |
+
+De vergelijking negeert hoofdletters en accenten en geldt alleen voor de naam van de eenheid die aan het verzoek is gekoppeld. Het resultaat is hetzelfde als bij de geavanceerde filters van de toepassing (zie [Geavanceerde filters](../features/general/filters.md)).
+
+```python
+import json
+
+def list_requests_of_unit(name_part):
+    condition = {"field": "Area.Label", "operator": "contains", "value": name_part}
+    response = requests.get(
+        f"{API_URL}/v1/ws/{WORKSPACE_ID}/DataSubjectRequests",
+        headers=HEADERS,
+        params={"filters": json.dumps(condition), "size": 50},
+    )
+    response.raise_for_status()
+    return response.json()["items"]
+```
+
+Dezelfde voorwaarde werkt op de andere API-lijsten die de organisatorische eenheid beschikbaar stellen, bijvoorbeeld `/v1/ws/{workspaceId}/DataProcessings` of `/v1/ws/{workspaceId}/Assets`.
 
 De volledige lijst met endpoints en parameters staat in de [API-referentie](https://api.dastra.eu/swagger/index.html).
