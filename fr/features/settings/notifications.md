@@ -134,7 +134,7 @@ Les mentions (@nom) dans un commentaire ou une tâche ne sont pas systémiques. 
 ## Bonnes pratiques
 
 * Activez les e-mails pour les activités nécessitant une action de votre part (questionnaires, demandes, violations de données).
-* Consultez régulièrement le centre de notifications pour le suivi global de l'espace de travail.
+* Consultez régulièrement le panneau de notifications pour le suivi global de l'espace de travail.
 * Vérifiez votre dossier « Notifications » dans votre boîte mail si vous pensez ne plus recevoir certains messages.
 * Pour un DPO : activez toutes les catégories et vérifiez que son rôle a la case **Notification** cochée sur les modules qu'il suit.
 * Pour un contributeur : privilégiez les tâches, les commentaires et les questionnaires.
