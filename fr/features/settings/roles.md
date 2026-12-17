@@ -37,7 +37,7 @@ Saisissez le nom du rôle, puis cochez les cases associées aux permissions de c
 * **Création :** permet aux utilisateurs de créer de nouveaux éléments dans le module. Cette permission est indépendante de la permission **Ecriture**.
 * **Export :** permet aux utilisateurs d'exporter tous les éléments du module.
 * **Import :** permet aux utilisateurs d'importer tous les éléments dans le module.
-* **Notification :** les utilisateurs reçoivent d'office par e-mail un résumé de l'activité du module, environ une heure après la dernière activité. Ce résumé ne dépend pas de leurs préférences de notification et ne modifie pas le centre de notifications de l'application (la cloche), qui affiche toutes les notifications d'activité. Voir [Notifications](notifications.md#le-role-et-vos-preferences).
+* **Notification :** les utilisateurs reçoivent les notifications d'activité du module, dans la cloche et par e-mail, selon leurs préférences de notification. Voir [Notifications](notifications.md#le-role-et-vos-preferences).
 
 {% hint style="info" %}
 Il n'est pas possible de sélectionner à la fois **Lecture/Modification de ses propres éléments** et les permissions sur tous les éléments pour le même rôle dans un module, à l'exception de la permission **Création**. Les utilisateurs accèdent soit uniquement à leurs éléments, soit à tous les éléments ; la permission **Création** leur permet en plus de créer de nouveaux éléments.
