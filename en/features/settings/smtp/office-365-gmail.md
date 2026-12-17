@@ -18,12 +18,7 @@ By default, all notifications sent by Dastra come from the address `no-reply@das
 
 ## Emails concerned
 
-The configuration applies to all emails sent by Dastra within your organization, for example:
-
-* notifications of new tasks or requests;
-* invitations and reminders;
-* compliance alerts;
-* tracking of data subject requests, incidents, workflows, etc.
+The configuration applies to all emails sent by Dastra within your organization: see the list in [Emails concerned](README.md#emails-concerned).
 
 Once the integration is enabled, all these emails use the configured address instead of `no-reply@dastra.eu`.
 
@@ -69,17 +64,9 @@ Once the connection is established, the **Custom SMTP** page shows the sender em
 
 ## Important points
 
-### Sending logs
+### Deliverability and sending logs
 
-With your own provider, you control your sending logs. The Dastra teams no longer see delivery, rejection or blocking information for these emails.
-
-### IP and domain reputation
-
-Your infrastructure is responsible for good deliverability. Make sure that:
-
-* your SPF, DKIM and DMARC records are configured correctly;
-* your sender reputation is good;
-* your domain and IP address are not listed as spam.
+With your own provider, your infrastructure is responsible for deliverability (SPF, DKIM, DMARC, reputation) and you control your sending logs. See [Deliverability and sending logs](README.md#deliverability-and-sending-logs).
 
 ### Impact on your recipients
 
