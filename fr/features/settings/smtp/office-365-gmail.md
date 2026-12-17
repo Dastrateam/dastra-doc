@@ -18,12 +18,7 @@ Par défaut, toutes les notifications envoyées par Dastra proviennent de l'adre
 
 ## E-mails concernés
 
-La configuration s'applique à tous les e-mails envoyés par Dastra dans votre organisation, par exemple :
-
-* les notifications de nouvelles tâches ou de nouvelles demandes ;
-* les invitations et les rappels ;
-* les alertes de conformité ;
-* le suivi des demandes d'exercice de droits, des incidents, des workflows, etc.
+La configuration s'applique à tous les e-mails envoyés par Dastra dans votre organisation : voir la liste dans [E-mails concernés](README.md#e-mails-concernes).
 
 Une fois l'intégration activée, tous ces e-mails remplacent `no-reply@dastra.eu` par l'adresse configurée.
 
@@ -71,17 +66,9 @@ Une fois la connexion établie, la page **SMTP personnalisé** affiche l'e-mail 
 
 ## Points importants
 
-### Journaux d'envoi
+### Délivrabilité et journaux d'envoi
 
-Avec votre propre fournisseur, vous maîtrisez vos journaux d'envoi. Les équipes de Dastra ne voient plus les informations de remise, de refus ou de blocage des e-mails.
-
-### Réputation de l'adresse IP et du domaine
-
-Votre infrastructure porte la responsabilité de la bonne délivrabilité. Assurez-vous que :
-
-* vos enregistrements SPF, DKIM et DMARC sont correctement configurés ;
-* votre réputation d'expéditeur est bonne ;
-* votre domaine et votre adresse IP ne figurent pas sur une liste de spam.
+Avec votre propre fournisseur, votre infrastructure porte la responsabilité de la délivrabilité (SPF, DKIM, DMARC, réputation) et vous maîtrisez vos journaux d'envoi. Voir [Délivrabilité et journaux d'envoi](README.md#delivrabilite-et-journaux-denvoi).
 
 ### Impact sur vos destinataires
 

@@ -1,23 +1,29 @@
 ---
 description: >-
-  Faites passer les e-mails de notification de Dastra par votre propre serveur
-  d'envoi d'e-mails.
+  Envoyez tous les e-mails de Dastra avec votre propre service de messagerie et
+  votre domaine : Office 365, Gmail ou serveur SMTP.
 ---
 
 # Configuration du SMTP
 
-Cette page explique comment router les e-mails de Dastra vers votre propre serveur SMTP. Elle s'adresse aux propriétaires de l'organisation.
+Cette page explique comment envoyer les e-mails de Dastra avec votre propre service de messagerie : Office 365, Gmail ou serveur SMTP. Elle s'adresse aux propriétaires de l'organisation.
 
 ## Principe de fonctionnement
 
-Par défaut, Dastra envoie ses e-mails avec son propre service SMTP. Sont concernés :
+Par défaut, Dastra envoie ses e-mails avec son propre service SMTP, depuis l'adresse `no-reply@dastra.eu`.
 
-* les [notifications](../notifications.md) en temps réel (nouveaux commentaires, tâches, etc.) ;
+### E-mails concernés
+
+Le réglage s'applique à tous les e-mails envoyés par Dastra, par exemple :
+
+* les [notifications](../notifications.md) en temps réel : nouveaux commentaires, nouvelles tâches, nouvelles demandes, etc. ;
+* les rappels et les alertes de conformité ;
 * les e-mails d'échange dans le cadre d'une [demande d'exercice de droits](../../requests/README.md) ;
+* le suivi des incidents et des workflows ;
 * les invitations des répondants aux [questionnaires](../../questionnaires/README.md) ;
 * les [invitations](../../../getting-started/setup/users.md) de nouveaux utilisateurs.
 
-Une fois votre serveur configuré, tous ces e-mails passent par lui, pour tous les espaces de travail de l'organisation.
+Une fois votre service configuré, tous ces e-mails passent par lui, pour tous les espaces de travail de l'organisation. Ils partent de l'adresse d'expéditeur que vous avez choisie, et non plus de `no-reply@dastra.eu`.
 
 {% hint style="warning" %}
 Personnaliser le SMTP peut rendre la plateforme instable. N'effectuez cette configuration que si vous êtes certain du bon fonctionnement et de la délivrabilité de votre service d'envoi d'e-mails.
@@ -25,7 +31,37 @@ Personnaliser le SMTP peut rendre la plateforme instable. N'effectuez cette conf
 
 ## Intérêt de personnaliser le SMTP
 
-Dastra assure la disponibilité et la sécurité des envois d'e-mails transactionnels. Selon votre politique interne de sécurité, vous pouvez toutefois avoir besoin de maîtriser vous-même le routage de ces e-mails pour contrôler vos flux de messagerie.
+Dastra assure la disponibilité et la sécurité des envois d'e-mails transactionnels. Selon votre politique interne de sécurité, vous pouvez toutefois avoir besoin de maîtriser vous-même ces envois. Personnaliser le SMTP vous donne la main sur :
+
+* le routage des e-mails, qui suivent vos flux de messagerie ;
+* l'adresse d'expéditeur : les e-mails partent de votre domaine, que vos destinataires reconnaissent ;
+* l'authentification des e-mails (SPF, DKIM, DMARC), gérée par votre infrastructure comme pour vos autres e-mails ;
+* les journaux d'envoi et de délivrabilité, conservés dans vos outils, avec vos propres règles de sécurité et d'archivage.
+
+## Envoyer avec votre domaine
+
+Pour que les e-mails de Dastra partent de votre domaine (par exemple `notifications@votredomaine.com`), faites-les passer par votre propre service de messagerie. Vous avez le choix entre :
+
+* le connecteur **Outlook (MS Office 365)** ou **Gmail (Google workspace)** ;
+* votre serveur SMTP.
+
+Aucun enregistrement DNS n'est à ajouter pour Dastra. Les e-mails sont émis par votre service : vos enregistrements SPF, DKIM et DMARC existants s'appliquent, comme pour vos autres e-mails.
+
+| Critère | Outlook (MS Office 365) | Gmail (Google workspace) | Serveur SMTP |
+| --- | --- | --- | --- |
+| Ce que fournit votre équipe IT | Un compte autorisé à envoyer avec l'adresse choisie, connecté par OAuth 2.0 | Un compte autorisé à envoyer avec l'adresse choisie, connecté par OAuth 2.0 | Le nom et le port du serveur, un utilisateur et son mot de passe, une adresse d'expéditeur validée |
+| Modification DNS pour Dastra | Non | Non | Non |
+| SPF, DKIM et DMARC | Gérés par votre infrastructure | Gérés par votre infrastructure | Gérés par votre infrastructure |
+
+## Délivrabilité et journaux d'envoi
+
+Avec votre propre service, votre infrastructure porte la responsabilité de la bonne délivrabilité. Assurez-vous que :
+
+* vos enregistrements SPF, DKIM et DMARC sont correctement configurés ;
+* votre réputation d'expéditeur est bonne ;
+* votre domaine et votre adresse IP ne figurent pas sur une liste de spam.
+
+Vous maîtrisez aussi vos journaux d'envoi. Les équipes de Dastra ne voient plus les informations de remise, de refus ou de blocage des e-mails.
 
 ## Accès et prérequis
 
