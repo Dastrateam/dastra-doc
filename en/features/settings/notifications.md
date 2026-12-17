@@ -10,23 +10,26 @@ description: >-
 
 Notifications in Dastra keep you informed of important activity on your processing activities, questionnaires, tasks and data subject requests.
 
-There are **two types of notifications**, independent of each other:
+There are **two types of notifications**:
 
-1. **The notification center**, opened by the bell icon at the top right of the screen. It shows all the activity notifications of the workspace in the application.
-2. **Email notifications**. Each user chooses the events they receive on the **Notifications center** page. Independently of that choice, their role can send them a summary of the activity of each module.
+1. **The notification center**, opened by the bell icon at the top right of the screen. It shows activity notifications in the application.
+2. **Email notifications**. You choose the events you receive on the **Notifications center** page of your avatar menu.
+
+For the events of a module, the **Notification** permission of your role applies to both: without it, you receive these notifications neither in the bell nor by email. Only organization owners see all activity in the bell.
 
 {% hint style="warning" %}
-The **Notifications center** page of your avatar menu only configures emails. The bell always shows all activity notifications, whatever events you turn on or off on that page.
+The **Notifications center** page of your avatar menu only configures emails. The events you turn on or off there do not change what the bell shows.
 {% endhint %}
 
 ## Notification center (in the application)
 
-The notification center groups all activity notifications, which you see through the bell icon at the top right of the screen. It has two tabs: **Notifications** and **Task assigned**.
+The notification center groups activity notifications, which you see through the bell icon at the top right of the screen. It has two tabs: **Notifications** and **Task assigned**.
 
 * It is available to all users of the workspace.
-* It cannot be customized: it is shared across the whole workspace.
-* It depends neither on the **Notification** permission of roles nor on your email preferences.
-* It contains general notifications about recent activity: creation, modification or deletion of items.
+* Organization owners see all activity of the workspace in it.
+* Other users see their own actions and the notifications they are recipients of, according to the rules described in [Role and preferences](#role-and-preferences).
+* Your email preferences have no effect on its content.
+* It contains notifications about recent activity: creation, modification or deletion of items.
 * The **Refresh** button reloads the list, **View more** opens the history page, and the **My activity** switch limits the list to your own actions.
 
 <figure><img src="../../.gitbook/assets/settings-notifications-1.png" alt="The notification center panel with the Notifications and Task assigned tabs"><figcaption><p>The notification center</p></figcaption></figure>
@@ -55,25 +58,27 @@ Email notifications are ideal for being alerted to actions that need a quick res
 
 ### Role and preferences
 
-These two settings are independent, and each one triggers its own emails:
+The two settings add up:
 
-* The **Notification** permission of the role is set per module. An administrator ticks it or not in **Organisation Configuration** > **Roles and permissions**. When it is ticked, users who have that role automatically receive an email summarizing the activity of the module, compiled about one hour after the last activity. Their preferences have no effect on this summary.
-* Your preferences are set per event, on the **Notifications center** page. Each event that is on sends you an email, whether or not the **Notification** box of the module is ticked in your role.
+* The **Notification** permission of the role is set per module. An administrator ticks it or not in **Organisation Configuration** > **Roles and permissions**.
+* Your preferences are set per event, on the **Notifications center** page.
 
-| **Notification** box of the module in your role | Event in your preferences | Emails received                                       |
-| ----------------------------------------------- | ------------------------- | ----------------------------------------------------- |
-| Ticked                                          | On                        | The activity summary of the module and the event email. |
-| Ticked                                          | Off                       | The activity summary of the module only.              |
-| Not ticked                                      | On                        | The event email only.                                 |
-| Not ticked                                      | Off                       | No email, except automatic notifications.             |
+| Event type                                                  | Condition to receive the email                                                          |
+| ----------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Module event (creation, modification, state change, etc.)   | **Notification** box of the module ticked in your role, and event on in your preferences |
+| Mention, comment, assignment to a task or a request         | Event on in your preferences, whatever your role                                        |
 
-The two settings are not linked. Ticking or unticking the **Notification** box in a role does not change users' preferences. The **Notifications center** page shows every switch, whatever your role.
+Without the **Notification** box, you receive no email about the events of the module, even if they are on in your preferences. These events do not appear in your bell either, unless you are an organization owner. For modules that have a scope, you also need access to the scope concerned. The **Notifications center** page still shows every switch, whatever your role.
+
+Mentions, comments and assignments name their recipients directly: only your preferences count.
 
 {% hint style="info" %}
-Example: your role has the **Notification** box ticked for the Tasks module, but not for the Processing activities module, and you turned off every task event. You still receive the activity summary of tasks. For processing activities, you only receive the emails of the events that are on in the Processing activity category.
+Example: your role has the **Notification** box ticked for the Tasks module, but not for the Processing activities module. You receive the emails of the task events that are on in your preferences. You receive no email about the creation or modification of a processing activity, even if these events are on. If someone mentions you in a comment on a processing activity, you receive the email, provided the mention event is on.
 {% endhint %}
 
-[Automatic notifications](#automatic-notifications) are sent even if the event is turned off in your preferences.
+Most emails are sent within the hour, as a summary. Every hour on the hour, Dastra groups the events pending for you into one email, without those you turned off. If all pending events are turned off, no email is sent. Some events, such as comments and mentions, are sent immediately, one email per event, according to your preferences.
+
+[Automatic notifications](#automatic-notifications) are sent whatever your preferences.
 
 ### Notification categories
 
@@ -119,23 +124,52 @@ For questionnaires, you can choose to receive an email when a response is reject
 
 ## Automatic notifications
 
-Some notifications are **systemic**: Dastra sends them by email even if you turned off the matching event or category in your preferences. They concern your account, actions addressed directly to you and alerts about the service:
+Some notifications are **systemic**: Dastra sends them by email whatever your notification preferences.
 
-* Your account: invitation, email address verification, password
-* Invitation to respond to a **questionnaire** or a **test campaign**
-* Approval request
-* Message related to a **data subject request**
-* Share link
-* Email sent by the send email action of a **workflow rule**
-* Error alert from an **integration** or a **webhook**
-* End of subscription
+**Your account**
 
-Mentions (@name) and assignments are not systemic. Like the other events of the Comment, Task and Request categories, they depend on your preferences.
+* Invitation to join the organization
+* Email address verification and email address change
+* Password reset
+* One-time sign-in code
+* Welcome message when a trial account is created
+
+**Questionnaires**
+
+* Invitation to respond to a questionnaire
+* Validation request, sent to the validators when a response is submitted (except for a questionnaire without validation), then sent again as a reminder to those who have not validated yet
+* Questionnaire validated, sent to the participants if the person who validates chooses to send the notification
+
+**Compliance**
+
+* Test campaign: invitation, reminder and expiration
+* Compliance audit: invitation, reminder and expiration
+
+**Trust Center**
+
+* Request to download a document, sent to the users designated on the Trust Center or, failing that, to the organization owners
+
+**Emails sent by a user or a rule**
+
+* Share link sent by email
+* Email sent by the send email action of a workflow rule
+* Message sent from the page of a processing activity, a data breach or an AI system to the people linked to it
+
+**Alerts**
+
+* Repeated errors of an integration (three errors in a row) and integration disabled, sent to the organization owners
+* Webhook error, sent to the report address configured on the webhook
+* Filerskeepers or ServiceNow synchronization result, sent to the users chosen in the integration
+* Contract deadline, 7 days then 1 day before, sent to the users of the contract
+* Data subject request: failure to deliver a message to the requester, sent to the operator, and request sent to the owners of the assets concerned by the request
+* End of subscription, sent to the organization owners
+
+Other emails follow your preferences, including mentions, comments, assignments, new messages from a requester, the expiration alert of a contract or a data breach on the deadline day, and the monthly report.
 
 ## Best practices
 
 * Turn on emails for activities that need action from you (questionnaires, requests, data breaches).
-* Check the notification center regularly for an overview of the workspace.
+* Check the notification center regularly to follow the activity that concerns you.
 * Check your "Notifications" folder in your mailbox if you think you no longer receive some messages.
 * For a DPO: turn on all categories and check that their role has the **Notification** box ticked for the modules they follow.
 * For a contributor: prioritize tasks, comments and questionnaires.
@@ -147,9 +181,10 @@ Mentions (@name) and assignments are not systemic. Like the other events of the 
 Check these points in order:
 
 1. Your preferences: in **Notifications center**, from your avatar menu, check that the event is on.
-2. The activity summary: if you expect the summary of a module, ask an administrator whether the **Notification** box of that module is ticked in your role (**Organisation Configuration** > **Roles and permissions**). The summary is sent about one hour after the last activity on the module.
-3. Who performed the action: by default, you do not receive notifications for actions that you perform yourself.
-4. Your mailbox: make sure that Dastra emails are not redirected to your "Promotions" or "Spam" folder.
+2. Your role: for module events (creation, modification, state change, etc.), ask an administrator whether the **Notification** box of that module is ticked in your role (**Organisation Configuration** > **Roles and permissions**). Without it, you receive neither the email nor the notification in the bell.
+3. The sending delay: most emails are grouped in a summary sent every hour on the hour.
+4. Who performed the action: by default, you do not receive notifications for actions that you perform yourself.
+5. Your mailbox: make sure that Dastra emails are not redirected to your "Promotions" or "Spam" folder.
 
 ### Can I receive a monthly summary?
 
