@@ -1,22 +1,29 @@
 ---
 description: >-
-  Send Dastra's notification emails through your own email sending server.
+  Send all of Dastra's emails with your own email service and your domain:
+  Office 365, Gmail or an SMTP server.
 ---
 
 # SMTP configuration
 
-This page explains how to route Dastra's emails through your own SMTP server. It is intended for organization owners.
+This page explains how to send Dastra's emails with your own email service: Office 365, Gmail or an SMTP server. It is intended for organization owners.
 
 ## How it works
 
-By default, Dastra sends its emails with its own SMTP service. This covers:
+By default, Dastra sends its emails with its own SMTP service, from the address `no-reply@dastra.eu`.
 
-* real-time [notifications](../notifications.md) (new comments, tasks, etc.);
+### Emails concerned
+
+The setting applies to all emails sent by Dastra, for example:
+
+* real-time [notifications](../notifications.md): new comments, new tasks, new requests, etc.;
+* reminders and compliance alerts;
 * email exchanges within a [data subject request](../../requests/README.md);
+* tracking of incidents and workflows;
 * invitations sent to respondents of [questionnaires](../../questionnaires/README.md);
 * [invitations](../../../getting-started/setup/users.md) of new users.
 
-Once your server is configured, all these emails go through it, for every workspace of the organization.
+Once your service is configured, all these emails go through it, for every workspace of the organization. They are sent from the sender address you chose, no longer from `no-reply@dastra.eu`.
 
 {% hint style="warning" %}
 Customizing SMTP can make the platform unstable. Only do this if you are sure that your email sending service works properly and delivers reliably.
@@ -24,7 +31,37 @@ Customizing SMTP can make the platform unstable. Only do this if you are sure th
 
 ## Why customize SMTP
 
-Dastra ensures the availability and security of transactional emails. Depending on your internal security policy, you may still need to control the routing of these emails yourself to manage your mail flows.
+Dastra ensures the availability and security of transactional emails. Depending on your internal security policy, you may still need to control these emails yourself. Customizing SMTP gives you control over:
+
+* the routing of emails, which follow your mail flows;
+* the sender address: emails are sent from your domain, which your recipients recognize;
+* email authentication (SPF, DKIM, DMARC), handled by your infrastructure as for your other emails;
+* sending and deliverability logs, kept in your own tools, with your own security and archiving rules.
+
+## Send with your domain
+
+To send Dastra's emails from your domain (for example `notifications@yourdomain.com`), route them through your own email service. You can choose between:
+
+* the **Outlook (MS Office 365)** or **Gmail (Google workspace)** connector;
+* your SMTP server.
+
+There is no DNS record to add for Dastra. The emails are sent by your service: your existing SPF, DKIM and DMARC records apply, as for your other emails.
+
+| Criterion | Outlook (MS Office 365) | Gmail (Google workspace) | SMTP server |
+| --- | --- | --- | --- |
+| What your IT team provides | An account allowed to send with the chosen address, connected with OAuth 2.0 | An account allowed to send with the chosen address, connected with OAuth 2.0 | The server name and port, a user name and password, a validated sender address |
+| DNS change for Dastra | No | No | No |
+| SPF, DKIM and DMARC | Handled by your infrastructure | Handled by your infrastructure | Handled by your infrastructure |
+
+## Deliverability and sending logs
+
+With your own service, your infrastructure is responsible for good deliverability. Make sure that:
+
+* your SPF, DKIM and DMARC records are configured correctly;
+* your sender reputation is good;
+* your domain and IP address are not listed as spam.
+
+You also control your sending logs. The Dastra teams no longer see delivery, rejection or blocking information for these emails.
 
 ## Access and prerequisites
 
