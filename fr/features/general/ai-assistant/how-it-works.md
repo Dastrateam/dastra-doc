@@ -93,7 +93,7 @@ Microsoft Azure maintient un mécanisme automatisé de détection des contenus p
 Cette conservation reste exceptionnelle et ne concerne pas les usages normaux de la plateforme. Pour plus de détails, consultez la [documentation Microsoft sur la confidentialité des données Azure Direct Models](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/data-privacy).
 
 {% hint style="warning" %}
-**Offre Bleu.** Cette section décrit Azure et ne s'applique pas à Bleu : les requêtes y sont traitées par Mistral AI, selon ses propres conditions. Pour les engagements applicables, référez-vous à votre contrat Dastra ou contactez notre équipe.
+**Offre Bleu.** Cette section décrit Azure et ne s'applique pas à Bleu : les requêtes y sont traitées par Mistral AI, selon ses propres conditions. Pour les engagements applicables, contactez notre équipe.
 {% endhint %}
 
 ***

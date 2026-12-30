@@ -8,7 +8,7 @@ description: >-
 ## Datenschutz und Daten
 
 {% hint style="warning" %}
-**Bleu-Angebot.** Die Antworten dieses Abschnitts, die Azure beschreiben (Hosting der Modelle, kein Training, Speicherung von Prompts, Missbrauchserkennung, Unterauftragsverarbeiter zweiter Stufe), gelten nicht für [Bleu](../../../security/bleu.md): Die KI-Funktionen werden dort von Mistral AI ausgeführt, einem französischen Unternehmen außerhalb des Bleu-Perimeters. Zu den geltenden vertraglichen Zusagen wenden Sie sich an Ihren Dastra-Vertrag oder an unser Team.
+**Bleu-Angebot.** Die Antworten dieses Abschnitts, die Azure beschreiben (Hosting der Modelle, kein Training, Speicherung von Prompts, Missbrauchserkennung, Unterauftragsverarbeiter zweiter Stufe), gelten nicht für [Bleu](../../../security/bleu.md): Die KI-Funktionen werden dort von Mistral AI ausgeführt, einem französischen Unternehmen außerhalb des Bleu-Perimeters. Zu den geltenden Zusagen wenden Sie sich an unser Team.
 {% endhint %}
 
 <details>

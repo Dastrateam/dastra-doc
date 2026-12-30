@@ -79,7 +79,7 @@ Microsoft Azure heeft een geautomatiseerd mechanisme om mogelijk misbruikte inho
 Deze bewaring blijft uitzonderlijk en geldt niet voor het normale gebruik van het platform. Zie voor meer informatie de [Microsoft-documentatie over gegevensprivacy van Azure Direct Models](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/data-privacy).
 
 {% hint style="warning" %}
-**Bleu-aanbod.** Dit onderdeel beschrijft Azure en geldt niet voor Bleu: verzoeken worden daar verwerkt door Mistral AI, onder diens eigen voorwaarden. Raadpleeg voor de geldende toezeggingen uw Dastra-contract of neem contact op met ons team.
+**Bleu-aanbod.** Dit onderdeel beschrijft Azure en geldt niet voor Bleu: verzoeken worden daar verwerkt door Mistral AI, onder diens eigen voorwaarden. Neem voor de geldende toezeggingen contact op met ons team.
 {% endhint %}
 
 ## Logboeken van het AI-gebruik

@@ -9,7 +9,7 @@ description: >-
 ## Confidentialité et données
 
 {% hint style="warning" %}
-**Offre Bleu.** Les réponses de cette section qui décrivent Azure (hébergement des modèles, non-entraînement, conservation des prompts, détection des abus, sous-traitant de rang 2) ne s'appliquent pas à [Bleu](../../../security/bleu.md) : les fonctions d'IA y sont exécutées par Mistral AI, société française hors du périmètre Bleu. Pour les engagements contractuels applicables, référez-vous à votre contrat Dastra ou contactez notre équipe.
+**Offre Bleu.** Les réponses de cette section qui décrivent Azure (hébergement des modèles, non-entraînement, conservation des prompts, détection des abus, sous-traitant de rang 2) ne s'appliquent pas à [Bleu](../../../security/bleu.md) : les fonctions d'IA y sont exécutées par Mistral AI, société française hors du périmètre Bleu. Pour les engagements applicables, contactez notre équipe.
 {% endhint %}
 
 <details>

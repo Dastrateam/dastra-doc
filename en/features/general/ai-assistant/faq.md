@@ -9,7 +9,7 @@ description: >-
 ## Privacy and data
 
 {% hint style="warning" %}
-**Bleu offer.** The answers in this section that describe Azure (model hosting, no training, prompt retention, abuse detection, tier-2 sub-processor) do not apply to [Bleu](../../../security/bleu.md): the AI features are run there by Mistral AI, a French company outside the Bleu perimeter. For the contractual commitments that apply, refer to your Dastra contract or contact our team.
+**Bleu offer.** The answers in this section that describe Azure (model hosting, no training, prompt retention, abuse detection, tier-2 sub-processor) do not apply to [Bleu](../../../security/bleu.md): the AI features are run there by Mistral AI, a French company outside the Bleu perimeter. For the commitments that apply, contact our team.
 {% endhint %}
 
 <details>
