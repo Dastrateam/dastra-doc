@@ -97,3 +97,11 @@ Aujourd'hui, le responsable reçoit une **notification** (dans Dastra et par e-m
 ## Les questions à sélection dynamique nécessitent-elles des droits particuliers pour les répondants ?
 
 Oui. Les types de questions **"Sélection dynamique simple"** et **"Sélection dynamique multiple"** affichent des listes d'objets issus directement de Dastra (actifs, traitements, parties prenantes, etc.). Pour que cette liste s'affiche, le répondant doit disposer des **droits de lecture** sur les objets correspondants dans Dastra. Un répondant externe sans compte Dastra ou sans les bonnes permissions ne pourra pas voir la liste.
+
+## Une question obligatoire soumise à une condition d'affichage est-elle toujours exigée ?
+
+Non. Une question obligatoire n'est exigée que lorsqu'elle est affichée. Si ses **Conditions d'affichage de la question** ne sont pas remplies, la question reste masquée et n'empêche pas de finaliser le questionnaire.
+
+Par exemple, la question « Quel est le nom du client ? » ne s'affiche que si la réponse à la question précédente est « Client ». Si vous activez **Réponse nécessaire pour la validation finale du questionnaire** sur cette question, le répondant doit la remplir uniquement lorsqu'il a choisi « Client ». Avec une autre réponse, ou si la question précédente est laissée vide, il peut cliquer sur **Finaliser le questionnaire** sans y répondre.
+
+La même règle s'applique à l'option **Justification de la réponse nécessaire pour la validation finale du questionnaire**.

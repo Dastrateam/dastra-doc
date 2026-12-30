@@ -95,3 +95,11 @@ Currently, the owner receives a **notification** (in Dastra and by email) when t
 ## Do dynamic selection questions require specific permissions for respondents?
 
 Yes. The **"Single dynamic selection"** and **"Multiple dynamic selection"** question types display lists of objects from Dastra (assets, processing activities, stakeholders, etc.). For this list to appear, the respondent must have **read access** to the corresponding objects in Dastra. An external respondent without a Dastra account, or without the appropriate permissions, will not be able to see the list.
+
+## Is a mandatory question with display conditions always required?
+
+No. A mandatory question is only required when it is displayed. If its **Question display conditions** are not met, the question stays hidden and does not prevent the questionnaire from being finalised.
+
+For example, the question "What is the name of the customer?" is displayed only if the answer to the previous question is "Customer". If you enable **Response required for validation** on this question, the respondent must answer it only when they have chosen "Customer". With any other answer, or if the previous question is left blank, they can click **Finalize questionnaire** without answering it.
+
+The same rule applies to the **Response justification required for validation** option.

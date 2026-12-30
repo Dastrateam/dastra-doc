@@ -315,6 +315,7 @@
 * [Beveiliging bij Dastra](security/general.md)
 * [Sterke authenticatie](security/mfa.md)
 * [Passkeys](security/passkey.md)
+* [Een fraudepoging herkennen](security/fraud.md)
 * [Kwaliteit van onze diensten](security/quality-of-service.md)
 * [Certificeringen](security/certifications.md)
 * [Dastra op Bleu (soevereine cloud)](security/bleu.md)

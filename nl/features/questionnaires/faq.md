@@ -101,3 +101,11 @@ Momenteel ontvangt de eigenaar een melding (in Dastra en per e-mail) wanneer de 
 ## Vereisen dynamische selectievragen specifieke machtigingen voor respondenten?
 
 Ja. De vraagtypen **Dynamische enkelvoudige selectie (actoren, beveiligingsmaatregelen...)** en **Dynamische meervoudige selectie (actoren, beveiligingsmaatregelen...)** tonen lijsten met objecten uit Dastra (activa, verwerkingsactiviteiten, actoren enzovoort). Om die lijst te zien moet de respondent leestoegang hebben tot de bijbehorende objecten in Dastra. Een externe respondent zonder Dastra-account, of zonder de juiste machtigingen, kan de lijst niet zien.
+
+## Is een verplichte vraag met weergavevoorwaarden altijd vereist?
+
+Nee. Een verplichte vraag is alleen vereist wanneer ze wordt weergegeven. Als niet aan de **Vereisten voor weergave van vragen** is voldaan, blijft de vraag verborgen en verhindert ze niet dat de vragenlijst wordt afgerond.
+
+Een voorbeeld: de vraag "Wat is de naam van de klant?" wordt alleen weergegeven als het antwoord op de vorige vraag "Klant" is. Als u **Respons nodig voor definitieve auditvalidatie** voor deze vraag inschakelt, moet de respondent haar alleen beantwoorden wanneer hij "Klant" heeft gekozen. Bij elk ander antwoord, of als de vorige vraag leeg blijft, kan hij op **De audit afronden** klikken zonder haar te beantwoorden.
+
+Dezelfde regel geldt voor de optie **Verantwoording van het antwoord voor de eindvalidatie van de vragenlijst**.

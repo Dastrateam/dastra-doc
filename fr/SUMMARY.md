@@ -323,6 +323,7 @@
 * [Sécurité chez Dastra](security/general.md)
 * [Authentification forte](security/mfa.md)
 * [Clés d'accès (passkeys)](security/passkey.md)
+* [Reconnaître une tentative de fraude](security/fraud.md)
 * [Qualité de nos services](security/quality-of-service.md)
 * [Certifications](security/certifications.md)
 * [Dastra sur Bleu (cloud souverain)](security/bleu.md)
