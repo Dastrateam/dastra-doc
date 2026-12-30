@@ -95,3 +95,11 @@ Derzeit erhält der Genehmiger eine **Benachrichtigung** (in Dastra und per E-Ma
 ## Erfordern Fragen mit dynamischer Auswahl besondere Berechtigungen für Befragte?
 
 Ja. Die Fragetypen **„Dynamischer Einfachauswahlschalter“** und **„Dynamischer Mehrfachauswahlschalter“** zeigen Listen von Objekten aus Dastra an (Assets, Verarbeitungstätigkeiten, Stakeholder usw.). Damit diese Liste erscheint, muss der Befragte **Lesezugriff** auf die entsprechenden Objekte in Dastra haben. Ein externer Befragter ohne Dastra-Konto oder ohne die passenden Berechtigungen kann die Liste nicht sehen.
+
+## Ist eine Pflichtfrage mit Anzeigebedingungen immer erforderlich?
+
+Nein. Eine Pflichtfrage ist nur erforderlich, wenn sie angezeigt wird. Sind ihre **Bedingungen für die Anzeige der Frage** nicht erfüllt, bleibt die Frage ausgeblendet und verhindert nicht den Abschluss des Fragebogens.
+
+Beispiel: Die Frage „Wie heißt der Kunde?“ wird nur angezeigt, wenn die Antwort auf die vorherige Frage „Kunde“ lautet. Aktivieren Sie bei dieser Frage **Erforderliche Antwort für die endgültige Validierung des Fragebogens**, muss der Befragte sie nur beantworten, wenn er „Kunde“ gewählt hat. Bei jeder anderen Antwort, oder wenn die vorherige Frage leer bleibt, kann er auf **Den Fragebogen abschließen** klicken, ohne sie zu beantworten.
+
+Dieselbe Regel gilt für die Option **Begründung der Antwort erforderlich für die endgültige Validierung des Fragebogens**.
