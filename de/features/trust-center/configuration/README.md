@@ -21,9 +21,11 @@ Die folgenden Abschnitte werden freigeschaltet, wenn die entsprechende Funktion 
 * **Fragebögen**: siehe [Fragebögen](questionnaires.md).
 * **Betroffenenanfragen**: siehe [Betroffenenanfragen](data-subject-requests.md).
 * **Dokumente**: siehe [Dokumente](attachments.md).
+* **Verarbeitungstätigkeiten**: siehe [Verarbeitungsverzeichnis](ropa.md).
 * **Compliance**: siehe [Das Compliance-Projekt anzeigen](#das-compliance-projekt-anzeigen) auf dieser Seite.
+* **Auftragsverarbeiter**: siehe [Auftragsverarbeiter](subprocessors.md).
 
-Die übrigen Funktionen werden mit einem Kontrollkästchen aktiviert, ohne eigenen Abschnitt: [Verarbeitungsverzeichnis](ropa.md), [Organigramm](org-chart.md), [Kontakte](contacts.md) und [KI-Systeme](ai-systems.md).
+Die übrigen Funktionen werden mit einem Kontrollkästchen aktiviert, ohne eigenen Abschnitt: [Organigramm](org-chart.md), [Kontakte](contacts.md) und [KI-Systeme](ai-systems.md).
 
 <figure><img src="../../../.gitbook/assets/trust-center-configuration-1.png" alt="Aktionsleiste der Bearbeitungsseite eines Trust Centers im Entwurf"><figcaption><p>Die Schaltflächen der Bearbeitungsseite eines Trust Centers im Entwurf</p></figcaption></figure>
 

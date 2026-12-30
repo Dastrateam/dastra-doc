@@ -1,112 +1,71 @@
 ---
 description: >-
-  The threat library helps identify and document the causes or events likely to
-  trigger a risk.
+  Document the threats that can trigger a risk, link them to risks and merge the
+  duplicates of the library.
 ---
 
 # Threats
 
-In Dastra, a threat represents the **triggering factor** of a risk:\
-it describes _how_ or _why_ a risk can materialize.
+In Dastra, a threat is the trigger of a risk: it describes how or why a risk can materialize. A threat carries no numerical assessment and is not directly linked to controls.
 
-Threats enrich risk analysis without making its assessment more complex.
+## Threats, risks and controls
 
-***
+The Dastra model follows a causal chain: a threat can trigger a risk, controls limit the occurrence or effects of the risk, and tests verify the effectiveness of the controls.
 
-## Threats, risks and controls: causal logic
+| Threat | Risk | Controls | Tests |
+| --- | --- | --- | --- |
+| No supervision of AI logs | Information leak through AI requests | Logging, supervision, awareness | Log checks, periodic audits |
 
-The Dastra model is based on a simple and readable chain:
+## List of threats
 
-> **Threat** > **Risk** > **Controls** > **Tests**
+**Compliance** > **Library** > **Threats** centralizes the identified threats. The table shows their name, their reference and their creation date; the linked risks column can be added with the column selector. The filters are **Requirements** and **Framework**. Reusing existing threats keeps terminology consistent from one risk to another.
 
-* A **threat** describes a situation, a behavior or an event
-* A **risk** describes the potential impact for the organization
-* **Controls** aim to limit the occurrence or the effects of the risk
-* **Tests** make it possible to verify the effectiveness of the controls
+<figure><img src="../../../.gitbook/assets/compliance-threats-1.png" alt="Threat library with the list of threats"><figcaption></figcaption></figure>
 
-Example:
+* **Create a threat** creates a threat. Its arrow offers **Import** (see [Import your data](../../general/import.md)).
+* Select rows to display the bulk actions, including **Edit fields...**, **Export** and **Merge**.
 
-* **Threat**: lack of monitoring of AI logs
-* **Risk**: information leakage through AI queries
-* **Controls**: logging, monitoring, awareness training
-* **Tests**: log review, periodic audits
-
-***
-
-## Threat library view
-
-<figure><img src="../../../.gitbook/assets/image-501.png" alt="Threat library with the list of threats"><figcaption></figcaption></figure>
-
-The threat library centralizes all the identified threats, with:
-
-* their name and reference,
-* their creation date,
-* filters to facilitate navigation.
-
-This view makes it possible to:
-
-* reuse existing threats,
-* ensure consistent terminology,
-* structure coherent risk scenarios.
-
-***
-
-## Creating and managing a threat
+## Create and edit a threat
 
 {% columns %}
 {% column %}
+Click **Create a threat** and fill in:
 
+* the **Threat name** (160 characters at most);
+* the **Reference** (required, 50 characters at most);
+* the **Description**, optional, which gives context to the threat.
 
-When creating or editing a threat, the user provides:
-
-* **the name of the threat**
-* **an internal reference**
-* an **optional description** used to contextualize the threat
+To edit a threat, click its row: the sheet opens, where the name is labeled **Name**.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-502.png" alt="Threat edit window"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-threats-2.png" alt="Threat sheet with the Linked risks button, the name, the reference and the description"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-The module is deliberately **lightweight**:\
-threats do not carry a quantified assessment and are not linked directly to controls.
+## Link threats to risks
 
-***
+The link between a threat and a risk is optional: a threat can contribute to several risks, and a risk can have several threats. You manage it from the threat or from the risk (see [Risks](risks.md)).
 
-## Association with risks
+{% columns %}
+{% column %}
+1. Open the sheet of the threat and click **Linked risks (n)**. A panel lists the risks already linked.
+2. Click **Link risks**, select the risks, then confirm.
+3. To remove a link, click the icon of the row (tooltip **Detach**) and confirm. Only the link is deleted.
 
-A threat is associated with **one or more risks**.
+The **Linked risks** button exists in the library, in the **Threats** tab of a framework and in the **Threats** tab of a project. In read-only mode, the **Link risks** button and the detach icon are hidden.
+{% endcolumn %}
 
-This association makes it possible to:
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-threats-3.png" alt="Linked risks panel of a threat with the Link risks button"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
-* precisely document risk scenarios,
-* improve the understanding of causes,
-* strengthen the consistency of the overall analysis.
+## Merge threats
 
-The same threat can contribute to several risks, and vice versa.
+The threat library is merged like the risk library. Merging only exists in the library: the **⋯** menu of the sheet is not offered in a project.
 
-***
+1. Select 2 to 29 threats, then click **Merge** in the bulk actions. The action only appears with fewer than 30 rows selected. In the sheet of a threat, use **⋯** > **Merge**.
+2. In the **Merging tool**, choose the **Reference version** and the fields to carry over.
 
-## Why use threats
-
-Using threats makes it possible to have:
-
-* a finer and more realistic analysis of risks,
-* better traceability of scenarios,
-* clearer communication with stakeholders (CISO, DPO, business teams).
-
-Threats complement the analysis without adding to the operational management burden.
-
-***
-
-## Merging threats
-
-The threat library merges like the risk library: select at least two threats, then click **Merge** in the bulk actions, or in the edit window of a threat. Choose the **reference version** and the fields to carry over (see [Controls](controls.md)). The merge is irreversible.
-
-***
-
-## Summary
-
-Threats are a **clarification tool**.\
-They make it possible to better understand **the origin of risks**, and therefore to better justify the controls that are in place.
+It works the same way as for controls (see [Controls](controls.md)). The merge is irreversible. **⋯** > **Delete** deletes the threat.

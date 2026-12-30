@@ -32,6 +32,7 @@ Open **Data inventory** > **Repositories** > **Stakeholders**. You can:
 | | **Stakeholder owner** | The user in charge of the stakeholder. |
 | | **Description/Biography**, **Website url** | A free description and the address of the website. |
 | | **Company registration number** | Company only. When the SIRET integration is enabled, you can search the SIRET database and the address is filled in for you. |
+| | **Privacy policy url** | New in 3.0.1: the web address of the privacy policy of the stakeholder, at most 255 characters. The field is also in the import and the export, and the column of the same name is available in **Customize columns**. The portal presents it as a link in the [subprocessors](../../trust-center/configuration/subprocessors.md) tab of a Trust Center. |
 | | **Address** | **Country**, **Address**, **City**, **Postcode** and **State/Province/Region**. |
 | | **Contact details** | **Contact name**, **Contact job title**, **Contact email** and **Contact phone number**. |
 | **Subsequent processors** | | The sub-processors of the stakeholder, often named in the DPA. Select them in the list or create them, then enter the **Data location country** and a description for each. This maps the whole subcontracting chain. |
@@ -64,6 +65,7 @@ From a selection, the bulk actions include **Link to data processing**, **Send q
 
 * In a processing activity, a stakeholder can be a data controller, a joint controller, a processor or another recipient. See [Stakeholders](../../ropa/activity/stakeholders.md) and [Recipients](../../ropa/activity/recipients/README.md) of the activity.
 * As the **Publisher** of an asset. See [Assets](assets.md).
+* As a subprocessor displayed in a Trust Center. See [Subprocessors](../../trust-center/configuration/subprocessors.md).
 * In contracts, data breaches, risks and questionnaires.
 
 {% hint style="warning" %}

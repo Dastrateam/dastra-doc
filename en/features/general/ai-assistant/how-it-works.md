@@ -93,7 +93,7 @@ Microsoft Azure maintains an automated mechanism for detecting potentially abusi
 This retention remains exceptional and does not apply to normal platform usage. For more details, see the [Microsoft documentation on Azure Direct Models data privacy](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/data-privacy).
 
 {% hint style="warning" %}
-**Bleu offer.** This section describes Azure and does not apply to Bleu: requests are processed by Mistral AI, under its own terms. For the commitments that apply, refer to your Dastra contract or contact our team.
+**Bleu offer.** This section describes Azure and does not apply to Bleu: requests are processed by Mistral AI, under its own terms. For the commitments that apply, contact our team.
 {% endhint %}
 
 ***

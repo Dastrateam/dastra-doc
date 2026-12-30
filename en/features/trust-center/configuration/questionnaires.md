@@ -45,7 +45,7 @@ To highlight a questionnaire, click its pin icon. Pinned questionnaires always a
 
 ## Impact of the organizational unit on responses
 
-Visitors of your Trust Center can answer all the questionnaires made available to them. Responses are saved in the Questionnaires module and attached to the Trust Center's organizational unit (see [Homepage and general configuration](home.md)).
+Visitors of your Trust Center can answer all the questionnaires made available to them. Responses are saved in the Questionnaires module and attached to the Trust Center's organizational unit (see [Homepage and general configuration](home.md)). As with a share link, each visitor states the organization they are answering for, and the response is named after that organization, followed by their name (see [What the respondent sees](../../questionnaires/schedule.md#what-the-respondent-sees)).
 
 {% hint style="info" %}
 To work in a Trust Center, a questionnaire must have link sharing enabled. If it does not, link sharing is enabled automatically when you add the questionnaire. It can no longer be disabled while the questionnaire is in a Trust Center.

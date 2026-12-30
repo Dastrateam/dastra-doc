@@ -1,6 +1,6 @@
 # Cas d'usage de l'API
 
-Cette page donne trois exemples en Python sur les demandes d'exercice de droits : joindre un fichier à une demande, envoyer au demandeur un message avec ce fichier, et lister les nouvelles demandes. Les exemples utilisent la bibliothèque `requests` et s'authentifient avec l'en-tête `X-API-Key` (voir [Authentification](authentication.md)).
+Cette page donne quatre exemples en Python sur les demandes d'exercice de droits : joindre un fichier à une demande, envoyer au demandeur un message avec ce fichier, lister les nouvelles demandes et filtrer sur le nom de l'unité organisationnelle. Les exemples utilisent la bibliothèque `requests` et s'authentifient avec l'en-tête `X-API-Key` (voir [Authentification](authentication.md)).
 
 ```sh
 pip install requests
@@ -92,5 +92,33 @@ def list_new_requests():
 for request in list_new_requests():
     print(request["id"], request["title"])
 ```
+
+## 4. Filtrer sur le nom de l'unité organisationnelle
+
+Le paramètre `filters` d'une liste accepte une condition au format JSON. Pour retrouver les demandes dont l'unité organisationnelle porte un nom qui contient un texte, filtrez sur le champ `Area.Label` :
+
+| Champ | Valeurs |
+| --- | --- |
+| `field` | `Area.Label` |
+| `operator` | `contains`, `doesNotContains`, `equal` ou `notEqual` |
+| `value` | Le texte à comparer, obligatoire : une condition sans valeur est ignorée et la liste est renvoyée sans ce filtre. |
+
+La comparaison ne tient compte ni des majuscules, ni des accents, et porte sur le seul nom de l'unité rattachée à la demande. Le résultat est le même que dans les filtres avancés de l'application (voir [Filtres avancés](../features/general/filters.md)).
+
+```python
+import json
+
+def list_requests_of_unit(name_part):
+    condition = {"field": "Area.Label", "operator": "contains", "value": name_part}
+    response = requests.get(
+        f"{API_URL}/v1/ws/{WORKSPACE_ID}/DataSubjectRequests",
+        headers=HEADERS,
+        params={"filters": json.dumps(condition), "size": 50},
+    )
+    response.raise_for_status()
+    return response.json()["items"]
+```
+
+La même condition fonctionne sur les autres listes de l'API qui exposent l'unité organisationnelle, par exemple `/v1/ws/{workspaceId}/DataProcessings` ou `/v1/ws/{workspaceId}/Assets`.
 
 La liste complète des points d'accès et de leurs paramètres se trouve dans la [référence de l'API](https://api.dastra.eu/swagger/index.html).

@@ -8,14 +8,9 @@ description: >-
 
 Un projet de conformité suit l'application d'un ou plusieurs frameworks sur un périmètre de votre organisation. Il regroupe les exigences, les contrôles, les tests, les risques et les audits, et avance par phases, du cadrage à l'audit final.
 
-Cette page présente la création d'un projet, ses six phases, l'assistant de phase et la navigation. Le détail de chaque phase est décrit dans les pages suivantes :
+Cette page présente la création d'un projet, ses six phases, l'assistant de phase et la navigation. Le détail de chaque phase est décrit dans les pages suivantes.
 
-* [Conception du projet](design.md) : frameworks, exigences, contrôles et risques à importer ;
-* [Implémentation du projet](implement.md) : tests, évaluation des risques, connecteurs ;
-* [Surveillance de la conformité](monitoring.md) : preuves, campagnes de tests, export de la déclaration d'applicabilité ;
-* [Audits](audits.md) : audits internes et audits finaux.
-
-Pour un parcours complet d'un projet de certification, voir l'[exemple du projet ISO 27001](../../../examples/iso-27001-project.md).
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Conception du projet</strong></td><td>Frameworks, exigences, contrôles et risques à importer.</td><td><a href="design.md">design.md</a></td></tr><tr><td><strong>Implémentation du projet</strong></td><td>Tests, évaluation des risques, connecteurs.</td><td><a href="implement.md">implement.md</a></td></tr><tr><td><strong>Surveillance de la conformité</strong></td><td>Preuves, campagnes de tests, export de la déclaration d'applicabilité.</td><td><a href="monitoring.md">monitoring.md</a></td></tr><tr><td><strong>Audits</strong></td><td>Audits internes et audits finaux, notation et non-conformités.</td><td><a href="audits.md">audits.md</a></td></tr><tr><td><strong>Exemple du projet ISO 27001</strong></td><td>Un parcours complet de projet de certification.</td><td><a href="../../../examples/iso-27001-project.md">../../../examples/iso-27001-project.md</a></td></tr></tbody></table>
 
 ## Accéder aux projets
 
@@ -58,6 +53,14 @@ La phase **Exigences** correspond à la page [Conception du projet](design.md) :
 
 <figure><img src="../../../.gitbook/assets/compliance-projects-overview-1.png" alt="Vue d'ensemble d'un projet avec les six phases, l'assistant et la liste des frameworks"><figcaption></figcaption></figure>
 
+### Lire la carte d'un framework
+
+Sur la vue d'ensemble, chaque framework du projet apparaît sous forme de carte :
+
+* le graphique **Conformité** et le lien **Afficher l'audit actuel** ;
+* les graphiques **Contrôles** et **Tests**, avec la part des contrôles et des tests réussis ;
+* pour un framework à méthode de notation par score, un badge `x / échelle` : vert si la cible est atteinte, rouge sinon, gris sans cible (voir [Notation et non-conformités](audits.md#notation-et-non-conformites)).
+
 ### Changer de phase
 
 Les phases ne sont pas verrouillées : vous pouvez passer à n'importe laquelle, en avant comme en arrière.
@@ -98,7 +101,7 @@ Le menu latéral d'un projet rappelle le périmètre, le titre (modifiable en cl
 | **Contrôles & tests** | **Contrôles**, **Tests**, **Campagnes de test** |
 | **Risques** | **Risques**, **Menaces** |
 
-Les boutons de tâches et de commentaires du menu permettent de suivre le projet avec les autres utilisateurs. Le menu **⋯** propose :
+Les boutons de tâches et de commentaires du menu servent à suivre le projet avec les autres utilisateurs. Le menu **⋯** propose :
 
 * **Paramètres** : modifier le titre, la description et le périmètre ;
 * **Historique** : consulter les modifications du projet ;
@@ -107,7 +110,7 @@ Les boutons de tâches et de commentaires du menu permettent de suivre le projet
 
 ## Suivre vos tâches
 
-Le groupe **Mes tâches** du menu latéral réunit, tous projets confondus, ce qui vous est attribué. C'est l'espace de travail quotidien des propriétaires de tests et des auditeurs. Un utilisateur qui n'a pas accès à la liste des projets arrive directement sur **Mes tests** en ouvrant **Conformité**.
+Le groupe **Mes tâches** du menu latéral réunit, tous projets confondus, ce qui vous est attribué. C'est là que travaillent au quotidien les propriétaires de tests et les auditeurs. Un utilisateur qui n'a pas accès à la liste des projets arrive directement sur **Mes tests** en ouvrant **Conformité**.
 
 | Vue | Contenu |
 | --- | --- |
@@ -121,4 +124,4 @@ Voir aussi [Validation des tests](monitoring.md#validation-des-tests).
 
 ## Afficher un projet dans le Trust Center
 
-Le Trust Center peut afficher une synthèse de tous les frameworks d'un projet de conformité, avec les informations du dernier audit et les pièces jointes associées. L'option s'active dans la configuration du Trust Center : voir [Paramétrer votre Trust center](../../trust-center/configuration/README.md).
+Le Trust Center peut afficher une synthèse de tous les frameworks d'un projet de conformité, avec les informations du dernier audit et les pièces jointes associées. L'option s'active dans la configuration du Trust Center : voir [Paramétrer votre Trust Center](../../trust-center/configuration/README.md).

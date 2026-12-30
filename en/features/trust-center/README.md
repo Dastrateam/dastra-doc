@@ -19,6 +19,7 @@ You choose the features to display among the following:
 * [Record of processing activities](configuration/ropa.md) (optional, requires the [Record of processing activities](../ropa/README.md) feature)
 * [AI systems](configuration/ai-systems.md) (optional, requires the AI systems module in your subscription)
 * [Display the compliance project](configuration/README.md#display-the-compliance-project) (optional, requires the [Compliance](../compliance/README.md) feature)
+* [Subprocessors](configuration/subprocessors.md) (optional)
 
 The homepage is optional. Quick links, the welcome message and the Contacts section are shown on that page: without it, they do not appear in the portal.
 

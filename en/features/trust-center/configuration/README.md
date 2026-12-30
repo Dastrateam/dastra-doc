@@ -21,9 +21,11 @@ The following sections unlock when the matching feature is checked in **Configur
 * **Questionnaires**: see [Questionnaires](questionnaires.md).
 * **Data subject requests**: see [Data subject requests](data-subject-requests.md).
 * **Attachments**: see [Attachments](attachments.md).
+* **Record of processing activities**: see [Record of processing activities](ropa.md).
 * **Compliance**: see [Display the compliance project](#display-the-compliance-project) on this page.
+* **Subprocessors**: see [Subprocessors](subprocessors.md).
 
-The other features are turned on with a checkbox, without a dedicated section: [Record of processing activities](ropa.md), [Organizational chart](org-chart.md), [Contacts](contacts.md) and [AI systems](ai-systems.md).
+The other features are turned on with a checkbox, without a dedicated section: [Organizational chart](org-chart.md), [Contacts](contacts.md) and [AI systems](ai-systems.md).
 
 <figure><img src="../../../.gitbook/assets/trust-center-configuration-1.png" alt="Action bar of the editing page of a draft Trust Center"><figcaption><p>The buttons of the editing page of a draft Trust Center</p></figcaption></figure>
 

@@ -28,7 +28,7 @@ The page has three tabs:
 ## Create an API key
 
 1. In the **API keys** tab, click **Create a new Api key**.
-2. Enter the **Name** of the key.
+2. Enter the **Label** of the key.
 3. To restrict the key to one workspace, choose it in **Select a specific workspace**. If you choose none, the key applies to **All workspaces**.
 4. Choose the **Expiration**: **Unlimited**, 30 days, 180 days, 365 days or **Custom date**.
 5. For **Give this api key full permissions?**, answer **Yes** for a key without restrictions, or **No** to tick only the permissions the key can use.

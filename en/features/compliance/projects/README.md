@@ -8,14 +8,9 @@ description: >-
 
 A compliance project tracks how one or more frameworks are applied to a scope of your organization. It groups requirements, controls, tests, risks and audits, and moves forward in phases, from scoping to the final audit.
 
-This page covers creating a project, its six phases, the phase assistant and navigation. Each phase is described in detail on the following pages:
+This page covers creating a project, its six phases, the phase assistant and navigation. Each phase is described in detail on the following pages.
 
-* [Project design](design.md): frameworks, requirements, controls and risks to import;
-* [Project implementation](implement.md): tests, risk assessment, connectors;
-* [Compliance monitoring](monitoring.md): evidence, test campaigns, statement of applicability export;
-* [Audits](audits.md): internal audits and final audits.
-
-For a complete walk-through of a certification project, see the [ISO 27001 project example](../../../examples/iso-27001-project.md).
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Project design</strong></td><td>Frameworks, requirements, controls and risks to import.</td><td><a href="design.md">design.md</a></td></tr><tr><td><strong>Project implementation</strong></td><td>Tests, risk assessment, connectors.</td><td><a href="implement.md">implement.md</a></td></tr><tr><td><strong>Compliance monitoring</strong></td><td>Evidence, test campaigns, statement of applicability export.</td><td><a href="monitoring.md">monitoring.md</a></td></tr><tr><td><strong>Audits</strong></td><td>Internal audits and final audits, scoring and non-conformities.</td><td><a href="audits.md">audits.md</a></td></tr><tr><td><strong>ISO 27001 project example</strong></td><td>A complete walk-through of a certification project.</td><td><a href="../../../examples/iso-27001-project.md">../../../examples/iso-27001-project.md</a></td></tr></tbody></table>
 
 ## Open the projects
 
@@ -55,6 +50,14 @@ A project goes through six phases. The current phase is highlighted on the overv
 | **Final audit** | Perform the certification audit on each framework you have implemented. | [Audits](audits.md) |
 
 <figure><img src="../../../.gitbook/assets/compliance-projects-overview-1.png" alt="Project overview with the six phases, the assistant and the list of frameworks"><figcaption></figcaption></figure>
+
+### Read a framework card
+
+On the overview, each framework of the project appears as a card:
+
+* the **Compliance** chart and the **View current audit** link;
+* the **Controls** and **Tests** charts, with the share of passing controls and tests;
+* for a framework with a scored method, a badge `x / scale`: green if the target is reached, red if not, gray without a target (see [Scoring and non-conformities](audits.md#scoring-and-non-conformities)).
 
 ### Change phase
 
@@ -105,7 +108,7 @@ The task and comment buttons of the menu let you follow the project with other u
 
 ## Follow your tasks
 
-The **My tasks** group of the side menu gathers what is assigned to you, across all projects. It is the daily workspace of test owners and auditors. A user who cannot open the project list lands directly on **My tests** when opening **Compliance**.
+The **My tasks** group of the side menu gathers what is assigned to you, across all projects. This is where test owners and auditors work day to day. A user who cannot open the project list lands directly on **My tests** when opening **Compliance**.
 
 | View | Content |
 | --- | --- |
@@ -115,8 +118,8 @@ The **My tasks** group of the side menu gathers what is assigned to you, across 
 | **My audits** | The audits where you are an auditor. Click an audit to assess it. |
 | **My test campaigns** | The test campaigns, which you can filter by status and by framework. |
 
-See also [Validate tests](monitoring.md#validating-tests).
+See also [Validate tests](monitoring.md#validate-tests).
 
-## Display a project in the Trust center
+## Display a project in the Trust Center
 
-The Trust center can display a summary of all the frameworks of a compliance project, with the information of the latest audit and the related attachments. The option is enabled in the Trust center configuration: see [Configure your Trust center](../../trust-center/configuration/README.md).
+The Trust Center can display a summary of all the frameworks of a compliance project, with the information of the latest audit and the related attachments. The option is enabled in the Trust Center configuration: see [Configure your Trust Center](../../trust-center/configuration/README.md).

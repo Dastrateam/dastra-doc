@@ -19,6 +19,7 @@ U kiest de functies die u wilt tonen uit de volgende lijst:
 * [Verwerkingsregister](configuration/ropa.md) (optioneel, vereist de functie [Verwerkingsregister](../ropa/README.md))
 * [AI-systemen](configuration/ai-systems.md) (optioneel, vereist de module AI-systemen in uw abonnement)
 * [Het conformiteitsproject weergeven](configuration/README.md#het-conformiteitsproject-weergeven) (optioneel, vereist de functie [Conformiteit](../compliance/README.md))
+* [Subverwerkers](configuration/subprocessors.md) (optioneel)
 
 De startpagina is optioneel. Snelle links, het welkomstbericht en het onderdeel Contacten worden op die pagina getoond: zonder startpagina verschijnen ze niet in het portaal.
 

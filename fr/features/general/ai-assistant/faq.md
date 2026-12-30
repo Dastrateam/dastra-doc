@@ -9,7 +9,7 @@ description: >-
 ## Confidentialité et données
 
 {% hint style="warning" %}
-**Offre Bleu.** Les réponses de cette section qui décrivent Azure (hébergement des modèles, non-entraînement, conservation des prompts, détection des abus, sous-traitant de rang 2) ne s'appliquent pas à [Bleu](../../../security/bleu.md) : les fonctions d'IA y sont exécutées par Mistral AI, société française hors du périmètre Bleu. Pour les engagements contractuels applicables, référez-vous à votre contrat Dastra ou contactez notre équipe.
+**Offre Bleu.** Les réponses de cette section qui décrivent Azure (hébergement des modèles, non-entraînement, conservation des prompts, détection des abus, sous-traitant de rang 2) ne s'appliquent pas à [Bleu](../../../security/bleu.md) : les fonctions d'IA y sont exécutées par Mistral AI, société française hors du périmètre Bleu. Pour les engagements applicables, contactez notre équipe.
 {% endhint %}
 
 <details>
@@ -124,7 +124,7 @@ Avec un fournisseur d'IA personnalisé, les garanties Azure décrites dans cette
 
 L'application ne propose pas d'interrupteur pour désactiver l'assistant IA : sa disponibilité dépend de l'offre de votre organisation. Les fonctionnalités IA sont activées module par module (traitements et référentiels, conformité, risques, violations, questionnaires, contrats, exercices de droits, analyses). Dans un module que votre offre n'inclut pas, les boutons IA sont grisés. Pour modifier ce périmètre, contactez notre équipe. Pour tenir Dastra AI à l'écart de certains utilisateurs, retirez la permission **Agent IA conversationnel** de leur rôle.
 
-Un seul réglage est à la main des administrateurs : l'**Analyse IA automatique des preuves**, activée par défaut, que vous désactivez par espace de travail dans **Réglages espace de travail** > **Conformité**.
+Un seul réglage est à la main des administrateurs : l'**Analyse IA automatique des preuves**, qui dépend de l'abonnement IA du module Conformité. Elle est activée par défaut dans les espaces de travail créés depuis la version 2.0.3 ; dans un espace plus ancien, elle reste désactivée tant qu'un administrateur ne l'active pas. Vous la réglez par espace de travail dans **Réglages espace de travail** > **Conformité**.
 
 </details>
 

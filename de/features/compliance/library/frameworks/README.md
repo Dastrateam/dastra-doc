@@ -1,53 +1,55 @@
 ---
 description: >-
-  Erstellen Sie Ihr eigenes Compliance-Framework oder importieren Sie ein von
-  Dastra erstelltes Framework
+  Durchsuchen Sie die Frameworks der Bibliothek, öffnen Sie ihre Seite und
+  wählen Sie, wie Sie eines erstellen: Vorlage, Datei oder eigene Erstellung.
 ---
 
 # Frameworks
 
-Die Seite **Frameworks** der Bibliothek ist der Einstiegspunkt in den Compliance-Ansatz von Dastra.\
-Ein Framework stellt ein **strukturiertes Compliance-Framework** dar (z. B. DSGVO, E-Privacy, KI-Verordnung), das Anforderungen, Kontrollen, Risiken und Bedrohungen zusammenführt.\
-Diese Frameworks dienen als **gemeinsame Grundlage**, um Ihre Compliance-Projekte aufzubauen, Ihre Vorgehensweisen zu vereinheitlichen und eine lückenlose Nachvollziehbarkeit zwischen regulatorischen Pflichten, operativen Kontrollen und Risikomanagement sicherzustellen.
+Ein Framework fasst Anforderungen, Kontrollen, Risiken und Bedrohungen zusammen. Anschließend fügen Sie es Ihren Compliance-Projekten hinzu. Es trägt außerdem eine [Bewertungsmethode](scoring.md), die festlegt, wie Auditoren seine Anforderungen bewerten.
 
-***
+## Liste der Frameworks
 
-## 1. Seitenmenü der Compliance-Bibliothek
+Öffnen Sie **Compliance** > **Bibliothek** > **Frameworks**. Die Liste zeigt die Frameworks Ihrer Organisation: die, die Sie erstellt haben, die, die Sie aus einer Dastra-Vorlage importiert haben, und die, die Sie aus einer Datei importiert haben.
 
-<div align="center"><figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="Liste der Frameworks der Bibliothek mit dem Seitenmenü und der Anzeige der verwendeten Frameworks"><figcaption></figcaption></figure></div>
+<figure><img src="../../../../.gitbook/assets/compliance-library-frameworks-1.png" alt="Liste der Frameworks der Bibliothek mit dem Seitenmenü und der Anzeige der genutzten Frameworks"><figcaption></figcaption></figure>
 
-Das Seitenmenü gruppiert die Objekte der Bibliothek in zwei Gruppen, mit der Anzahl der Elemente jedes Eintrags:
+Verwenden Sie die Suche und die Filter **Status** (Entwurf oder veröffentlicht) und **Sprache des Frameworks**. **Papierkorb anzeigen** zeigt die Frameworks, die in den Papierkorb verschoben wurden.
 
-* Gruppe **Compliance**:
-  * **Frameworks**: Compliance-Frameworks (zentrale Bibliothek). Die Kapitel und Anforderungen, die ein Framework strukturieren, werden auf der Seite des Frameworks angezeigt
-  * **Kontrollen**: das zentrale Element, das Anforderungen, Tests und Risiken verbindet
-  * **Tests**: Überprüfungen, die die Wirksamkeit einer Kontrolle belegen
-* Gruppe **Risiken**:
-  * **Risiken**: Grundlage für die Risikobewertung und -überwachung
-  * **Bedrohungen**: Ereignisse oder Szenarien, die ein Risiko eintreten lassen können
+Jede Karte zeigt:
 
-Am unteren Rand des Menüs zeigt die Anzeige **Verwendete Frameworks** Ihren Verbrauch an Framework-Guthaben.
+* das Logo und den Namen des Frameworks;
+* **Version n** und, bei einer Entwurfsversion, das Badge **Entwurf**;
+* das Badge **Update verfügbar**, wenn eine neuere Version der Quellvorlage existiert (siehe [Framework-Versionen](versions.md));
+* die Anzahl der Anforderungen, Kontrollen, Tests und Risiken.
 
-***
+Das Kartenmenü bietet **Details**, **Bearbeiten** und **Exportieren**. Ist die Bibliothek leer, bietet die Seite direkt **Ein Framework importieren** und **Ein Framework erstellen** an.
 
-## 2. Liste der Frameworks
+Unten im Seitenmenü zeigt die Anzeige der genutzten Frameworks Ihren Verbrauch an Guthaben. Das Kontingent gilt für die gesamte Organisation, nicht pro Mandant. Die Versionen eines Frameworks verbrauchen kein Guthaben.
 
-Der zentrale Bereich zeigt die Liste der in Ihrer Umgebung verfügbaren Frameworks:
+## Ein Framework erstellen und weiterentwickeln
 
-* Von Ihrer Organisation erstellte Frameworks
-* Aus der Dastra-Bibliothek importierte Frameworks
-* Anzahl der Frameworks in Ihrem Kontingent (das Kontingent gilt auf Kontoebene und nicht pro Mandant)
-* Filter nach Status (Entwurf, veröffentlicht usw.)
+Klicken Sie auf **Ein Framework erstellen**: Das Fenster bietet an, von einer Vorlage auszugehen, von Grund auf zu beginnen oder eine Datei zu importieren. Die folgenden Seiten beschreiben jede Methode sowie Versionen und Bewertung.
 
-* Nummer der aktuellen Version jedes Frameworks und, bei einem aus einer Vorlage erstellten Framework, das Badge **Update verfügbar**, wenn eine neuere Version des Quellreferenzwerks vorliegt (siehe [Framework-Versionen](versions.md))
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Import und Dastra-Vorlagen</strong></td><td>Von einer Vorlage der Bibliothek ausgehen oder eine JSON- oder Excel-Datei importieren.</td><td><a href="import.md">import.md</a></td></tr><tr><td><strong>Benutzerdefiniertes Framework erstellen</strong></td><td>Ihr eigenes Framework Kapitel für Kapitel aufbauen.</td><td><a href="custom.md">custom.md</a></td></tr><tr><td><strong>Framework-Versionen</strong></td><td>Ein Framework weiterentwickeln, ohne die Projekte zu ändern, die es verwenden.</td><td><a href="versions.md">versions.md</a></td></tr><tr><td><strong>Bewertungsmethode</strong></td><td>Festlegen, wie Anforderungen in Audits bewertet werden, und die Schwellenwerte setzen.</td><td><a href="scoring.md">scoring.md</a></td></tr></tbody></table>
 
+## Seite des Frameworks
 
+Klicken Sie auf eine Karte, um die Seite des Frameworks zu öffnen.
 
-Ist noch kein Framework vorhanden, bietet Dastra direkt an:
+<figure><img src="../../../../.gitbook/assets/compliance-frameworks-1.png" alt="Seite eines Frameworks mit ihren Tabs, den Schaltflächen Veröffentlichen und Bearbeiten und dem Menü Aktionen"><figcaption></figcaption></figure>
 
-* [**Ein Framework importieren**](import.md)
-* [**Ein Framework erstellen**](custom.md)
+Unter dem Namen zeigt die Seite die Version, den Hinweis **Aktuelle Version** und den Status. Der Name und das Logo lassen sich direkt im Kopf bearbeiten.
 
-{% hint style="info" %}
-Denken Sie daran, dass das Kontingent für die gesamte Organisation gilt und nicht pro Mandant. Behalten Sie Ihre Nutzung im Blick, um die Grenzen nicht zu erreichen. Die Versionen eines Frameworks werden nicht gesondert gezählt: Das Erstellen oder Importieren einer Version verbraucht kein Framework-Guthaben.
-{% endhint %}
+Die Schaltflächen oben rechts sind:
+
+* **Veröffentlichen** oder **Veröffentlichung abbrechen**, je nach Status;
+* **Bearbeiten**, das den Editor des Frameworks öffnet. Bei einer veröffentlichten Version, deren Anforderungen gesperrt sind, ist die Schaltfläche deaktiviert: Erstellen Sie eine Version, um sie weiterzuentwickeln;
+* **Aktionen**: **Exportieren** (PDF, Word, Excel, JSON, HTML oder Markdown), **Duplizieren** und **In den Papierkorb verschieben**. Im Papierkorb bietet das Menü **Wiederherstellen** und **Löschen**.
+
+Die Tabs zeigen den Inhalt des Frameworks:
+
+* **Anforderungen**: der Baum der Kapitel und Anforderungen, schreibgeschützt;
+* **Kontrollen**, **Tests**, **Risiken** und **Bedrohungen**: die dem Framework zugeordneten Objekte (siehe [Kontrollen](../controls.md), [Tests](../tests.md), [Risiken](../risks.md) und [Bedrohungen](../threats.md));
+* **Details**: die Karten **Allgemeine Informationen** (Status, Sprache, Website, Beschreibung), **Bewertungsmethode** und **Versionsinformationen**;
+* **Versionen**: der Versionsverlauf.

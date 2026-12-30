@@ -38,7 +38,7 @@ Als u over een kolomkop beweegt, ziet u de aanvullende uitleg bij de kolom, wann
 
 ## Aangepaste weergaven
 
-Een aangepaste weergave bewaart de huidige staat van uw filters en uw kolomselectie onder een naam. De weergaveselector staat linksboven in elke lijst: hij toont **Alle elementen**, of de naam van de actieve weergave gevolgd door een sterretje als u die hebt gewijzigd zonder op te slaan.
+Een aangepaste weergave bewaart de huidige staat van uw filters en uw kolomselectie onder een naam. De weergaveselector staat linksboven in elke lijst: hij toont **Standaardweergave**, of de naam van de actieve weergave gevolgd door een sterretje als u die hebt gewijzigd zonder op te slaan.
 
 Een weergave maakt u zo aan:
 
@@ -48,7 +48,7 @@ Een weergave maakt u zo aan:
 
 <figure><img src="../../.gitbook/assets/general-filters-2.png" alt="Geopende selector voor aangepaste weergaven met Alle elementen, Mijn weergaven, Gedeelde weergaven en Sla de aangepaste weergave op"><figcaption><p>De selector voor aangepaste weergaven</p></figcaption></figure>
 
-De selector toont **Alle elementen**, die filters en kolommen opnieuw instelt, uw eigen weergaven onder **Mijn persoonlijke mening** en de weergaven van uw collega's onder **Gedeelde weergaven**. Beweeg over een weergave om die te bewerken (potlood) of te verwijderen (prullenbak). Wanneer de actieve weergave is gewijzigd, vervangt de optie **Bijwerken** met de naam van de weergave de weergave door de huidige filters en kolommen.
+De selector toont **Standaardweergave**, die filters en kolommen opnieuw instelt, uw eigen weergaven onder **Mijn persoonlijke mening** en de weergaven van uw collega's onder **Gedeelde weergaven**. Beweeg over een weergave om die te bewerken (potlood) of te verwijderen (prullenbak). Wanneer de actieve weergave is gewijzigd, vervangt de optie **Bijwerken** met de naam van de weergave de weergave door de huidige filters en kolommen.
 
 Om een weergave te delen met de andere gebruikers van uw werkruimte, schakelt u bij het opslaan **Deel deze aangepaste weergave met andere gebruikers** in. Deze optie wordt alleen aangeboden aan gebruikers met geavanceerde toegang, die ook als enige een gedeelde weergave kunnen bewerken of verwijderen.
 
@@ -88,11 +88,30 @@ Deze filter toont alle verzoeken met status "In progress" en prioriteit "High", 
 Een groep kan geen andere groep bevatten en een filter bevat maximaal 10 voorwaarden. Filters en aangepaste weergaven die vóór de groepen zijn aangemaakt, blijven bruikbaar.
 {% endhint %}
 
+## Filteren op de naam van een organisatorische eenheid
+
+In de voorwaardeneditor (**Filter toevoegen**) wijst het veld **Organisatorische eenheid** de eenheid zelf aan: u kiest ze in het organigram. Om alle eenheden tegelijk te bereiken waarvan de naam een term deelt (een merk, een dochteronderneming, een afdeling), gebruikt u in plaats daarvan het veld **Organisatorische eenheid / Naam**. Het staat in de groep **Relaties** van de veldenlijst.
+
+1. Klik op **Filter toevoegen** en daarna op **Voeg een voorwaarde toe**.
+2. Kies het veld **Organisatorische eenheid / Naam**. De zoekfunctie van de veldenlijst vindt het met een woord van zijn label.
+3. Kies de operator: **Gelijk aan**, **Anders dan**, **Bevat**, **Bevat niet**, **Is leeg** of **Is niet leeg**.
+4. Voer de te zoeken tekst in. De voorwaarde is niet van toepassing zolang ze leeg is.
+
+De zoekopdracht negeert hoofdletters en accenten: "regie" vindt de eenheid "Régie Sud". De tekst kan overal in de naam staan en alleen de naam van de eenheid die aan het item is gekoppeld, wordt vergeleken, niet de namen van de bovenliggende eenheden.
+
+<figure><img src="../../.gitbook/assets/filters-org-unit-1.png" alt="Editor van de geavanceerde filters met een voorwaarde Organisatorische eenheid / Naam, operator Bevat" width="658"><figcaption><p>Een voorwaarde op de naam van de organisatorische eenheid</p></figcaption></figure>
+
+Het veld is beschikbaar in de geavanceerde filters van de lijsten die het veld **Organisatorische eenheid** aanbieden: verwerkingsactiviteiten, AI-systemen, activa, stakeholders, contracten en contractregels, datalekken, verzoeken van betrokkenen, taken, risicobeoordelingen en antwoorden op vragenlijsten. Het combineert met de andere voorwaarden en met groepen van voorwaarden, en een aangepaste weergave slaat het samen met de andere filters op. Het dient alleen om te filteren: het verschijnt niet in **Kolommen aanpassen**.
+
+In de lijsten waar de organisatorische eenheid optioneel is (activa, stakeholders, risicobeoordelingen), worden items zonder eenheid door geen van de operatoren **Gelijk aan**, **Anders dan**, **Bevat** en **Bevat niet** geretourneerd. Om ze op te nemen, voegt u de voorwaarde **Organisatorische eenheid** **Is leeg** toe in een groep die met **of** is verbonden. Bijvoorbeeld: "**Organisatorische eenheid / Naam** **Bevat niet** AMAP" **of** "**Organisatorische eenheid** **Is leeg**" geeft de activa waarvan de eenheid "AMAP" niet bevat, en de activa zonder eenheid.
+
+Dezelfde voorwaarde is beschikbaar in de openbare API: zie [Gebruiksscenario's van de API](../../api/use-cases.md).
+
 ## Bekende problemen
 
 ### Mijn gegevens worden niet meer weergegeven
 
-Als een filter ervoor zorgt dat uw gegevens niet meer worden weergegeven, wist u de gegevens van uw browser (cookies, LocalStorage enzovoort). Daarmee worden de filters en de actieve weergave van uw werkruimte opnieuw ingesteld. U kunt ook op **Filters wissen** klikken en daarna **Alle elementen** kiezen.
+Als een filter ervoor zorgt dat uw gegevens niet meer worden weergegeven, wist u de gegevens van uw browser (cookies, LocalStorage enzovoort). Daarmee worden de filters en de actieve weergave van uw werkruimte opnieuw ingesteld. U kunt ook op **Filters wissen** klikken en daarna **Standaardweergave** kiezen.
 
 ### Sommige kolommen ontbreken in de geavanceerde filters
 

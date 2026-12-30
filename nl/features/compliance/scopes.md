@@ -1,100 +1,55 @@
 ---
 description: >-
-  Met perimeters bepaalt u het organisatorische toepassingsgebied van
-  conformiteitsprojecten.
+  Een perimeter groepeert organisatorische eenheden om het toepassingsgebied van
+  een conformiteitsproject te bepalen. Maak ze aan en hergebruik ze.
 ---
 
 # Perimeters
 
-Met perimeters groepeert u organisatorische eenheden, zodat u een conformiteitsaanpak op de hele organisatie of op een deel ervan kunt toepassen.
+Een perimeter groepeert organisatorische eenheden om aan te geven op welk deel van de organisatie een conformiteitsproject van toepassing is. Hij bepaalt waar conformiteit geldt, niet wat er geldt: hij wijzigt de kaders niet.
 
-Een perimeter beantwoordt een eenvoudige vraag:
+Een perimeter wordt gedefinieerd op basis van de organisatorische eenheden van de werkruimte. Hij kan de hele onderneming vertegenwoordigen (bijvoorbeeld _Global_), een divisie of een afdeling (_IT_, _HR_), een vestiging, een dochteronderneming of een activiteit. Eenheden kunnen een voor een of in groepen worden geselecteerd, met inachtneming van hun hiërarchie.
 
-> _Op welke organisatorische entiteiten is dit conformiteitsproject van toepassing?_
+## Waar de perimeter wordt gebruikt
 
-***
+* Elk conformiteitsproject heeft een perimeter, die verplicht is. U kiest hem bij het aanmaken van het project, waar de keuzelijst ook **Een perimeter aanmaken** biedt, en u kunt hem daarna wijzigen in de instellingen van het project.
+* Het conformiteitsdashboard kan worden gefilterd op **Perimeters** en toont de widget **Conformiteit per perimeter** (zie [Conformiteit](README.md#statistieken)).
+* Audits tonen de perimeter van het project.
 
-## De rol van perimeters in Dastra
+Eén perimeter kan voor meerdere projecten dienen: zo past u hetzelfde kader toe op meerdere delen van de organisatie en vergelijkt u hun resultaten.
 
-In Dastra worden perimeters uitsluitend gebruikt in conformiteitsprojecten.\
-Ze maken het mogelijk om:
+## Lijst van perimeters
 
-* de betrokken entiteiten nauwkeurig af te bakenen,
-* de vereisten, controles en tests op het juiste niveau af te stemmen,
-* conformiteit te structureren volgens de organisatorische werkelijkheid.
-
-Een perimeter wijzigt de kaders niet:\
-ze bepaalt waar de conformiteit van toepassing is, niet wat er van toepassing is.
-
-***
-
-## Een flexibele organisatorische indeling
-
-Een perimeter wordt gedefinieerd op basis van de organisatorische eenheden die in de werkruimte bestaan.
-
-Ze kan het volgende voorstellen:
-
-* het hele bedrijf (bijvoorbeeld _Global_),
-* een divisie of een afdeling (bijvoorbeeld _IT_, _HR_),
-* een vestiging, een dochteronderneming of een specifieke activiteit.
-
-Organisatorische eenheden kunt u afzonderlijk of in groepen selecteren, met inachtneming van hun hiërarchie.
-
-***
+**Conformiteit** > **Perimeters** toont de perimeters van de werkruimte in een tabel, met onder meer hun naam, hun organisatorische eenheden, hun maker en hun aanmaakdatum. Klik op een rij om de perimeter te openen. Het menu van de rij biedt **Bewerken** en **Verwijderen**.
 
 ## Een perimeter aanmaken
 
-Bij het aanmaken van een perimeter geeft de gebruiker op:
+{% columns %}
+{% column %}
+1. Klik in **Conformiteit** > **Perimeters** op **Een perimeter aanmaken**. Rechts opent een paneel.
+2. Vul de **Naam** van de perimeter in (verplicht), bijvoorbeeld _Global_ of _IT & Security_.
+3. Voeg desgewenst een **Beschrijving** toe.
+4. Selecteer de **Organisatorische eenheden gekoppeld aan de perimeter**. Een perimeter moet minstens één eenheid bevatten. De keuzelijst biedt **Selecteer alle entiteiten** en **Wissen**.
+5. Sla op.
 
-* de naam van de perimeter (bijvoorbeeld _Global_, _IT & Security_),
-* een optionele beschrijving,
-* de organisatorische eenheden die in de perimeter zijn opgenomen (verplicht).
+Voor een perimeter die al in gebruik is, toont het paneel ook de **Gekoppelde projecten**: klik op een project om het te openen.
+{% endcolumn %}
 
-<figure><img src="../../.gitbook/assets/image-456.png" alt="Venster voor het aanmaken van een perimeter"><figcaption></figcaption></figure>
+{% column %}
+<figure><img src="../../.gitbook/assets/compliance-scopes-1.png" alt="Paneel om een perimeter aan te maken met de naam, de beschrijving en de organisatorische eenheden"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
-Een perimeter moet altijd ten minste één organisatorische eenheid bevatten.
+Voorbeeld van een perimeter voor de hele onderneming:
 
-***
-
-## Voorbeeld van een perimeter
-
-Voorbeeld:
-
-* Naam: Global
-* Beschrijving: Het hele bedrijf
-* Organisatorische eenheden:
-  * Global
-  * HR
-  * IT
-  * Factory
-  * Sub / Service
-
-Deze perimeter kunt u vervolgens in een conformiteitsproject selecteren om aan te geven dat het project voor de hele organisatie geldt.
-
-***
+| Veld | Waarde |
+| --- | --- |
+| Naam | Global |
+| Beschrijving | De hele onderneming |
+| Organisatorische eenheden | Global, HR, IT, Factory, Sub / Service |
 
 ## Goede praktijken
 
-* Maak een globale perimeter voor overkoepelende aanpakken.
-* Maak beperktere perimeters voor gerichte projecten.
-* Hergebruik perimeters in verschillende projecten om de consistentie te waarborgen.
-* Geef perimeters een expliciete, op de bedrijfsvoering gerichte naam.
-
-***
-
-## Koppeling met conformiteitsprojecten
-
-U selecteert perimeters bij het aanmaken van een conformiteitsproject.
-
-Ze maken het mogelijk om:
-
-* hetzelfde kader op meerdere entiteiten toe te passen,
-* de conformiteit per perimeter op te volgen,
-* de resultaten van verschillende delen van de organisatie te vergelijken.
-
-***
-
-## Samenvatting
-
-Perimeters zijn een instrument voor organisatorische afbakening.\
-Ze stemmen de conformiteit af op de werkelijke structuur van het bedrijf, zonder de referentiekaders complexer te maken.
+* Maak een globale perimeter voor transversale initiatieven en beperktere perimeters voor gerichte projecten.
+* Hergebruik perimeters in meerdere projecten om de resultaten vergelijkbaar te houden.
+* Geef perimeters expliciete namen die de vakafdelingen herkennen.

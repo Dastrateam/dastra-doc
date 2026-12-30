@@ -38,6 +38,23 @@ Um den Link wiederzufinden oder später zu deaktivieren, öffnen Sie die Seite d
 
 <figure><img src="../../.gitbook/assets/questionnaires-schedule-5.png" alt="Fenster mit den Einstellungen für den Einladungslink, mit dem Schalter zum Teilen und dem zu kopierenden Link"><figcaption><p>Die Einstellungen für den Einladungslink einer Vorlage</p></figcaption></figure>
 
+#### Was der Befragte sieht
+
+Der Befragte gibt seine E-Mail-Adresse ein und nennt dann die Organisation, für die er antwortet. Diese Frage kommt vor jedem neuen Fragebogen, unabhängig davon, ob der Befragte ein Konto im Mandanten der Vorlage hat.
+
+* Ein Befragter ohne Konto, der den Link zum ersten Mal öffnet, füllt **Name und Vorname** und **Organisation** auf demselben Bildschirm aus.
+* In den anderen Fällen zeigt ein Bildschirm **Für welche Organisation antworten Sie?** das Feld **Organisation** allein. Das gilt für einen Befragten mit Konto, für einen Befragten, der diese Vorlage bereits beantwortet hat, und für einen Klick auf **Neue Antwort erstellen** in der Liste seiner zuletzt aktiven Fragebögen.
+
+Das Feld **Organisation** ist erforderlich und auf 120 Zeichen begrenzt: Die Schaltfläche **Weiter** bleibt deaktiviert, solange es leer ist. Bei einem Befragten mit Konto ist es mit dem Namen der Organisationseinheit des Links vorausgefüllt, wenn diese Einheit eine Entität ist, oder mit dem Namen der ersten Entität darüber im Organigramm, wenn sie eine Abteilung ist. Der Befragte kann diesen Wert ändern.
+
+#### Name des erzeugten Fragebogens
+
+Der Fragebogen trägt den Namen der Organisation, gefolgt vom Namen des Befragten in Klammern, ohne den Namen der Vorlage: zum Beispiel „Acme Consulting (Jean-Marc Dupont)“. In der Liste der Fragebögen einer Vorlage sehen Sie auf einen Blick, welche Organisation bewertet wurde und wer geantwortet hat. Dieser Name erscheint auch in der Benachrichtigung über die Erstellung und im Export der Liste.
+
+Der Name des Befragten ist der Name seines Dastra-Kontos oder der, den er beim ersten Zugriff eingegeben hat. Ein Befragter ohne Konto, der zurückkehrt, behält den Namen seiner vorherigen Antwort. Ein Name mit mehr als 150 Zeichen wird gekürzt: Nur der Name des Befragten wird abgeschnitten und endet mit „...“, die Organisation bleibt vollständig. Sie können den Fragebogen auf seiner Seite umbenennen.
+
+Die Organisation wird nur im Namen des Fragebogens gespeichert: Es gibt keine eigene Spalte und keinen eigenen Filter. Fragebögen, die per E-Mail-Einladung erstellt werden, behalten den Namen, den Sie beim Planen angeben, und vor Version 3.0.1 erzeugte Fragebögen werden nicht umbenannt.
+
 ### KI-gestützte Antwort
 
 **KI-gestützte Antwort**: Sparen Sie Zeit, indem Sie die Antwort auf einen Fragebogen mit KI erzeugen. Dies ist ein Erstellungsmodus, keine Aktion innerhalb eines bereits geöffneten Fragebogens. Er ist ausgegraut, wenn die KI-Funktion für Fragebögen für Ihre Organisation nicht aktiviert ist.

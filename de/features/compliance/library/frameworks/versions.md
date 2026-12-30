@@ -9,7 +9,7 @@ description: >-
 
 Jedes Framework der Bibliothek ist versioniert. Eine Version hat eine automatisch vergebene Nummer (_Version 1_, _Version 2_ usw.), einen Versionshinweis und einen Status (Entwurf oder veröffentlicht). Mit Versionen entwickeln Sie ein Framework weiter (Aktualisierung der Rechtsvorschriften, hinzugefügte oder umformulierte Anforderungen, umgestellte Kapitel), ohne die Compliance-Projekte zu ändern, die eine frühere Version verwenden.
 
-<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="Kopfbereich eines Frameworks mit Versionsnummer, dem Label Aktuelle Version und dem Status Veröffentlicht"><figcaption><p>Versionsnummer, das Label Aktuelle Version und der Status werden unter dem Namen des Frameworks angezeigt</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-framework-detail-version-header.png" alt="Kopfbereich eines Frameworks mit Versionsnummer, dem Label Aktuelle Version und dem Status Veröffentlicht" width="300"><figcaption><p>Versionsnummer, das Label Aktuelle Version und der Status werden unter dem Namen des Frameworks angezeigt</p></figcaption></figure>
 
 ***
 
@@ -52,9 +52,9 @@ Je nach Status bietet das Aktionsmenü jeder Version:
 3. Das Fenster zeigt die automatisch vergebene Nummer (**Neue Version:** _Version n_). Geben Sie optional **Versionshinweise** ein (bis zu 3000 Zeichen), zum Beispiel _Aktualisierung der Rechtsvorschriften 2026_.
 4. Klicken Sie auf **Bestätigen**.
 
-Die Version übernimmt die Struktur des Frameworks (Kapitel, Anforderungen und verknüpfte Kontrollen) und wird als **Entwurf** erstellt. Sie öffnet sich direkt: Klicken Sie auf **Bearbeiten**, um ihre Kapitel und Anforderungen weiterzuentwickeln (siehe [Benutzerdefiniertes Framework erstellen](custom.md)).
+Die Version übernimmt die Struktur des Frameworks (Kapitel, Anforderungen und verknüpfte Kontrollen) und wird als **Entwurf** erstellt. Sie behält außerdem die [Bewertungsmethode](scoring.md), ihre Schwellenwerte und die Schlüsselmaßnahmen der ursprünglichen Version. Sie öffnet sich direkt: Klicken Sie auf **Bearbeiten**, um ihre Kapitel und Anforderungen weiterzuentwickeln (siehe [Benutzerdefiniertes Framework erstellen](custom.md)).
 
-Mit der Schaltfläche **Eine neue Version importieren** im Tab **Versionen** können Sie eine Version auch aus einer JSON- oder Excel-Datei erstellen.
+Die Schaltfläche **Eine neue Version importieren** im Tab **Versionen** erstellt eine Version aus einer JSON- oder Excel-Datei. Anders als eine mit **Eine neue Version erstellen** angelegte Version wird sie **veröffentlicht** erstellt und wird zur aktuellen Version, wie bei einer Aktualisierung aus der Quellvorlage. Die Bewertungsmethode und die Schwellenwerte der Datei werden ignoriert: Die Version behält die der vorherigen Version. Die Schlüsselmaßnahmen der Datei werden angewendet, und eine Datei ohne die Spalte **Schlüsselmaßnahme** entfernt die Schlüsselmaßnahmen der Anforderungen, die sie enthält. Die Schaltfläche setzt das Importrecht für die Bibliothek voraus.
 
 Den Versionshinweis können Sie jederzeit über das Aktionsmenü der Version ändern (**Versionshinweise bearbeiten**).
 
@@ -71,8 +71,14 @@ Die Versionen eines Frameworks werden nicht gesondert auf das Framework-Kontinge
 * **Löschen**: Nur eine Entwurfsversion kann gelöscht werden. Die anderen Versionen des Frameworks sind davon nicht betroffen.
 
 {% hint style="warning" %}
-Die Anforderungen einer veröffentlichten Version sind gesperrt: Die Schaltfläche **Bearbeiten** ist deaktiviert. Um Kapitel oder Anforderungen zu ändern, erstellen Sie eine Version. Name, Logo und Beschreibung des Frameworks (Tab **Details**) bleiben auch bei einer veröffentlichten Version bearbeitbar.
+Die Anforderungen einer veröffentlichten Version sind gesperrt: Die Schaltfläche **Bearbeiten** ist deaktiviert. Um Kapitel oder Anforderungen zu ändern, erstellen Sie eine Version. Name, Logo und Beschreibung des Frameworks bleiben bei einer veröffentlichten Version bearbeitbar, ebenso die **Sprache des Frameworks**, die **URL der Website** und, je nach Tarif, die **Bewertungsmethode** (Tab **Details**).
 {% endhint %}
+
+***
+
+## Bewertungsmethode und Versionen
+
+Die Bewertungsmethode eines Frameworks ist gesperrt, sobald für die Version ein Audit existiert, auch ein archiviertes: Um sie zu ändern, erstellen Sie eine neue Version, die die Methode und die Schwellenwerte behält, aber noch kein Audit hat. Die Schwellenwerte bleiben jederzeit bearbeitbar und lösen eine Neuberechnung der Audits aus, die nicht archiviert sind. Siehe [Bewertungsmethode](scoring.md).
 
 ***
 
@@ -84,16 +90,18 @@ Diese Version wird dann standardmäßig angeboten und installiert, wenn das Fram
 
 ***
 
-## Aus dem Quellreferenzwerk aktualisieren
+## Aus der Quellvorlage aktualisieren
 
-Wurde ein Framework aus einer Vorlage erstellt und ist eine neuere Version dieses Quellreferenzwerks verfügbar, dann:
+Wurde ein Framework aus einer Vorlage erstellt und ist eine neuere Version der Quellvorlage verfügbar, dann:
 
 * zeigt die Karte des Frameworks in der Liste das Badge **Update verfügbar**,
 * zeigt die Seite des Frameworks das Banner _Eine aktuellere Version des Quell-Repositorys ist verfügbar_, gefolgt vom Link **aktualisieren**.
 
-Klicken Sie auf **aktualisieren**, um das Fenster **Aus dem Quellreferenzwerk aktualisieren** zu öffnen. Es zeigt eine Vorschau der Änderungen an Kontrollen, Tests, Risikoszenarien und Bedrohungen. Elemente, die im Quellreferenzwerk entfernt wurden, sind mit dem Label **In der Quelle nicht enthalten** gekennzeichnet.
+Klicken Sie auf **aktualisieren**, um das Fenster **Aus dem Quell-Framework aktualisieren** zu öffnen. Es zeigt eine Vorschau der Änderungen an Kontrollen, Tests, Risikoszenarien und Bedrohungen. Elemente, die in der Quelle entfernt wurden, sind mit dem Label **In der Quelle nicht enthalten** gekennzeichnet.
 
 Klicken Sie auf **Bestätigen**: Aus der Quelle wird eine veröffentlichte Version des Frameworks erstellt, die zur aktuellen Version wird. Frühere Versionen und die Projekte, die sie verwenden, sind davon nicht betroffen.
+
+Die neue Version behält die Bewertungsmethode und die Schwellenwerte des Frameworks und übernimmt nicht die der Quellvorlage. Jede in der Quelle vorhandene Anforderung übernimmt dagegen ihre Eigenschaft als Schlüsselmaßnahme.
 
 ***
 
@@ -107,7 +115,7 @@ Wenn Sie ein Framework einem Projekt hinzufügen (**Ein Framework zum Projekt hi
 
 In der Projektübersicht zeigt die Karte jedes Frameworks die Nummer der verwendeten Version. Das Badge **Update verfügbar** zeigt an, dass das Projekt eine Version verwendet, die nicht mehr die aktuelle Version des Frameworks ist.
 
-<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Framework-Karte in einem Projekt mit Versionsnummer und dem Badge Update verfügbar"><figcaption><p>Das Badge Update verfügbar kennzeichnet ein Projekt, das an eine frühere Version des Frameworks gebunden ist</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/compliance-project-overview-framework-update-available.png" alt="Framework-Karte in einem Projekt mit Versionsnummer und dem Badge Update verfügbar" width="320"><figcaption><p>Das Badge Update verfügbar kennzeichnet ein Projekt, das an eine frühere Version des Frameworks gebunden ist</p></figcaption></figure>
 
 ### Ein Projekt auf eine andere Version umstellen
 

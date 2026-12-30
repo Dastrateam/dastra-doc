@@ -1,157 +1,80 @@
 ---
 description: >-
-  De risicobibliotheek helpt bij het identificeren, kwalificeren en opvolgen van
-  de risico's die verbonden zijn aan de vereisten en controles van de
-  conformiteitskaders.
+  Identificeer en beoordeel de risico's van de bibliotheek, koppel er controles
+  en bedreigingen aan en voeg duplicaten samen.
 ---
 
 # Risico's
 
-In Dastra is een risico een gevreesde gebeurtenis die een negatief effect kan hebben op de organisatie, in verband met het gebruik, de ontwikkeling of de werking van systemen (bijvoorbeeld AI-systemen).
+In Dastra is een risico een gevreesde gebeurtenis die een negatieve impact kan hebben op de organisatie, in verband met het gebruik, de ontwikkeling of de werking van systemen, bijvoorbeeld AI-systemen. Risico's meten de blootstelling van de organisatie en de werkelijke doeltreffendheid van de bestaande controles.
 
-Risico's zijn een belangrijk stuurelement: ze meten de blootstelling van de organisatie en beoordelen de werkelijke doeltreffendheid van de bestaande controles.
+Een controle kan een of meer risico's verminderen. Controles zijn de maatregelen voor risicobeheer: ze verminderen de waarschijnlijkheid, de impact of beide. Een bedreiging beschrijft een mogelijke oorzaak van het risico (zie [Bedreigingen](threats.md)).
 
-***
+## Lijst van risico's
 
-## Risico's en controles: een centrale relatie
+**Conformiteit** > **Bibliotheek** > **Risico's** geeft een globaal overzicht van de geïdentificeerde risico's. Standaard toont de tabel de naam, de interne referentie, de labels, de aanmaakdatum en het initiële impact- en waarschijnlijkheidsniveau. De beschrijving kunt u toevoegen met de kolomkiezer.
 
-Het is essentieel te begrijpen dat risico's nooit los staan van de rest.
+<figure><img src="../../../.gitbook/assets/compliance-risks-1.png" alt="Risicobibliotheek met de lijst van risico's en de filters"><figcaption></figcaption></figure>
 
-In Dastra geldt:
+De filters zijn **Labels**, **Vereisten**, **Met beoordeling**, **Niet-beoordeelde risico's**, **Met bijbehorende controles**, **Met bijbehorende bedreigingen** en **Kader**. Ze helpen u grote risico's te identificeren, hun dekking door controles na te gaan en uw inspanningen te prioriteren.
 
-* een risico wordt gedekt door een of meer controles,
-* een controle draagt bij aan het verminderen van een of meer risico's.
+* **Een risico aanmaken** maakt een risico aan. De pijl ernaast biedt **Importeren** (zie [Uw gegevens importeren](../../general/import.md)) en **Exporteren**.
+* Selecteer rijen om de bulkacties weer te geven: **Velden bewerken...**, **Exporteren**, **Samenvoegen** en **Verwijderen**.
 
-Controles vormen dus de maatregelen om risico's te beperken.\
-Ze verminderen:
+## Risicopaneel
 
-* de waarschijnlijkheid dat het risico zich voordoet,
-* en/of de impact ervan op de organisatie.
+Klik op **Een risico aanmaken**, vul de naam en de referentie in en bevestig: het risicopaneel opent. Klik op een rij van de lijst om het paneel van een bestaand risico te openen.
 
-Door deze relatie gaat u van een declaratieve aanpak naar operationeel risicobeheer, op basis van concrete en controleerbare acties.
+Links toont het paneel:
 
-***
+* de **Naam** (maximaal 240 tekens), de **Interne referentie** en de **Labels**;
+* de **Samenvatting**, die het risicoscenario beschrijft;
+* de tabel **Geassocieerde controles (n)**, met de knop **Controles koppelen**;
+* de tabel **Gekoppelde bedreigingen (n)**, met de knoppen **Bedreigingen koppelen** en **Een bedreiging aanmaken**.
 
-## Weergave van de risicobibliotheek
+Rechts bevat de kaart **Risicobeoordeling** het **Initieel risico**, het **Restrisico** en het risicoraster. Het menu **⋯** bovenaan het paneel biedt **Samenvoegen** en **Verwijderen**.
 
-<figure><img src="../../../.gitbook/assets/image-497.png" alt="Weergave van de risicobibliotheek met de lijst van risico's"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-2.png" alt="Risicopaneel met de tabellen van de gekoppelde controles en bedreigingen en de beoordelingskaart"><figcaption></figcaption></figure>
 
-De risicobibliotheek geeft een globaal overzicht van de geïdentificeerde risico's, met onder meer:
+## Een risico beoordelen
 
-* hun referentie en beschrijving,
-* de gekoppelde labels (vertrouwelijkheid, prestaties, robuustheid enzovoort),
-* het initiële niveau van impact en waarschijnlijkheid,
-* filters voor een overkoepelende analyse.
+Een risico heeft drie niveaus: twee worden ingevoerd, het derde wordt in een project berekend.
 
-Met deze weergave kunt u:
+| Niveau | Ingevoerd of berekend | Wat het meet | Waar u het ziet |
+| --- | --- | --- | --- |
+| **Initieel risico** | Ingevoerd: een waarschijnlijkheid en een impact | Het niveau voordat er controles zijn ingevoerd | De kaart **Risicobeoordeling** van het paneel |
+| **Restrisico** | Ingevoerd: een waarschijnlijkheid en een impact | Het niveau nadat de gekoppelde controles zijn toegepast | De kaart **Risicobeoordeling** van het paneel |
+| **Huidig risico** | Berekend, alleen in een project | Het niveau op een bepaald moment, volgens de werkelijke stand van de herstelacties en controles. Het beweegt tussen het initiële risico en het restrisico. | De weergave **Cartografie** van het tabblad **Risico's** van een project, het paneel **Details van het risico** en de kolom **Huidig risico** van de risicotabel in het paneel van een projectcontrole |
 
-* de belangrijkste risico's identificeren,
-* nagaan of ze door controles worden gedekt,
-* de conformiteitsinspanningen prioriteren.
+Waarschijnlijkheid en impact worden op een risicoraster geplaatst. Dit raster is voor alle risico's hetzelfde, waardoor de beoordelingen vergelijkbaar blijven. Door het initiële risico en het restrisico te vergelijken, meet u de doeltreffendheid van controles en kunt u herstelkeuzes onderbouwen. In een project kan het restrisico het initiële risico niet overschrijden.
 
-***
-
-## Een risico aanmaken en beschrijven
-
-{% columns %}
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-498.png" alt="Venster voor het bewerken van een risico met de naam, de referentie, de beschrijving en de beoordeling"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-Bij het aanmaken of bewerken van een risico geeft de gebruiker op:
-
-* de naam en de referentie van het risico,
-* een beschrijving waarmee het risicoscenario wordt gekwalificeerd,
-* labels om de categorisering te vergemakkelijken.
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Risicobeoordeling
-
-Voor elk risico voert u twee beoordelingen in, het initiële risico en het restrisico. Daarnaast berekent Dastra een derde niveau, het huidige risico:
-
-### Initieel risico
-
-Het initiële risico is het risiconiveau vóór de invoering van de controles.
-
-Het wordt beoordeeld aan de hand van:
-
-* een waarschijnlijkheid,
-* een impact.
-
-Deze twee dimensies worden geplaatst op een gestandaardiseerd risicoraster.
-
-***
-
-### Restrisico
-
-Het restrisico is het risiconiveau na toepassing van de gekoppelde controles.
-
-Door het initiële risico en het restrisico te vergelijken kunt u:
-
-* de doeltreffendheid van de controles meten,
-* de vermindering van het risico visualiseren,
-* de gekozen remediëring rechtvaardigen.
-
-In dit stadium is het risicoraster vast en voor alle risico's gelijk, zodat de beoordeling homogeen en vergelijkbaar blijft.
-
-***
-
-### Huidig risico
-
-In een project toont Dastra ook het huidige risico. Het geeft het risiconiveau op een bepaald moment weer, op basis van de werkelijke voortgang van de remediëringsacties en de controles. Het ontwikkelt zich dus tussen het initiële risico en het restrisico.
-
-De drie niveaus ziet u naast elkaar in de weergave **Cartography** van het tabblad **Risico's** van een project (zie [Projectimplementatie](../projects/implement.md)).
-
-***
+Het huidige risico blijft gelijk aan het initiële risico zolang het restrisico niet is beoordeeld of zolang er geen controle aan het risico is gekoppeld. Het beweegt daarna naar het restrisico naarmate de tests van de gekoppelde controles slagen. Alleen een risico waarvan de **Risicobehandeling** **Risicoreductie** is, kan controles ontvangen, en de kaart ervan toont dan het huidige risico. Zie [Projectimplementatie](../projects/implement.md).
 
 ## Controles koppelen
 
 {% columns %}
 {% column %}
-Een risico moet aan een of meer controles worden gekoppeld: de maatregelen die zijn ingevoerd om het te beperken.
+Klik in de tabel **Geassocieerde controles (n)** op **Controles koppelen**, zoek en selecteer de controles en bevestig. Om een controle te verwijderen, klikt u op het prullenbakpictogram van haar rij (**Verwijderen**): alleen de koppeling wordt verwijderd.
 
-Dankzij de koppeling kunt u:
-
-* duidelijk zien welke hefbomen het risico verminderen,
-* de invloed van de controles op het restrisico opvolgen,
-* de traceerbaarheid tussen conformiteit en risicobeheer waarborgen.
+De koppeling toont de hefbomen die het risico verminderen en laat u het effect van controles op het restrisico volgen. In een project kunnen controles alleen aan een risico worden gekoppeld als de **Risicobehandeling** ervan **Risicoreductie** is.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-499.png" alt="Zoeken naar controles om aan een risico te koppelen"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-3.png" alt="Zoeken naar controles om aan een risico te koppelen"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
-
 ## Bedreigingen koppelen
 
-Risico's kunt u ook koppelen aan bedreigingen: de gebeurtenissen of oorzaken die het risico kunnen doen ontstaan.
+Klik in de tabel **Gekoppelde bedreigingen (n)** op **Bedreigingen koppelen** om bestaande bedreigingen te koppelen, of op **Een bedreiging aanmaken** om er een aan te maken. Een bedreiging beschrijft de gebeurtenis of oorzaak die het risico kan veroorzaken.
 
-Voorbeeld:
-
-* Bedreiging: gebrek aan monitoring van AI-logs
-* Risico: informatielek via AI-vragen
-
-Dit onderscheid maakt een fijnere en meer gestructureerde analyse van risicoscenario's mogelijk.
-
-***
+De bedreiging "geen toezicht op AI-logs" kan bijvoorbeeld het risico "informatielek via AI-verzoeken" veroorzaken. De koppeling kunt u ook beheren vanuit het paneel van een bedreiging (zie [Bedreigingen](threats.md)).
 
 ## Risico's samenvoegen
 
-Net als bij controles en tests kan de risicobibliotheek duplicaten bevatten. Selecteer ten minste twee risico's en klik vervolgens op **Samenvoegen** in de bulkacties, of op **Samenvoegen** in het bewerkingsvenster van een risico. De wizard is dezelfde als voor controles: kies de **Reference version** en de velden die u wilt overnemen (zie [Controles](controls.md)). Het samenvoegen kan niet ongedaan worden gemaakt.
+De risicobibliotheek kan duplicaten bevatten, net als de bibliotheken van controles en tests.
 
-***
+1. Selecteer 2 tot 29 risico's en klik vervolgens op **Samenvoegen** in de bulkacties. De actie verschijnt alleen als er minder dan 30 rijen zijn geselecteerd. Gebruik in het paneel van een risico **⋯** > **Samenvoegen**.
+2. Kies in de **Samenvoegtool** de **Referentieversie** en de velden die moeten worden overgenomen. Het samenvoegen neemt de aangevinkte labels, controles en bedreigingen over.
 
-## Waarom risico's in de bibliotheek opnemen
-
-Door risico's in de bibliotheek te centraliseren hebt u:
-
-* een overkoepelend overzicht van de risico's in alle kaders,
-* een consistentere beoordeling,
-* een rechtstreeks verband tussen risico's, controles en vereisten,
-* een doeltreffendere sturing van conformiteit en beveiliging.
+Het werkt op dezelfde manier als bij controles (zie [Controles](controls.md)). Het samenvoegen is onomkeerbaar.

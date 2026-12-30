@@ -25,9 +25,13 @@ NB : les actifs ne sont pas nécessairement liés à des sous-traitants. Il peut
 
 Les actifs liés sont listés dans un tableau. Pour chaque actif, vous pouvez :
 
-* cliquer sur **Ajouter description** pour décrire le rôle de cet actif dans ce traitement ;
+* cliquer sur l'icône en forme de crayon (info-bulle **Ajouter description**), affichée tant que l'actif n'a pas de description, pour décrire le rôle de cet actif dans ce traitement ;
 * cliquer sur **Synchro. données** pour importer les données de l'actif dans le traitement (voir ci-dessous) ;
-* utiliser le menu **...** pour **Modifier** l'actif ou le **Supprimer** du traitement.
+* utiliser le menu **...** pour **Modifier** l'actif, **Ajouter description** ou **Modifier description**, ou le **Supprimer** du traitement.
+
+La description de chaque actif s'affiche sous son nom, sur deux lignes au plus. Pour la modifier, cliquez dessus ou utilisez le menu **...**.
+
+<figure><img src="../../../.gitbook/assets/ropa-assets-1.png" alt="Tableau des actifs d'un traitement avec la description de chaque actif sous son nom" width="1064"><figcaption><p>La description de l'actif dans ce traitement, sous le nom de l'actif</p></figcaption></figure>
 
 ## Synchroniser les données de l'actif avec le traitement
 
@@ -43,4 +47,4 @@ Un actif peut déjà être documenté dans votre cartographie, avec son éditeur
 
 Les éléments sélectionnés sont ajoutés aux sections correspondantes du traitement : l'éditeur devient un destinataire de la catégorie **Sous-traitant** dans la section **Destinataires**, les jeux de données sont ajoutés à la section **Données**, les catégories de personnes à la section **Personnes concernées** et les mesures de sécurité à la section **Mesures**. Si un pays est renseigné pour l'actif ou son éditeur, un transfert vers ce pays est aussi ajouté au destinataire. Vérifiez-le dans la section **Destinataires**.
 
-La ligne de l'actif affiche l'état de ses données : **Synchronisé**, **Non synchronisé**, ou la date de la dernière synchronisation si l'actif a été modifié depuis.
+Une icône dans le bouton **Synchro. données** indique l'état des données de l'actif, en info-bulle : **Synchronisé**, **Non synchronisé**, ou la date de la dernière synchronisation si l'actif a été modifié depuis.

@@ -27,6 +27,43 @@ In diesem Bereich können Sie außerdem alle Dokumente speichern, die für das V
 
 Der Abschnitt **Dokumentation** der Verarbeitungstätigkeit bietet drei Werkzeuge:
 
-* **Informationsblatt erstellen**: Der KI-Assistent verfasst aus dem Inhalt der Verarbeitungstätigkeit einen Informationshinweis für die betroffenen Personen. Wählen Sie eine schnelle Anweisung (**Standard**, **Ausführliche Version**, **Kompakt**, **1 Absatz**, **Mehr Didaktik** oder **Personalisiert**) und die **Sprache der Anleitung** und klicken Sie dann auf **Generieren**. Mit **Exportieren** laden Sie den Hinweis als PDF-, Word-, HTML- oder Markdown-Datei herunter. Die Option **Add this file to the attachments of this data processing** fügt die exportierte Datei den Anhängen hinzu. Diese Schaltfläche ist nur verfügbar, wenn der KI-Assistent für Ihre Organisation aktiviert ist. Siehe [Anwendungsfälle des KI-Assistenten](../../general/ai-assistant/use-cases.md).
+* **Informationshinweis mit KI verfassen**: Der KI-Assistent verfasst aus dem Inhalt der Verarbeitungstätigkeit den Informationshinweis für die betroffenen Personen (siehe [Einen Informationshinweis mit KI verfassen](#einen-informationshinweis-mit-ki-verfassen)). Diese Schaltfläche ist nur verfügbar, wenn der KI-Assistent für Ihre Organisation aktiviert ist. Sie finden sie auch im Menü des Pfeils neben **Speichern**.
 * **Dokumentieren Sie hier Ihre Datenverarbeitung (Links, Verfahren usw.).**: ein Texteditor, in dem Sie die Verarbeitungstätigkeit dokumentieren, zum Beispiel mit Links zu Ihren Verfahren oder internen Dokumenten.
 * **Anhänge**: Ziehen Sie Ihre Dateien in den Upload-Bereich oder klicken Sie auf **Datei-Explorer**, um vorhandene Dateien auszuwählen. Hochgeladene Dateien werden in der Dokumentenverwaltung gespeichert, in einem Ordner mit dem Namen der Verarbeitungstätigkeit unter **Data processing**.
+
+## Einen Informationshinweis mit KI verfassen
+
+Der vom KI-Assistenten verfasste Hinweis folgt einem festen Plan. Das KI-Modell erhält die Anweisung, Tabellen und Aufzählungen zu verwenden, ohne Garantie, dass jeder Abschnitt eine ist. Der Plan lautet:
+
+* die Identität des Verantwortlichen;
+* die Zwecke, mit der Rechtsgrundlage jedes Zwecks;
+* die verarbeiteten Daten, eine Liste pro Datensatz, jedes Datenfeld mit seiner Kategorie, wenn es eine hat;
+* die Speicherdauern (Anweisung: als Tabelle);
+* die Empfänger (Anweisung: als Tabelle);
+* die Übermittlungen außerhalb der EU (Anweisung: als Tabelle);
+* die Sicherheitsmaßnahmen;
+* die Rechte der betroffenen Personen und das Beschwerderecht.
+
+Die Identität des Verantwortlichen, die Zwecke, die Speicherdauern und die Rechte stehen immer im Hinweis. Füllt die Verarbeitungstätigkeit sie nicht aus, gibt der Hinweis an, dass die Information nicht angegeben ist. Die anderen Abschnitte entfallen, wenn die Verarbeitungstätigkeit keine passenden Informationen enthält. Der Assistent erhält die Anweisung, nichts hinzuzufügen, was nicht in der Verarbeitungstätigkeit steht: Lesen Sie den Hinweis, bevor Sie ihn veröffentlichen.
+
+Der Export **Informationshinweise** des Verzeichnisses folgt denselben Abschnitten in derselben Reihenfolge. Auf der Stufe **Juristisch** verwendet der Hinweis außerdem seine Überschriften: siehe [Verzeichnis exportieren und importieren](../export-import.md#format-informationshinweise).
+
+So verfassen Sie den Hinweis:
+
+1. Klicken Sie im Abschnitt **Dokumentation** auf **Informationshinweis mit KI verfassen**.
+2. Wählen Sie die **Länge** (**Vollständig**, **Standard** oder **Kompakt**), das **Sprachniveau** (**Einfach** oder **Juristisch**) und die **Zielgruppe** (**Allgemeine Öffentlichkeit**, **Mitarbeiter**, **Kunden** oder **Patienten**). Auf der Stufe **Einfach** sind die Überschriften Fragen, und die Sätze bleiben kurz. Auf der Stufe **Juristisch** ist der Stil förmlich, und der Hinweis zitiert Artikel der DSGVO.
+3. Passen Sie unter **Weitere Angaben (optional)** den Ton, die Zielgruppe oder das Layout an, in höchstens 300 Zeichen. Diese Angaben dürfen nicht verwendet werden, um verpflichtende Informationen zu entfernen: Der Assistent erhält in diesem Fall die Anweisung, sie zu ignorieren.
+4. Wählen Sie unter **Sprache der Anleitung** die Sprache des Hinweises.
+5. Klicken Sie auf **Generieren** und lesen Sie dann den Hinweis.
+
+<figure><img src="../../../.gitbook/assets/ropa-documents-1.png" alt="Fenster des Hinweises mit Länge, Sprachniveau, Zielgruppe und Sprache der Anleitung" width="700"><figcaption><p>Die Einstellungen des Informationshinweises</p></figcaption></figure>
+
+{% columns %}
+{% column %}
+Der Hinweis wird nicht in der Verarbeitungstätigkeit gespeichert. Um ihn aufzubewahren, klicken Sie auf **Exportieren** (deaktiviert ohne das Recht, auf Anhänge zuzugreifen), wählen Sie das Format (PDF, Word, HTML oder Markdown) und klicken Sie dann auf **Datei herunterladen**. Die Option **Diese Datei zu den Anhängen dieser Verarbeitung hinzufügen** fügt die Datei außerdem den Anhängen hinzu. Siehe [Anwendungsfälle des KI-Assistenten](../../general/ai-assistant/use-cases.md).
+{% endcolumn %}
+
+{% column %}
+<figure><img src="../../../.gitbook/assets/ropa-documents-2.png" alt="Vorschau eines generierten Hinweises mit Tabellen und Listen" width="450"><figcaption><p>Ein generierter Hinweis</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}

@@ -94,7 +94,7 @@ Microsoft Azure unterhält einen automatisierten Mechanismus zur Erkennung poten
 Diese Aufbewahrung bleibt die Ausnahme und gilt nicht für die normale Nutzung der Plattform. Weitere Einzelheiten finden Sie in der [Microsoft-Dokumentation zum Datenschutz bei direkten Azure-Modellen](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/data-privacy).
 
 {% hint style="warning" %}
-**Bleu-Angebot.** Dieser Abschnitt beschreibt Azure und gilt nicht für Bleu: Anfragen werden dort von Mistral AI nach dessen eigenen Bedingungen verarbeitet. Zu den geltenden Zusagen wenden Sie sich an Ihren Dastra-Vertrag oder an unser Team.
+**Bleu-Angebot.** Dieser Abschnitt beschreibt Azure und gilt nicht für Bleu: Anfragen werden dort von Mistral AI nach dessen eigenen Bedingungen verarbeitet. Zu den geltenden Zusagen wenden Sie sich an unser Team.
 {% endhint %}
 
 ***

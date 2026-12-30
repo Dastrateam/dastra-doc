@@ -1,121 +1,94 @@
 ---
 description: >-
-  The implementation phase marks the transition from the theoretical framework
-  to the operational execution of compliance.
+  Configure the tests, assess the risks, assign owners and automate evidence
+  collection.
 ---
 
 # Project implementation
 
-The **Implementation** phase marks the transition from the theoretical framework to the operational execution of compliance. It consists of **configuring the controls concretely**, defining the verification methods and preparing the collection of evidence.
+In the **Implementation** phase, you configure the controls, decide how they are checked and prepare evidence collection. The project already has the frameworks, controls, tests and risks imported during the design phase (see [Project design](design.md)).
 
-At this stage, the project already has:
-
-* its frameworks,
-* its controls,
-* its tests and risks initialized during the design phase.
-
-***
-
-## Objective of the phase
-
-The objective of the implementation phase is to:
-
-* define **how the controls are verified**,
-* configure the **tests (manual or automated)**,
-* associate the **risks with the controls**,
-* prepare the **collection of compliance evidence**.
-
-***
-
-## 1. Understanding the status of tests during the implementation phase
-
-By default, all the project's tests are in the **"Missing evidence"** status.
-
-This means that:
-
-* the control exists,
-* the test is defined,
-* but **no evidence has yet been provided or collected**.
-
-As long as the project is not in the **Monitoring** phase, modifying or validating the evidence is not recommended: Dastra shows a warning, without blocking you.
-
-<figure><img src="../../../.gitbook/assets/image-458.png" alt="Details of a project test with its Missing evidence status"><figcaption></figcaption></figure>
-
-The **Context** tab of the test details shows where the test comes from: the **Project** (name, status, description and **Frameworks**) and its **Scope**.
-
-***
-
-## 2. Configuring compliance tests
-
-Each control can be verified using one or more **tests**.
+## Test status
 
 {% columns %}
 {% column %}
-A test allows you to define:
+By default, all the tests of the project have the **Missing Evidence** result: the control exists and the test is defined, but no evidence has been provided or collected yet.
 
-* a **verification procedure**,
-* an **execution frequency** (e.g. monthly, quarterly, annually),
-* a **test owner**.
+While the project is not in the **Monitoring** phase, editing or validating evidence is not recommended: Dastra shows a warning, without blocking you.
 
-Tests can be:
-
-* **manual**, requiring a human action and evidence,
-* or **automated**, via a Dastra or custom connector.
+The **Context** tab of the test details shows where the test comes from: the **Project** (name, status, description and **Frameworks**) and its **Scope**.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-459.png" alt="Installing a connector on a test"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image-458.png" alt="Details of a project test with its Missing Evidence result" width="497"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+## Configure the compliance tests
+
+Each control can be checked by one or more tests. A test defines:
+
+* a verification procedure;
+* a frequency (for example monthly, quarterly or yearly);
+* an owner.
+
+A test is manual, when it needs a human action and evidence, or automated, through a Dastra or custom connector.
+
+<figure><img src="../../../.gitbook/assets/image-459.png" alt="Installing a connector on a test" width="462"><figcaption></figcaption></figure>
+
+### Duplicate a test
+
+In the **Controls** tab of the project, open a control: the **Tests (n)** table lists its tests. The **⋯** menu of a test offers **Create a copy**, next to **Delete relationship**.
+
+**Create a copy** creates a copy of the test, linked to the same control. The copy keeps the name, description, type, frequency, owner and library test of the original, and gets a new reference. Rename it if needed. For example, use it to repeat the same test on several applications.
+
+<figure><img src="../../../.gitbook/assets/compliance-implement-1.png" alt="The ⋯ menu of a test in the control window, with the Create a copy and Delete relationship actions" width="954"><figcaption></figcaption></figure>
 
 ## Control status and exclusion
 
-Each control of the project has a **Control status**, which you can change in the list of the **Controls** tab or in the control window:
+Each control of the project has a **Control status**, editable in the list of the **Controls** tab or in the control window:
 
 | Status | Meaning |
 | --- | --- |
-| **Draft** | The control is identified but not implemented yet. It is counted among the not implemented controls. |
-| **Implemented** | The control is in place. This is the status of controls imported with a framework. It is validated when all its tests pass. |
+| **Not implemented** | The control is identified but not put in place yet. This is the status of the controls added to the project from a framework. |
+| **Implemented** | The control is in place. It is validated when all its tests pass. |
 | **Excluded** | The control does not apply to the project. |
 
-To exclude a control, choose **Excluded**: the **Justify control exclusion** dialog opens. Enter the reason in **Explain why this control should be excluded** (2,000 characters at most). The justification is optional in this dialog, but you should fill it in: it is shown on the control and during audits, and carried into the statement of applicability, where an excluded control is marked as not applicable (see [Compliance monitoring](monitoring.md)).
+To exclude a control, choose **Excluded**: the **Justify control exclusion** dialog opens. Enter the reason in **Explain why this control should be excluded** (2,000 characters at most). The justification is optional, but recommended. It is displayed on the control and during audits. It is carried over to the statement of applicability, where the excluded control is marked as not applicable (see [Compliance monitoring](monitoring.md)).
 
-An excluded control is no longer assessed: during an audit, the justification is shown instead of its tests. Adding an excluded control to the project again, in bulk, reactivates it.
+An excluded control is no longer assessed: during an audit, the justification is displayed in place of its tests. Adding an excluded control back to the project, with a bulk add, sets it to **Not implemented** again: move it to **Implemented** once it is in place.
 
-<figure><img src="../../../.gitbook/assets/compliance-project-control-exclusion-1.png" alt="Justify control exclusion dialog with the explanation field"><figcaption></figcaption></figure>
-
-***
+<figure><img src="../../../.gitbook/assets/compliance-project-control-exclusion-1.png" alt="Justify control exclusion dialog with the explanation field" width="700"><figcaption></figcaption></figure>
 
 ## Assign an owner to all the controls and tests of a requirement
 
-In the **Requirements** tab of the project, the users button to the right of a requirement opens the **Assign owner to all controls and tests** dialog. It saves time at the start of implementation, before the **Assign owners to tests** checklist step.
+In the **Requirements** tab of the project, the users button to the right of a requirement opens the **Assign owner to all controls and tests** dialog. Use it at the start of implementation, before the **Assign owners to tests** checklist step.
 
 1. Click the button of the requirement concerned. The action applies to the requirement and its sub-requirements.
 2. In **Select a user to assign as owner**, choose the person.
 3. Turn on **Overwrite existing owner assignments** if you want to replace the owners already defined. Otherwise, only items without an owner are filled in.
 4. Click **Validate**.
 
-Write access to operational compliance is required.
+You need the write right on operational compliance.
 
-<figure><img src="../../../.gitbook/assets/compliance-project-mass-assign-owner-1.png" alt="Assign owner to all controls and tests dialog with the user selection and the overwrite option"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-project-mass-assign-owner-1.png" alt="Assign owner to all controls and tests dialog with the user selection and the overwrite option" width="700"><figcaption></figcaption></figure>
 
-***
+## Link and assess risks
 
-## 3. Associating and assessing risks
+Controls can be linked to one or more risks to measure their effect on risk reduction. In the **Risks** tab of the project, click a risk to open the **Risk details** panel. It lets you:
 
-Controls can be linked to one or more **risks** in order to measure their impact on risk reduction.
+* define the initial assessment (probability × impact) and the residual assessment, after the controls are applied;
+* choose the **Risk response**: **Risk mitigation**, **Risk acceptance**, **Risk avoidance** or **Risk transfer**. The choice is available once the initial and residual risks are assessed;
+* link controls with **Assign controls**, and threats with **Assign threats**.
 
-For each risk, you can:
+<figure><img src="../../../.gitbook/assets/compliance-implement-2.png" alt="Risk details panel with the initial, current and residual risks, the mitigation, the linked controls and the linked threats" width="986"><figcaption></figcaption></figure>
 
-* define an **initial assessment** (probability × impact),
-* define a **residual assessment**, after the controls are applied,
-* choose the **risk treatment** (reduction, acceptance, etc.).
+At the top of the panel, a tile shows the **Initial risk**, the **Current risk** and the **Residual risk** side by side. Until the residual risk is assessed, the current risk equals the initial risk.
 
-This approach makes it possible to concretely visualize the effect of the controls on the risk posture.
+The **Current risk** and the **Mitigation** appear only when the **Risk response** is **Risk mitigation**. For any other response, the **Linked controls** card stays empty and asks you to choose mitigation to link controls.
 
-<figure><img src="../../../.gitbook/assets/image-461.png" alt="Details of a project risk with the initial and residual assessment"><figcaption></figcaption></figure>
+* **Mitigation**: the share of the gap between the initial and the residual risk already achieved. It is the average effectiveness of the linked controls. Excluded controls do not count.
+* **Linked controls**: each control shows its effectiveness, that is, the share of its tests that pass, with the note "{n}/{total} tests passing". A control without a test shows "No test: this control does not reduce the risk yet". An excluded control is marked **Not counted**.
 
 ### Visualize risks on a map
 
@@ -127,62 +100,27 @@ The **Cartography** view shows three matrices side by side:
 * **Current risk**: the level at a given point in time, based on the actual progress of remediation actions and controls;
 * **Residual risk**: the level expected once all planned measures are implemented, that is, the risk accepted or tolerated by the organization.
 
-Filter by **Framework** to see only the risks of one framework, click a risk to open it, or click **Print** to print the page. Reading risks as both a table and a map makes it easier to prioritize risks and to communicate them to stakeholders.
+Filter by **Framework** to see only the risks of one framework, click a risk to open it, or click **Print** to print the page.
 
 <figure><img src="../../../.gitbook/assets/compliance-project-risks-cartography-1.png" alt="Cartography view of the risks of a project with the Initial risk, Current risk and Residual risk matrices"><figcaption></figcaption></figure>
 
-***
+## Link threats, risks and controls
 
-## 4. Linking threats, risks and controls
+Threats are the concrete scenarios that can trigger a risk, for example the injection of malicious data, a lack of supervision or the exfiltration of information. A threat can be linked to one or more risks, and it is indirectly covered by the controls in place.
 
-**Threats** represent the concrete scenarios that can trigger a risk\
-(e.g. injection of malicious data, lack of supervision, information exfiltration).
+This chain ensures traceability: threat, risk, control, test, evidence. See [Threats](../library/threats.md) to link risks to a threat.
 
-A threat can be:
+## Install a connector to automate evidence
 
-* linked to one or more **risks**,
-* indirectly covered by the **controls** put in place.
+For some tests, you can install a Dastra connector to automate evidence collection. For example, a connector can:
 
-This chaining allows complete traceability:\
-**Threat** > **Risk** > **Control** > **Test** > **Evidence**
+* check that a policy or a contract exists;
+* query a register (AI systems, assets, incidents, processing activities, third parties) or the audits;
+* repeat a check without manual action.
 
-***
+The list of connectors and their configuration are described in [Tests](../library/tests.md). Each connector is configured with a frequency and collection parameters suited to the test.
 
-## 5. Installing a connector to automate evidence
-
-For certain tests, it is possible to install a **Dastra connector** in order to automate the collection of evidence.
-
-Connectors make it possible, for example, to:
-
-* verify the presence of a policy or a contract,
-* query a registry (AI systems, assets, incidents, processing activities, third parties) or the audits,
-* automate recurring controls without manual action.
-
-The list of connectors and their configuration are described in [Tests](../library/tests.md).
-
-Each connector is configured with:
-
-* an **execution frequency**,
-* **collection parameters** adapted to the test.
-
-<figure><img src="../../../.gitbook/assets/image-462.png" alt="List of the connectors available to install"><figcaption></figcaption></figure>
-
-***
-
-## 6. Result of the implementation phase
-
-At the end of the implementation phase:
-
-* the **controls are configured**,
-* the **tests are ready to be executed**,
-* the **risks are assessed and linked**,
-* any **connectors are installed**.
-
-The project is then ready to enter the next phase: **Monitoring**, during which:
-
-* the tests are executed periodically,
-* the evidence is collected,
-* and compliance is measured over time.
+<figure><img src="../../../.gitbook/assets/image-462.png" alt="List of the connectors available to install" width="461"><figcaption></figcaption></figure>
 
 ## Export the project lists
 

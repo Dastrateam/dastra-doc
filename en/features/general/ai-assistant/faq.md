@@ -9,7 +9,7 @@ description: >-
 ## Privacy and data
 
 {% hint style="warning" %}
-**Bleu offer.** The answers in this section that describe Azure (model hosting, no training, prompt retention, abuse detection, tier-2 sub-processor) do not apply to [Bleu](../../../security/bleu.md): the AI features are run there by Mistral AI, a French company outside the Bleu perimeter. For the contractual commitments that apply, refer to your Dastra contract or contact our team.
+**Bleu offer.** The answers in this section that describe Azure (model hosting, no training, prompt retention, abuse detection, tier-2 sub-processor) do not apply to [Bleu](../../../security/bleu.md): the AI features are run there by Mistral AI, a French company outside the Bleu perimeter. For the commitments that apply, contact our team.
 {% endhint %}
 
 <details>
@@ -124,7 +124,7 @@ With a Custom AI provider, the Azure guarantees described in this documentation 
 
 The application has no switch to disable the AI Assistant: its availability depends on your organization's plan. AI features are enabled module by module (processing activities and repositories, compliance, risks, data breaches, questionnaires, contracts, data subject requests, analyses). In a module that your plan does not include, the AI buttons are greyed out. To change this scope, contact our team. To keep Dastra AI away from some users, remove the **AI Assistant** permission from their role.
 
-One setting is in the hands of administrators: **AI evidence auto-scan**, enabled by default, which you turn off per workspace in **Workspace settings** > **Compliance**.
+One setting is in the hands of administrators: **AI evidence auto-scan**, which depends on the AI subscription for the Compliance module. It is enabled by default in workspaces created since version 2.0.3; in an older workspace, it stays off until an administrator turns it on. You set it per workspace in **Workspace settings** > **Compliance**.
 
 </details>
 

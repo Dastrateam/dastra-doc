@@ -1,120 +1,74 @@
+---
+description: >-
+  Legen Sie die Tests fest, die Ihre Kontrollen überprüfen: Verfahren,
+  Häufigkeit, Nachweise, automatische Konnektoren und KI-Analyse der Nachweise.
+---
+
 # Tests
 
-Ein Test legt fest, **wie** und **wie oft** eine Kontrolle bewertet wird und auf welchen Nachweisen diese Bewertung beruht.
+Ein Test legt fest, wie und wie oft eine Kontrolle überprüft wird und auf welchen Nachweisen diese Überprüfung beruht. Er verbindet Kontrollen, gesammelte Nachweise und die im Zeitverlauf beobachteten Compliance-Ergebnisse. Er beantwortet eine Frage: Wird die Kontrolle tatsächlich angewendet und ist sie wirksam?
 
-Tests sind die operative Verbindung zwischen:
+Ein Test ist mit einer oder mehreren Referenzkontrollen verknüpft, läuft mit einer festgelegten Häufigkeit und dient in Compliance-Projekten dazu, Nachweise und verwertbare Ergebnisse zu erzeugen.
 
-* den **Kontrollen** (umgesetzte Maßnahmen),
-* den gesammelten **Nachweisen**,
-* und den im Zeitverlauf beobachteten **Compliance-Ergebnissen**.
+## Liste der Tests
 
-***
+**Compliance** > **Bibliothek** > **Tests** listet alle verfügbaren Tests auf: ihren Typ (manuell oder automatisiert), ihr Erstellungsdatum und ihre verknüpften Kontrollen. Die Filter sind **Waisen**, **Anforderungen**, **Typ** und **Framework**. Sie helfen Ihnen, Tests zu erkennen, die in mehreren Kontexten wiederverwendet werden, und Tests, die keiner Kontrolle zugeordnet sind.
 
-## Die Rolle der Tests in Dastra
+<figure><img src="../../../.gitbook/assets/compliance-tests-1.png" alt="Testbibliothek mit dem Typ, den verknüpften Kontrollen und den Filtern"><figcaption></figcaption></figure>
 
-Ein Test beantwortet eine einzige Frage:
+* **Test erstellen** legt einen Test an. Ihr Pfeil bietet **Importieren** (siehe [Daten importieren](../../general/import.md)).
+* Wählen Sie Zeilen aus, um die Sammelaktionen anzuzeigen: **Felder bearbeiten**, **Exportieren**, **Zusammenführen** und **Löschen**.
 
-> _Wird die Kontrolle tatsächlich angewendet und ist sie wirksam?_
+## Einen Test erstellen und konfigurieren
 
-Jeder Test ist:
-
-* einer **Referenzkontrolle** zugeordnet
-* wird mit einer **festgelegten Häufigkeit** durchgeführt
-* wird in **Compliance-Projekten** verwendet, um verwertbare Nachweise und Ergebnisse zu erzeugen
-
-***
-
-## Ansicht der Testbibliothek
-
-<figure><img src="../../../.gitbook/assets/image-492.png" alt="Testbibliothek mit dem Typ, den zugehörigen Kontrollen und den Filtern"><figcaption></figcaption></figure>
-
-Die Testbibliothek bietet eine übergreifende Ansicht aller verfügbaren Tests, insbesondere mit:
-
-* ihrem Typ (manuell oder automatisiert),
-* dem Erstellungsdatum,
-* den zugehörigen Kontrollen,
-* erweiterten Filtern (Framework, Typ, Anforderungen, verwaiste Tests).
-
-Diese Ansicht ermöglicht es:
-
-* Tests zu erkennen, die in mehreren Kontexten wiederverwendet werden,
-* nicht zugeordnete Tests aufzuspüren,
-* Überprüfungsmethoden zu standardisieren.
-
-***
-
-## Manuelle Tests (Standard)
-
-Standardmäßig ist ein Test **manuell**.
-
-Ein manueller Test beruht auf einer **menschlichen Handlung**, zum Beispiel:
-
-* Prüfung von Dokumenten,
-* Gespräch mit den Teams,
-* Überprüfung eines Verzeichnisses,
-* punktuelle Prüfung eines Prozesses.
-
-### Funktionsweise in einem Compliance-Projekt
-
-Wird ein manueller Test zu einem Projekt hinzugefügt:
-
-* erfordert er eine **regelmäßige Aktualisierung der Nachweise**
-* gemäß der im Test **festgelegten Häufigkeit** (monatlich, vierteljährlich, jährlich usw.)
-
-So bleibt die Compliance **lebendig** und wird im Zeitverlauf aktuell gehalten.
-
-***
-
-## Einen Test konfigurieren
+Klicken Sie auf **Test erstellen**, füllen Sie die **Referenz** und die **Bezeichnung des Tests** aus und bestätigen Sie dann: Das Blatt **Test bearbeiten** öffnet sich.
 
 {% columns %}
 {% column %}
-Beim Erstellen oder Bearbeiten eines Tests legen Sie fest:
+Das Blatt enthält:
 
-* **den Namen und die Referenz des Tests** (mit Referenzgenerator)
-* **die Häufigkeit des Tests**
-* **die detaillierte Beschreibung**, einschließlich:
-  * des Ziels des Tests
-  * des Verfahrens, das zu befolgen ist
-  * der erwarteten Nachweise
+* den **Namen** und die **Referenz** des Tests, mit einer Schaltfläche für einen Referenzvorschlag;
+* die **Häufigkeit der Tests**, bei einem manuellen Test;
+* die **Zusammenfassung**: den Zweck des Tests, das zu befolgende Verfahren und die erwarteten Nachweise;
+* den Abschnitt **Automatisierung** mit **Connector installieren** (siehe unten);
+* oben im Blatt die Schaltfläche **Verwandte Referenzkontrollen**, mit der Sie Kontrollen verknüpfen und die Verknüpfung aufheben.
+
+Diese Angaben dienen als Anleitung, wenn der Test in einem Projekt durchgeführt wird.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-493.png" alt="Fenster zum Bearbeiten eines Tests mit dem Namen, der Referenz, der Häufigkeit und der Beschreibung"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-tests-2.png" alt="Blatt eines Tests mit dem Namen, der Referenz, der Häufigkeit, der Zusammenfassung und dem Abschnitt Automatisierung"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-Diese Angaben dienen als operative Anleitung, wenn der Test in einem Projekt durchgeführt wird.
+## Manuelle Tests
+
+Ein Test ist standardmäßig manuell. Er beruht auf einer menschlichen Handlung: Prüfung von Dokumenten, Gespräch mit den Teams, Überprüfung eines Verzeichnisses, punktuelle Prüfung eines Prozesses.
+
+Wird ein manueller Test zu einem Projekt hinzugefügt, erfordert er eine regelmäßige Aktualisierung der Nachweise, gemäß der im Test festgelegten Häufigkeit (monatlich, vierteljährlich, jährlich usw.). So bleiben die Nachweise aktuell.
 
 ### Das Testfenster in einem Projekt
 
-In einem Projekt öffnet sich ein Test in einem Fenster mit Registerkarten:
+In einem Projekt öffnet sich ein Test in einem Fenster mit Tabs:
 
 * **Testdetails**: Bezeichnung, **Inhaber des Tests**, Status, **Testverfahren**, **Häufigkeit der Tests** und Nachweise;
 * **Verwandte Kontrollen**: die Kontrollen, die der Test überprüft;
-* **Fehlerprüfungen**: die Probleme, die Prüfer zu diesem Test gemeldet haben (siehe [Audits](../projects/audits.md));
-* **Context**: das Projekt, die Frameworks und der Scope, zu denen der Test gehört.
+* **Fehlerprüfungen**: die Probleme, die Auditoren zu diesem Test gemeldet haben (siehe [Audits](../projects/audits.md));
+* **Kontext**: das Projekt, die Frameworks und der Scope, zu denen der Test gehört.
 
-***
+Das Hinzufügen von Nachweisen sowie das Ausführen und Bestätigen eines Tests sind unter [Compliance-Überwachung](../projects/monitoring.md) beschrieben. In einem Projekt bietet das Menü **⋯** eines Tests im Blatt einer Kontrolle außerdem **Duplizieren**, das eine Kopie des Tests erstellt, die mit derselben Kontrolle verknüpft ist (siehe [Projektimplementierung](../projects/implement.md)).
 
-## Automatisierte Tests mit Dastra-Konnektoren
+## Automatisierte Tests mit Konnektoren
 
-Dastra bietet einsatzbereite Konnektoren (Fragebögen, Verzeichnisse, Richtlinien usw.) sowie einen generischen Konnektor für HTTP-Anfragen. Diese Konnektoren, auch automatische Nachweissammler genannt, werden direkt in den **automatisierten Tests** des Compliance-Moduls verwendet.
-
-<figure><img src="../../../.gitbook/assets/image-494.png" alt="Dialog zur Auswahl eines automatischen Nachweissammlers, der für einen Test installiert wird"><figcaption></figcaption></figure>
-
-Zusätzlich zu den manuellen Tests lassen sich in Dastra **automatisierte Tests** mithilfe von **Konnektoren** konfigurieren.
-
-Ein automatisierter Test nutzt einen Dastra-Konnektor, um:
-
-* Elemente des Mandanten direkt abzufragen
-* automatisch Nachweise zu sammeln
-* die Compliance anhand festgelegter Kriterien zu überprüfen
+Zusätzlich zu den manuellen Tests lassen sich automatisierte Tests mit Dastra-Konnektoren einrichten, auch automatische Nachweissammler genannt. Ein automatisierter Test fragt direkt Elemente des Mandanten ab, sammelt Nachweise und überprüft die Compliance anhand festgelegter Kriterien. Er eignet sich für wiederkehrende oder strukturierte Kontrollen.
 
 ### Einen Konnektor für einen Test installieren
 
 1. Öffnen Sie einen manuellen Test und klicken Sie auf **Connector installieren**.
-2. Wählen Sie unter **Bitte wählen Sie einen automatischen Beweissammler zur Installation aus.** den Konnektor aus.
+2. Wählen Sie unter **Wählen Sie einen automatischen Nachweis-Sammler zur Installation aus** den Konnektor aus.
+
+<figure><img src="../../../.gitbook/assets/compliance-tests-3.png" alt="Fenster zur Auswahl eines automatischen Nachweissammlers, der für einen Test installiert wird"><figcaption></figcaption></figure>
+
 3. Legen Sie die **Häufigkeit der Tests** fest (in Tagen, Monaten oder Jahren) und konfigurieren Sie die Standardwerte des Konnektors.
 4. Klicken Sie auf **Bestätigen**. Die Sammlung der Nachweise beginnt sofort mit dieser Konfiguration.
 
@@ -133,80 +87,50 @@ Klicken Sie anschließend auf **Ausführen**, um die Sammlung bei Bedarf erneut 
 | **Sammeln Sie das Verzeichnis der Datenverarbeitung** | Die Verarbeitungstätigkeiten des Verzeichnisses. |
 | **HTTP-Anfrage** | Das Ergebnis einer Anfrage an eine beliebige API oder einen beliebigen Endpoint (siehe unten). |
 
-Beispiel: Ein automatisierter Test kann überprüfen, dass jedes KI-System über eine konforme und aktuelle Dokumentation verfügt, ganz ohne manuellen Eingriff.
+Ein automatisierter Test kann zum Beispiel überprüfen, dass jedes KI-System über eine aktuelle, konforme Dokumentation verfügt, ganz ohne manuellen Eingriff.
 
-## Einen benutzerdefinierten Konnektor hinzufügen
+## Der Konnektor HTTP-Anfrage
 
-Zusätzlich zu den Standardkonnektoren lassen sich in Dastra **benutzerdefinierte Konnektoren** erstellen, um die Sammlung von Nachweisen in den Compliance-Tests zu automatisieren.
+Dastra bietet keine Möglichkeit, weitere Konnektoren zu erstellen: Der Konnektor **HTTP-Anfrage** ist der generische. Er fragt jede bereitgestellte API und jeden Endpoint ab, zum Beispiel um ein Drittanbieter-Tool abzufragen, das Vorhandensein oder den Zustand einer Ressource zu überprüfen oder eine technische oder dokumentarische Kontrolle zu automatisieren.
 
-Ein benutzerdefinierter Konnektor ermöglicht es:
+<figure><img src="../../../.gitbook/assets/compliance-tests-4.png" alt="Konfigurationsfenster des Konnektors HTTP-Anfrage mit den Feldern URL und HTTP Method und den Tabs Auth, Header, URL-Parameter und Body"><figcaption><p>Die Konfiguration des Konnektors HTTP-Anfrage mit den Tabs Auth, Header, URL-Parameter und Body</p></figcaption></figure>
 
-* eine technische Abfrage auszuführen (zum Beispiel eine HTTP-Anfrage),
-* eine interne oder externe Quelle abzufragen,
-* sachliche Elemente automatisch zu erfassen,
-* Nachweise zu erzeugen, die in Audits verwendet werden können.
-
-Der Konnektor wird so zu einer **wiederkehrenden und nachvollziehbaren Nachweisquelle**.
-
-### HTTP-Anfrage
-
-Der Konnektor **HTTP-Anfrage** ermöglicht es, jede bereitgestellte API und jeden Endpoint abzufragen.
-
-Er eignet sich besonders dafür:
-
-* Drittanbieter-Tools abzufragen,
-* das Vorhandensein oder den Zustand einer Ressource zu überprüfen,
-* technische oder dokumentarische Kontrollen zu automatisieren.
-
-## Den HTTP-Konnektor konfigurieren
-
-<figure><img src="../../../.gitbook/assets/compliance-test-http-connector-form.png" alt="Fenster zum Erstellen des HTTP-Konnektors mit den Feldern URL, HTTP Method, Auth, Header, URL-Parameter und Body"><figcaption><p>Die Konfigurationsoberfläche des HTTP-Konnektors mit den Registerkarten Auth, Header, URL-Parameter und Body</p></figcaption></figure>
-
-Mit der Konfigurationsoberfläche des HTTP-Konnektors lässt sich eine Anfrage erstellen, ohne die JSON-Syntax zu kennen.
+Sie erstellen die Anfrage, ohne JSON zu schreiben:
 
 | Feld | Beschreibung |
 | --- | --- |
 | **URL** | Abzufragender Endpoint. Pflichtfeld, im Format `http://` oder `https://`. |
 | **HTTP Method** | `GET` oder `POST`. |
-| Registerkarte **Auth** | Wählen Sie die **Authentifizierung**: **Keine**, **API-Schlüssel**, **Autorisierungstoken (Bearer)** oder **Basis-Authentifizierung (Basic)**. Der passende Header wird automatisch zu jeder Anfrage hinzugefügt, ohne dass Sie JSON eingeben müssen. |
-| Registerkarte **Header** | Benutzerdefinierte Header als Schlüssel-Wert-Paare, die zusätzlich zur Authentifizierung gesendet werden. |
-| Registerkarte **URL-Parameter** | Abfrageparameter als Schlüssel-Wert-Paare, die an die URL angehängt werden. |
-| Registerkarte **Body** | **Anfrage-Body** im JSON-Format. |
+| Tab **Auth** | Wählen Sie die **Authentifizierung**: **Keine**, **API-Schlüssel**, **Autorisierungs-Token (Bearer)** oder **Basis-Authentifizierung (Basic)**. Der passende Header wird automatisch zu jeder Anfrage hinzugefügt. |
+| Tab **Header** | Benutzerdefinierte Header als Schlüssel-Wert-Paare, die zusätzlich zur Authentifizierung gesendet werden. |
+| Tab **URL-Parameter** | Abfrageparameter als Schlüssel-Wert-Paare, die an die URL angehängt werden. |
+| Tab **Body** | **Anfrage-Body** im JSON-Format. |
 
-Sensible Felder (API-Schlüssel, Token, Passwort) sind standardmäßig maskiert; über ein augenförmiges Symbol lassen sie sich vorübergehend anzeigen. Schreibgeschützte Vorschauen zeigen, was tatsächlich gesendet wird: **Header, die gesendet werden**, **URL, die aufgerufen wird** und **Anfrage-Body, der gesendet wird**, wobei sensible Werte maskiert bleiben.
+Sensible Felder (API-Schlüssel, Token, Passwort) sind standardmäßig maskiert; über ein augenförmiges Symbol lassen sie sich vorübergehend anzeigen. Schreibgeschützte Vorschauen zeigen, was gesendet wird: **Header, die gesendet werden**, **URL, die aufgerufen wird** und **Anfrage-Body, der gesendet wird**, wobei sensible Werte maskiert bleiben.
 
 ### Ergebnis der Anfrage
 
-Der Test gilt als bestanden, wenn der Endpoint mit dem HTTP-Code 200 antwortet. Jede Ausführung wird als Nachweis im Compliance-Projekt gespeichert, und der Test läuft gemäß der **Häufigkeit der Tests** erneut, die bei der Installation des Konnektors gewählt wurde. Die Erfolgskriterien lassen sich nicht konfigurieren.
-
-## Vorteile automatisierter Tests
-
-Automatisierte Tests ermöglichen es:
-
-* Nachweise **kontinuierlich zu sammeln**
-* den operativen Aufwand zu verringern
-* die Zuverlässigkeit der Kontrollen zu verbessern
-* Abweichungen schneller zu erkennen
-
-Sie eignen sich besonders für wiederkehrende oder strukturierte Kontrollen.
-
-***
+Der Test gilt als bestanden, wenn der Endpoint mit einem HTTP-Code der Familie 2xx antwortet. Eine Antwort von mehr als 10 MB wird abgelehnt, und die Anfrage wird nach 30 Sekunden unterbrochen. Jede Ausführung wird als Nachweis im Compliance-Projekt gespeichert, und der Test läuft gemäß der **Häufigkeit der Tests** erneut, die bei der Installation des Konnektors gewählt wurde. Die Erfolgskriterien lassen sich nicht konfigurieren.
 
 ## Nachweise aus dem Dateimanager anhängen
 
-Beim Hinzufügen eines Nachweises zu einem Test können Sie direkt eine Datei aus dem **Dateimanager** von Dastra auswählen, ohne sie erneut importieren zu müssen. Klicken Sie dazu im Fenster zum Hinzufügen eines Nachweises auf **Datei-Explorer**.
+{% columns %}
+{% column %}
+Um einem Test einen Nachweis hinzuzufügen, können Sie eine Datei auswählen, die bereits im Dateimanager von Dastra vorhanden ist, ohne sie erneut zu importieren. Klicken Sie dazu im Fenster zum Hinzufügen eines Nachweises auf **Datei-Explorer**.
+{% endcolumn %}
 
-<figure><img src="../../../.gitbook/assets/compliance-test-evidence-file-explorer.png" alt="Fenster zum Hinzufügen eines Nachweises mit der Schaltfläche Datei-Explorer"><figcaption><p>Mit der Schaltfläche **Datei-Explorer** lassen sich Nachweise auswählen, die bereits im Dateimanager von Dastra vorhanden sind</p></figcaption></figure>
-
-***
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-tests-5.png" alt="Fenster zum Hinzufügen eines Nachweises mit der Schaltfläche Datei-Explorer"><figcaption><p>Mit der Schaltfläche Datei-Explorer lassen sich Nachweise auswählen, die bereits im Dateimanager vorhanden sind</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 ## KI-Analyse der Nachweise
 
-Dastra kann die an einen Test angehängten Nachweise automatisch analysieren und angeben, ob sie dem entsprechen, was das Verfahren erwartet. Diese Funktion ist eine **Entscheidungshilfe für die Prüferin oder den Prüfer**: Sie ersetzt niemals das menschliche Urteil und akzeptiert oder lehnt Nachweise nicht in Ihrem Namen ab.
+Dastra kann die an einen Test angehängten Nachweise analysieren und angeben, ob sie dem entsprechen, was das Verfahren erwartet. Diese Analyse ist eine Entscheidungshilfe für die Auditoren: Sie ersetzt niemals ihr Urteil und akzeptiert oder lehnt Nachweise nicht in ihrem Namen ab.
 
-### Funktionsweise
+### Funktionsweise der Analyse
 
-Wird ein Nachweis zu einem Test hinzugefügt, vergleicht die KI den Inhalt des Nachweises mit der Bezeichnung und der Beschreibung des Testverfahrens. Das Ergebnis erscheint in der Spalte **KI-Bewertung** der Nachweistabelle als **farbiges Badge**:
+Wird ein Nachweis zu einem Test hinzugefügt, vergleicht die KI seinen Inhalt mit der Bezeichnung und der Beschreibung des Testverfahrens. Das Ergebnis erscheint in der Spalte **KI-Bewertung** der Nachweistabelle als farbiges Badge:
 
 | Bewertung | Bedeutung |
 | --- | --- |
@@ -217,9 +141,7 @@ Wird ein Nachweis zu einem Test hinzugefügt, vergleicht die KI den Inhalt des N
 
 Fahren Sie mit der Maus über das Badge, um das **Dokument** (Zusammenfassung des analysierten Dokuments), das **Vertrauen in die Analyse** (von 0 bis 100 %) und die **Details**, die die Bewertung begründen, anzuzeigen.
 
-### Unterstützte Nachweisarten
-
-Die Analyse passt sich der Art des vorgelegten Nachweises an:
+Die Analyse passt sich der Art des Nachweises an:
 
 | Art des Nachweises | Analysemethode |
 | --- | --- |
@@ -230,51 +152,45 @@ Die Kurzinfo der Spaltenüberschrift **KI-Bewertung** erinnert an diese Methode.
 
 ### Aktivierung und Einstellungen
 
-Die Funktion ist optional und standardmäßig deaktiviert. Um sie zu aktivieren, gehen Sie zu **Mandanteneinstellungen** > **Compliance** und schalten Sie die Option **Automatische KI-Analyse von Beweismitteln** ein.
+Die Funktion hängt vom KI-Abonnement für das Modul Compliance ab. In Mandanten, die seit Version 2.0.3 erstellt wurden, ist sie standardmäßig aktiviert. In einem älteren Mandanten bleibt sie deaktiviert, bis ein Administrator sie einschaltet: Öffnen Sie **Mandanteneinstellungen** > **Compliance** (die Seite **Compliance-Konfiguration**) und schalten Sie die Option **Automatische KI-Analyse von Nachweisen** ein.
 
 {% hint style="info" %}
-Solange die Funktion nicht aktiviert ist, werden **keine Nachweisdaten an das KI-Modell gesendet**.
+Solange die Option nicht eingeschaltet ist, werden keine Nachweisdaten an das KI-Modell gesendet.
 {% endhint %}
 
-Um die Analyse zu deaktivieren, klicken Sie in der Kurzinfo eines Ergebnisses auf **Ich möchte diese Funktion deaktivieren**: Der Link führt zu den Compliance-Einstellungen. Das verwendete KI-Modell lässt sich nach der Wahl Ihrer Organisation über die Einstellungen des KI-Assistenten konfigurieren (Modellfamilie oder benutzerdefinierter KI-Anbieter).
+Um die Analyse zu deaktivieren, klicken Sie in der Kurzinfo eines Ergebnisses auf **Ich möchte diese Funktion deaktivieren**: Der Link führt zu den Compliance-Einstellungen. Das verwendete KI-Modell wird nach der Wahl Ihrer Organisation in den Einstellungen des KI-Assistenten konfiguriert (Modellfamilie oder benutzerdefinierter KI-Anbieter).
 
-### Was die Analyse nicht leistet
+### Grenzen der Analyse
 
-* Sie **akzeptiert oder lehnt** Nachweise **nicht automatisch ab**: Die endgültige Entscheidung liegt immer bei der Prüferin oder dem Prüfer.
+* Sie akzeptiert oder lehnt Nachweise nicht automatisch ab: Die endgültige Entscheidung liegt bei den Auditoren.
 * Sie ändert den Status des Tests nicht.
 * Sie ist unverbindlich: Eine Bewertung **Unbekannt** oder **Wahrscheinlich richtig** signalisiert, dass eine Prüfung durch einen Menschen empfohlen wird.
 
-***
-
 ## Tests zusammenführen
 
-Wie bei den Kontrollen kann die Testbibliothek redundante Tests ansammeln, insbesondere nach dem Import mehrerer Frameworks. Mit der Funktion **Tests zusammenführen** lassen sich diese Duplikate zu einem einzigen Referenztest zusammenfassen.
+Nach dem Import mehrerer Frameworks kann die Bibliothek redundante Tests enthalten. Führen Sie sie zu einem einzigen Referenztest zusammen.
 
-### Funktionsweise der Zusammenführung
+1. Wählen Sie in der Testbibliothek 2 bis 29 Tests aus. Die Sammelaktion **Zusammenführen** erscheint nur, wenn weniger als 30 Zeilen ausgewählt sind. Sie können auch einen Test öffnen und **⋯** > **Zusammenführen** wählen.
+2. Klicken Sie auf **Zusammenführen**.
+3. Wählen Sie im **Tool zum Zusammenführen von Daten** die **Referenzversion**, also den Test, der erhalten bleibt.
+4. Markieren Sie in den Spalten **Auswahl behalten** die Felder, die übernommen werden. Bei einem Bibliothekstest übernimmt die Zusammenführung die verknüpften Kontrollen.
+5. Bestätigen Sie. Die anderen Tests werden gelöscht, und die Projekttests, die aus den gelöschten Tests stammen, werden dem beibehaltenen Test zugeordnet.
 
-Wählen Sie in der Testbibliothek die Tests aus, die zusammengeführt werden sollen, und klicken Sie dann auf **Zusammenführen**. Wählen Sie die **Reference version**, also den Test, der erhalten bleibt: Die Zuordnungen der anderen Tests (verknüpfte Kontrollen, Ausführungsergebnisse, Häufigkeit) werden auf ihn übertragen, anschließend werden die anderen Tests gelöscht. Haken Sie in der Vergleichstabelle in den Spalten **Keep selected fields** die Felder an, die übernommen werden sollen.
+Es funktioniert wie bei Kontrollen (siehe [Kontrollen](controls.md)).
 
 {% hint style="warning" %}
-Die Zusammenführung ist nicht umkehrbar. Prüfen Sie die Zuordnungen jedes Quelltests, bevor Sie bestätigen.
+Die Zusammenführung ist unumkehrbar. Prüfen Sie die Verknüpfungen jedes Quelltests, bevor Sie bestätigen.
 {% endhint %}
-
-### Typische Anwendungsfälle
-
-* **Deduplizierung**: Zwei Framework-Importe haben einen doppelten Test „Überprüfung der Datenschutzerklärung“ erzeugt: Die Zusammenführung fasst sie zusammen.
-* **Rationalisierung**: Mehrere sehr ähnliche manuelle Tests lassen sich zu einem einzigen, umfassenderen Test zusammenfassen.
-* **Aufräumen vor einem Audit**: Weniger verwaiste Tests verbessern die Lesbarkeit des Dashboards.
-
-***
 
 ## Einen Test mit einem Dokument verknüpfen
 
-Ein Compliance-Test lässt sich mit einem oder mehreren **Dokumenten aus dem Dateimanager von Dastra** verknüpfen (Verträge, Richtlinien, dokumentarische Nachweise, Auftragsverarbeitungsverträge). Mit dieser Verknüpfung finden Sie die Tests, die zu einem Dokument gehören, und umgekehrt.
+Ein Compliance-Test lässt sich mit einem oder mehreren Dokumenten aus dem Dateimanager von Dastra verknüpfen (Verträge, Richtlinien, dokumentarische Nachweise, Auftragsverarbeitungsverträge). Mit dieser Verknüpfung finden Sie die Tests, die zu einem Dokument gehören, und umgekehrt.
 
 ### Aus der Ansicht eines Dokuments
 
-Ist ein Test mit einem Dokument verknüpft, erscheint in der Bearbeitungsansicht des betreffenden Dokuments oder Vertrags ein Bereich **Tests**, der die Referenz, den Namen und den Status jedes zugehörigen Tests anzeigt.
+Ist ein Test mit einem Dokument verknüpft, erscheint in der Bearbeitungsansicht des Dokuments oder Vertrags ein Bereich **Tests**, der die Referenz, den Namen und den Status jedes verknüpften Tests anzeigt.
 
-<figure><img src="../../../.gitbook/assets/compliance-test-linked-document.png" alt="Ansicht eines Vertrags mit dem Bereich Tests, der die zugehörigen Compliance-Tests auflistet"><figcaption><p>Ein verknüpfter Test erscheint im Bereich Tests rechts neben dem Dokument (hier: G-T2 Lawful Basis Spot Check, Done / Pass)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-test-linked-document.png" alt="Ansicht eines Vertrags mit dem Bereich Tests, der die verknüpften Compliance-Tests auflistet"><figcaption><p>Ein verknüpfter Test erscheint im Bereich Tests rechts neben dem Dokument (hier: G-T2 Lawful Basis Spot Check, Done / Pass)</p></figcaption></figure>
 
 ### Aus dem Dateimanager
 
@@ -282,15 +198,4 @@ Im Dateimanager zeigt das Detailblatt eines Dokuments in der Seitenspalte alle D
 
 <figure><img src="../../../.gitbook/assets/file-manager-document-with-test.png" alt="Dokumentblatt im Dateimanager mit dem Abschnitt Tests in der Seitenspalte"><figcaption><p>Der Dateimanager zeigt die mit jedem Dokument verknüpften Tests in der Detailspalte an</p></figcaption></figure>
 
-Diese Nachverfolgbarkeit in beide Richtungen zeigt Ihnen in Audits, welche Tests auf welchem Dokument beruhen, und ermöglicht es, alle dokumentarischen Nachweise über den Dateimanager zu finden.
-
-***
-
-## Komplementarität der Ansätze
-
-Dastra ermöglicht die Kombination von:
-
-* **manuellen Tests** für Kontrollen, die Analyse oder menschliches Urteilsvermögen erfordern
-* **automatisierten Tests** für objektive und wiederkehrende Überprüfungen
-
-Diese Komplementarität schafft ein Gleichgewicht zwischen Gründlichkeit, Effizienz und Pragmatismus.
+Diese Verknüpfung in beide Richtungen zeigt Ihnen, welche Tests auf welchem Dokument beruhen, und ermöglicht es, dokumentarische Nachweise über den Dateimanager zu finden.

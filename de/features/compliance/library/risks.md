@@ -1,157 +1,80 @@
 ---
 description: >-
-  Die Risikobibliothek hilft, die Risiken zu identifizieren, zu qualifizieren
-  und zu verfolgen, die mit den Anforderungen und Kontrollen der
-  Compliance-Frameworks verbunden sind.
+  Identifizieren und bewerten Sie die Risiken der Bibliothek, verknüpfen Sie
+  Kontrollen und Bedrohungen mit ihnen und führen Sie Duplikate zusammen.
 ---
 
 # Risiken
 
-In Dastra stellt ein Risiko ein **befürchtetes Ereignis** dar, das negative Auswirkungen auf die Organisation haben kann, im Zusammenhang mit der Nutzung, Entwicklung oder dem Betrieb von Systemen (z. B. KI-Systemen).
+In Dastra ist ein Risiko ein befürchtetes Ereignis, das sich negativ auf die Organisation auswirken kann und mit der Nutzung, Entwicklung oder dem Betrieb von Systemen zusammenhängt, zum Beispiel KI-Systemen. Risiken messen die Exposition der Organisation und die tatsächliche Wirksamkeit der eingerichteten Kontrollen.
 
-Risiken sind ein **zentrales Steuerungselement**: Sie ermöglichen es, die Risikoexposition der Organisation zu messen und die tatsächliche Wirksamkeit der vorhandenen Kontrollen zu bewerten.
+Eine Kontrolle kann ein oder mehrere Risiken verringern. Kontrollen sind die Maßnahmen des Risikomanagements: Sie verringern seine Eintrittswahrscheinlichkeit, seine Auswirkung oder beides. Eine Bedrohung beschreibt eine mögliche Ursache des Risikos (siehe [Bedrohungen](threats.md)).
 
-***
+## Liste der Risiken
 
-## Risiken und Kontrollen: eine zentrale Beziehung
+**Compliance** > **Bibliothek** > **Risiken** gibt einen Gesamtüberblick über die identifizierten Risiken. Standardmäßig zeigt die Tabelle den Namen, die interne Referenz, die Tags, das Erstellungsdatum und die anfängliche Auswirkungs- und Wahrscheinlichkeitsstufe. Die Beschreibung lässt sich mit der Spaltenauswahl hinzufügen.
 
-**Risiken stehen nie für sich allein.**
+<figure><img src="../../../.gitbook/assets/compliance-risks-1.png" alt="Risikobibliothek mit der Liste der Risiken und den Filtern"><figcaption></figcaption></figure>
 
-In Dastra gilt:
+Die Filter sind **Tags**, **Anforderungen**, **Risiko bewertet**, **Nicht bewertete Risiken**, **Mit zugehörigen Kontrollen**, **Mit damit verbundenen Risiken** und **Framework**. Sie helfen Ihnen, wesentliche Risiken zu erkennen, ihre Abdeckung durch Kontrollen zu prüfen und die Maßnahmen zu priorisieren.
 
-* ein **Risiko wird von einer oder mehreren Kontrollen abgedeckt**
-* eine **Kontrolle trägt zur Verringerung eines oder mehrerer Risiken bei**
+* **Ein Risiko erstellen** legt ein Risiko an. Ihr Pfeil bietet **Importieren** (siehe [Daten importieren](../../general/import.md)) und **Exportieren**.
+* Wählen Sie Zeilen aus, um die Sammelaktionen anzuzeigen: **Felder bearbeiten**, **Exportieren**, **Zusammenführen** und **Löschen**.
 
-Die Kontrollen bilden daher die **Maßnahmen zur Risikominderung**.\
-Sie ermöglichen es, zu verringern:
+## Blatt des Risikos
 
-* die **Eintrittswahrscheinlichkeit** des Risikos,
-* und/oder seine **Auswirkung** auf die Organisation.
+Klicken Sie auf **Ein Risiko erstellen**, füllen Sie den Namen und die Referenz aus und bestätigen Sie dann: Das Blatt des Risikos öffnet sich. Klicken Sie auf eine Zeile der Liste, um das Blatt eines bestehenden Risikos zu öffnen.
 
-Diese Beziehung ermöglicht den Übergang von einem deklarativen Ansatz zu einem **operativen Risikomanagement**, das auf konkreten und überprüfbaren Maßnahmen beruht.
+Das Blatt zeigt links:
 
-***
+* den **Namen** (höchstens 240 Zeichen), die **Interne Referenz** und die **Tags**;
+* die **Zusammenfassung**, die das Risikoszenario beschreibt;
+* die Tabelle **Zugehörige Kontrollen (n)** mit der Schaltfläche **Kontrollen verknüpfen**;
+* die Tabelle **Zugehörige Bedrohungen (n)** mit den Schaltflächen **Bedrohungen zuordnen** und **Eine Bedrohung schaffen**.
 
-## Ansicht der Risikobibliothek
+Rechts enthält die Karte **Risikobewertung** das **Anfängliche Risiko**, das **Restrisiko** und das Risikoraster. Das Menü **⋯** oben im Blatt bietet **Zusammenführen** und **Löschen**.
 
-<figure><img src="../../../.gitbook/assets/image-497.png" alt="Risikobibliothek mit der Liste der Risiken"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-2.png" alt="Blatt eines Risikos mit den Tabellen der verknüpften Kontrollen und Bedrohungen und der Bewertungskarte"><figcaption></figcaption></figure>
 
-Die Risikobibliothek bietet einen Gesamtüberblick über die identifizierten Risiken, insbesondere mit:
+## Ein Risiko bewerten
 
-* ihrer Referenz und Beschreibung,
-* den zugehörigen Tags (Vertraulichkeit, Leistung, Robustheit usw.),
-* den anfänglichen Stufen für Auswirkung und Wahrscheinlichkeit,
-* Filtern, die die übergreifende Analyse erleichtern.
+Ein Risiko hat drei Stufen: Zwei werden eingetragen, die dritte wird in einem Projekt berechnet.
 
-Diese Ansicht ermöglicht es,
+| Stufe | Eingetragen oder berechnet | Was sie misst | Wo Sie sie sehen |
+| --- | --- | --- | --- |
+| **Anfängliches Risiko** | Eingetragen: eine Wahrscheinlichkeit und eine Auswirkung | Die Stufe, bevor Kontrollen eingerichtet werden | Die Karte **Risikobewertung** des Blatts |
+| **Restrisiko** | Eingetragen: eine Wahrscheinlichkeit und eine Auswirkung | Die Stufe, nachdem die verknüpften Kontrollen angewendet wurden | Die Karte **Risikobewertung** des Blatts |
+| **Aktuelles Risiko** | Berechnet, nur in einem Projekt | Die Stufe zu einem bestimmten Zeitpunkt, je nach tatsächlichem Stand der Abhilfemaßnahmen und Kontrollen. Es bewegt sich zwischen dem anfänglichen Risiko und dem Restrisiko. | Die Ansicht **Datenkartierung** des Tabs **Risiken** eines Projekts, das Panel **Risikodetails** und die Spalte **Aktuelles Risiko** der Risikotabelle im Blatt einer Projektkontrolle |
 
-* die wesentlichen Risiken zu identifizieren,
-* ihre Abdeckung durch Kontrollen zu überprüfen,
-* die Compliance-Maßnahmen zu priorisieren.
+Wahrscheinlichkeit und Auswirkung werden in einem Risikoraster eingetragen. Dieses Raster ist für alle Risiken gleich, sodass die Bewertungen vergleichbar bleiben. Der Vergleich von anfänglichem Risiko und Restrisiko ermöglicht es, die Wirksamkeit der Kontrollen zu messen und Entscheidungen über Abhilfemaßnahmen zu begründen. In einem Projekt darf das Restrisiko das anfängliche Risiko nicht übersteigen.
 
-***
+Das aktuelle Risiko bleibt gleich dem anfänglichen Risiko, bis das Restrisiko bewertet ist oder solange dem Risiko keine Kontrolle zugeordnet ist. Danach bewegt es sich auf das Restrisiko zu, wenn die Tests der verknüpften Kontrollen bestanden werden. Nur ein Risiko, dessen **Risikobewältigung** **Risikominderung** ist, kann Kontrollen erhalten, und seine Karte zeigt dann das aktuelle Risiko. Siehe [Projektimplementierung](../projects/implement.md).
 
-## Ein Risiko erstellen und beschreiben
-
-{% columns %}
-{% column %}
-<figure><img src="../../../.gitbook/assets/image-498.png" alt="Bearbeitungsfenster eines Risikos mit Name, Referenz, Beschreibung und Bewertung"><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-Beim Erstellen oder Bearbeiten eines Risikos geben Sie an:
-
-* **den Namen und die Referenz des Risikos**
-* eine **Beschreibung**, die das Risikoszenario qualifiziert
-* **Tags**, die die Kategorisierung erleichtern
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Risikobewertung
-
-Jedes Risiko wird in zwei erfassten Bewertungen beurteilt, dem Anfangsrisiko und dem Restrisiko, hinzu kommt eine berechnete Stufe, das aktuelle Risiko:
-
-### Anfangsrisiko
-
-Das **Anfangsrisiko** entspricht der Risikostufe **vor der Umsetzung der Kontrollen**.
-
-Es wird bewertet anhand von:
-
-* einer **Wahrscheinlichkeit**
-* einer **Auswirkung**
-
-Diese beiden Dimensionen werden in einer standardisierten **Risikomatrix** eingeordnet.
-
-***
-
-### Restrisiko
-
-Das **Restrisiko** entspricht der Risikostufe **nach Anwendung der zugehörigen Kontrollen**.
-
-Der Vergleich von Anfangsrisiko und Restrisiko ermöglicht es,
-
-* die Wirksamkeit der Kontrollen zu messen,
-* die Verringerung des Risikos zu veranschaulichen,
-* die Entscheidungen zu den Abhilfemaßnahmen zu begründen.
-
-Derzeit ist die **Risikomatrix fest vorgegeben** und für alle Risiken gleich, damit die Bewertung einheitlich und vergleichbar bleibt.
-
-***
-
-### Aktuelles Risiko
-
-In einem Projekt zeigt Dastra zusätzlich das **aktuelle Risiko**. Es stellt die Risikostufe zu einem bestimmten Zeitpunkt dar, auf Grundlage des tatsächlichen Fortschritts der Abhilfemaßnahmen und Kontrollen. Es entwickelt sich daher zwischen dem Anfangsrisiko und dem Restrisiko.
-
-Die drei Stufen sind nebeneinander in der Ansicht **Kartografie** des Tabs **Risiken** eines Projekts sichtbar (siehe [Projektimplementierung](../projects/implement.md)).
-
-***
-
-## Kontrollen zuordnen
+## Kontrollen verknüpfen
 
 {% columns %}
 {% column %}
-Ein Risiko muss einer oder mehreren **Kontrollen** zugeordnet werden, die die Maßnahmen darstellen, die zu seiner Minderung umgesetzt werden.
+Klicken Sie in der Tabelle **Zugehörige Kontrollen (n)** auf **Kontrollen verknüpfen**, suchen und wählen Sie die Kontrollen aus und bestätigen Sie dann. Um eine Kontrolle zu entfernen, klicken Sie auf das Papierkorb-Symbol ihrer Zeile (**Löschen**): Nur die Verknüpfung wird gelöscht.
 
-Die Zuordnung ermöglicht es,
-
-* die Hebel zur Verringerung des Risikos klar zu identifizieren,
-* die Auswirkung der Kontrollen auf das Restrisiko zu verfolgen,
-* die Nachvollziehbarkeit zwischen Compliance und Risikomanagement sicherzustellen.
+Die Verknüpfung zeigt die Hebel, die das Risiko verringern, und ermöglicht es, die Wirkung der Kontrollen auf das Restrisiko zu verfolgen. In einem Projekt können Kontrollen nur mit einem Risiko verknüpft werden, wenn seine **Risikobewältigung** **Risikominderung** ist.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-499.png" alt="Suche nach Kontrollen, die einem Risiko zugeordnet werden sollen"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-risks-3.png" alt="Suche nach Kontrollen, die mit einem Risiko verknüpft werden"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-***
+## Bedrohungen verknüpfen
 
-## Bedrohungen zuordnen
+Klicken Sie in der Tabelle **Zugehörige Bedrohungen (n)** auf **Bedrohungen zuordnen**, um bestehende Bedrohungen zu verknüpfen, oder auf **Eine Bedrohung schaffen**, um eine anzulegen. Eine Bedrohung beschreibt das Ereignis oder die Ursache, die das Risiko auslösen kann.
 
-Risiken können auch mit **Bedrohungen** verknüpft werden, die die **Ereignisse oder Ursachen** darstellen, die das Risiko auslösen können.
-
-Beispiel:
-
-* **Bedrohung**: fehlende Überwachung der KI-Protokolle
-* **Risiko**: Informationsabfluss über KI-Anfragen
-
-Diese Unterscheidung ermöglicht eine feinere und strukturiertere Analyse der Risikoszenarien.
-
-***
+Zum Beispiel kann die Bedrohung „fehlende Überwachung der KI-Protokolle“ das Risiko „Informationsabfluss über KI-Anfragen“ auslösen. Die Verknüpfung lässt sich auch im Blatt einer Bedrohung verwalten (siehe [Bedrohungen](threats.md)).
 
 ## Risiken zusammenführen
 
-Wie bei den Kontrollen und Tests kann die Risikobibliothek Duplikate enthalten. Wählen Sie mindestens zwei Risiken aus und klicken Sie dann in den Sammelaktionen auf **Zusammenführen** oder im Bearbeitungsfenster eines Risikos auf **Zusammenführen**. Der Assistent entspricht dem für Kontrollen: Wählen Sie die **Reference version** und die Felder, die übernommen werden sollen (siehe [Kontrollen](controls.md)). Die Zusammenführung ist unwiderruflich.
+Die Risikobibliothek kann Duplikate enthalten, wie die Bibliotheken der Kontrollen und Tests.
 
-***
+1. Wählen Sie 2 bis 29 Risiken aus und klicken Sie dann in den Sammelaktionen auf **Zusammenführen**. Die Aktion erscheint nur, wenn weniger als 30 Zeilen ausgewählt sind. Verwenden Sie im Blatt eines Risikos **⋯** > **Zusammenführen**.
+2. Wählen Sie im **Tool zum Zusammenführen von Daten** die **Referenzversion** und die Felder, die übernommen werden. Die Zusammenführung übernimmt die markierten Tags, Kontrollen und Bedrohungen.
 
-## Warum Risiken in die Bibliothek aufnehmen
-
-Die Zentralisierung der Risiken in der Bibliothek ermöglicht:
-
-* einen übergreifenden Blick auf die Risiken aller Frameworks
-* eine einheitlichere Bewertung
-* eine direkte Verbindung zwischen Risiken, Kontrollen und Anforderungen
-* eine wirksamere Steuerung von Compliance und Sicherheit
+Sie funktioniert wie bei Kontrollen (siehe [Kontrollen](controls.md)). Die Zusammenführung ist unumkehrbar.

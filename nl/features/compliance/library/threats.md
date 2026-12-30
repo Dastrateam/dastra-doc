@@ -1,110 +1,71 @@
 ---
 description: >-
-  De bedreigingenbibliotheek helpt bij het identificeren en documenteren van de
-  oorzaken of gebeurtenissen die een risico kunnen doen ontstaan.
+  Documenteer de bedreigingen die een risico kunnen veroorzaken, koppel ze aan
+  risico's en voeg de duplicaten van de bibliotheek samen.
 ---
 
 # Bedreigingen
 
-In Dastra is een bedreiging de aanleiding van een risico:\
-ze beschrijft hoe of waarom een risico zich kan voordoen.
+In Dastra is een bedreiging de oorzaak van een risico: ze beschrijft hoe of waarom een risico zich kan voordoen. Een bedreiging heeft geen numerieke beoordeling en is niet rechtstreeks aan controles gekoppeld.
 
-Bedreigingen verrijken de risicoanalyse zonder de beoordeling ervan complexer te maken.
+## Bedreigingen, risico's en controles
 
-***
+Het model van Dastra volgt een oorzakelijke keten: een bedreiging kan een risico veroorzaken, controles beperken het optreden of de gevolgen van het risico en tests verifiëren de doeltreffendheid van de controles.
 
-## Bedreigingen, risico's en controles: de oorzakelijke logica
+| Bedreiging | Risico | Controles | Tests |
+| --- | --- | --- | --- |
+| Geen toezicht op AI-logs | Informatielek via AI-verzoeken | Logging, toezicht, bewustmaking | Logcontroles, periodieke audits |
 
-Het Dastra-model steunt op een eenvoudige en leesbare keten:
+## Lijst van bedreigingen
 
-> Bedreiging > Risico > Controles > Tests
+**Conformiteit** > **Bibliotheek** > **Bedreigingen** centraliseert de geïdentificeerde bedreigingen. De tabel toont hun naam, hun referentie en hun aanmaakdatum; de kolom met de gekoppelde risico's kunt u toevoegen met de kolomkiezer. De filters zijn **Vereisten** en **Kader**. Door bestaande bedreigingen te hergebruiken, blijft de terminologie van risico tot risico consistent.
 
-* Een bedreiging beschrijft een situatie, een gedrag of een gebeurtenis.
-* Een risico beschrijft de mogelijke impact voor de organisatie.
-* Controles beperken het optreden of de gevolgen van het risico.
-* Tests controleren of de controles doeltreffend zijn.
+<figure><img src="../../../.gitbook/assets/compliance-threats-1.png" alt="Bedreigingsbibliotheek met de lijst van bedreigingen"><figcaption></figcaption></figure>
 
-Voorbeeld:
+* **Een bedreiging aanmaken** maakt een bedreiging aan. De pijl ernaast biedt **Importeren** (zie [Uw gegevens importeren](../../general/import.md)).
+* Selecteer rijen om de bulkacties weer te geven, waaronder **Velden bewerken...**, **Exporteren** en **Samenvoegen**.
 
-* Bedreiging: gebrek aan monitoring van AI-logs
-* Risico: informatielek via AI-vragen
-* Controles: logging, monitoring, bewustmakingstrainingen
-* Tests: controle van logs, periodieke audits
-
-***
-
-## Weergave van de bedreigingenbibliotheek
-
-<figure><img src="../../../.gitbook/assets/image-501.png" alt="Weergave van de bedreigingenbibliotheek met de lijst van bedreigingen"><figcaption></figcaption></figure>
-
-De bedreigingenbibliotheek centraliseert alle geïdentificeerde bedreigingen, met:
-
-* hun naam en referentie,
-* hun aanmaakdatum,
-* filters om het navigeren te vergemakkelijken.
-
-Met deze weergave kunt u:
-
-* bestaande bedreigingen hergebruiken,
-* een consistente terminologie waarborgen,
-* samenhangende risicoscenario's opbouwen.
-
-***
-
-## Een bedreiging aanmaken en beheren
+## Een bedreiging aanmaken en bewerken
 
 {% columns %}
 {% column %}
-Bij het aanmaken of bewerken van een bedreiging geeft de gebruiker op:
+Klik op **Een bedreiging aanmaken** en vul in:
 
-* de naam van de bedreiging,
-* een interne referentie,
-* een optionele beschrijving om de bedreiging in context te plaatsen.
+* de **Naam van de bedreiging** (maximaal 160 tekens);
+* de **Referentie** (verplicht, maximaal 50 tekens);
+* de **Beschrijving**, optioneel, die de bedreiging context geeft.
+
+Om een bedreiging te bewerken, klikt u op haar rij: het paneel opent, waar de naam het label **Naam** draagt.
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../../../.gitbook/assets/image-502.png" alt="Venster voor het bewerken van een bedreiging"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/compliance-threats-2.png" alt="Bedreigingspaneel met de knop Gerelateerde risico's, de naam, de referentie en de beschrijving"><figcaption></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
-De module is bewust beknopt gehouden:\
-bedreigingen hebben geen gekwantificeerde beoordeling en zijn niet rechtstreeks aan controles gekoppeld.
+## Bedreigingen aan risico's koppelen
 
-***
+De koppeling tussen een bedreiging en een risico is optioneel: een bedreiging kan bijdragen aan meerdere risico's en een risico kan meerdere bedreigingen hebben. U beheert ze vanuit de bedreiging of vanuit het risico (zie [Risico's](risks.md)).
 
-## Koppeling met risico's
+{% columns %}
+{% column %}
+1. Open het paneel van de bedreiging en klik op **Gerelateerde risico's (n)**. Een paneel toont de risico's die al zijn gekoppeld.
+2. Klik op **Risico's koppelen**, selecteer de risico's en bevestig.
+3. Om een koppeling te verwijderen, klikt u op het pictogram van de rij (tooltip **Ontkoppelen**) en bevestigt u. Alleen de koppeling wordt verwijderd.
 
-Een bedreiging is gekoppeld aan een of meer risico's.
+De knop **Gerelateerde risico's** bestaat in de bibliotheek, in het tabblad **Bedreigingen** van een kader en in het tabblad **Bedreigingen** van een project. In de leesmodus zijn de knop **Risico's koppelen** en het pictogram om te ontkoppelen verborgen.
+{% endcolumn %}
 
-Dankzij deze koppeling kunt u:
-
-* risicoscenario's nauwkeurig documenteren,
-* de oorzaken beter begrijpen,
-* de consistentie van de algehele analyse versterken.
-
-Dezelfde bedreiging kan bijdragen aan meerdere risico's, en omgekeerd.
-
-***
-
-## Waarom bedreigingen gebruiken
-
-Met bedreigingen hebt u:
-
-* een fijnere en realistischere analyse van risico's,
-* een betere traceerbaarheid van scenario's,
-* een duidelijkere communicatie met de betrokken partijen (CISO, FG, businessteams).
-
-Bedreigingen vullen de analyse aan zonder de operationele beheerslast te verzwaren.
-
-***
+{% column %}
+<figure><img src="../../../.gitbook/assets/compliance-threats-3.png" alt="Paneel Gerelateerde risico's van een bedreiging met de knop Risico's koppelen"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 ## Bedreigingen samenvoegen
 
-De bedreigingenbibliotheek voegt u net als de risicobibliotheek samen: selecteer ten minste twee bedreigingen en klik vervolgens op **Samenvoegen** in de bulkacties, of in het bewerkingsvenster van een bedreiging. Kies de **Reference version** en de velden die u wilt overnemen (zie [Controles](controls.md)). Het samenvoegen kan niet ongedaan worden gemaakt.
+De bedreigingsbibliotheek wordt op dezelfde manier samengevoegd als de risicobibliotheek. Samenvoegen bestaat alleen in de bibliotheek: het menu **⋯** van het paneel wordt in een project niet aangeboden.
 
-***
+1. Selecteer 2 tot 29 bedreigingen en klik vervolgens op **Samenvoegen** in de bulkacties. De actie verschijnt alleen als er minder dan 30 rijen zijn geselecteerd. Gebruik in het paneel van een bedreiging **⋯** > **Samenvoegen**.
+2. Kies in de **Samenvoegtool** de **Referentieversie** en de velden die moeten worden overgenomen.
 
-## Samenvatting
-
-Bedreigingen zijn een verduidelijkingsinstrument.\
-Ze helpen de oorsprong van risico's beter te begrijpen en dus de bestaande controles beter te rechtvaardigen.
+Het werkt op dezelfde manier als bij controles (zie [Controles](controls.md)). Het samenvoegen is onomkeerbaar. **⋯** > **Verwijderen** verwijdert de bedreiging.

@@ -88,6 +88,25 @@ This filter shows all in-progress, high-priority requests, and also all overdue 
 A group cannot contain another group, and a filter holds at most 10 conditions. Filters and custom views created before groups remain usable.
 {% endhint %}
 
+## Filter on the name of an organizational unit
+
+In the condition editor (**Add filter**), the **Organizational unit** field designates the unit itself: you pick it in the organization chart. To target at once all the units whose name shares a term (a brand, a subsidiary, a department), use the **Organizational unit / Name** field instead. It sits in the **Relationships** group of the field list.
+
+1. Click **Add filter**, then **Add a condition**.
+2. Choose the **Organizational unit / Name** field. The search of the field list finds it with a word of its label.
+3. Choose the operator: **Is equal to**, **Is different from**, **Contains**, **Does not contain**, **Is null** or **Is not empty**.
+4. Enter the text to look for. The condition does not apply while it is empty.
+
+The search ignores case and accents: "regie" finds the unit "Régie Sud". The text can be anywhere in the name, and only the name of the unit attached to the item is compared, not the names of its parent units.
+
+<figure><img src="../../.gitbook/assets/filters-org-unit-1.png" alt="Advanced filters editor with an Organizational unit / Name condition, Contains operator" width="658"><figcaption><p>A condition on the name of the organizational unit</p></figcaption></figure>
+
+The field is available in the advanced filters of the lists that offer the **Organizational unit** field: processing activities, AI systems, assets, stakeholders, contracts and contract line items, data breaches, data subject requests, tasks, risk assessments and questionnaire responses. It combines with the other conditions and with condition groups, and a custom view saves it with the other filters. It is used for filtering only: it does not appear in **Customize columns**.
+
+On the lists where the organizational unit is optional (assets, stakeholders, risk assessments), items without a unit are returned by none of the operators **Is equal to**, **Is different from**, **Contains** and **Does not contain**. To include them, add the condition **Organizational unit** **Is null** in a group connected by **Or**. For example, "**Organizational unit / Name** **Does not contain** AMAP" **Or** "**Organizational unit** **Is null**" returns the assets whose unit does not contain "AMAP", and the assets without a unit.
+
+The same condition is available in the public API: see [API use cases](../../api/use-cases.md).
+
 ## Known problems
 
 ### My data is no longer displayed

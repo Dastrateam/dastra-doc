@@ -45,7 +45,7 @@ Um einen Fragebogen hervorzuheben, klicken Sie auf sein Pinnnadel-Symbol. Angehe
 
 ## Auswirkung der Organisationseinheit auf die Antworten
 
-Die Besucher Ihres Trust Centers können alle Fragebögen beantworten, die ihnen zur Verfügung gestellt werden. Die Antworten werden im Modul Fragebögen gespeichert und der Organisationseinheit des Trust Centers zugeordnet (siehe [Startseite und allgemeine Konfiguration](home.md)).
+Die Besucher Ihres Trust Centers können alle Fragebögen beantworten, die ihnen zur Verfügung gestellt werden. Die Antworten werden im Modul Fragebögen gespeichert und der Organisationseinheit des Trust Centers zugeordnet (siehe [Startseite und allgemeine Konfiguration](home.md)). Wie bei einem Freigabelink gibt jeder Besucher die Organisation an, für die er antwortet, und die Antwort wird nach dieser Organisation benannt, gefolgt von seinem Namen (siehe [Was der Befragte sieht](../../questionnaires/schedule.md#was-der-befragte-sieht)).
 
 {% hint style="info" %}
 Damit ein Fragebogen in einem Trust Center verwendet werden kann, muss die Linkfreigabe aktiviert sein. Ist sie es nicht, wird sie beim Hinzufügen des Fragebogens automatisch aktiviert. Sie kann nicht mehr deaktiviert werden, solange sich der Fragebogen in einem Trust Center befindet.

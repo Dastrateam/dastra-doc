@@ -1,6 +1,6 @@
 # API use cases
 
-This page gives three Python examples for data subject requests: attach a file to a request, send the requester a message with that file, and list the new requests. The examples use the `requests` library and authenticate with the `X-API-Key` header (see [Authentication](authentication.md)).
+This page gives four Python examples for data subject requests: attach a file to a request, send the requester a message with that file, list the new requests and filter on the name of the organizational unit. The examples use the `requests` library and authenticate with the `X-API-Key` header (see [Authentication](authentication.md)).
 
 ```sh
 pip install requests
@@ -92,5 +92,33 @@ def list_new_requests():
 for request in list_new_requests():
     print(request["id"], request["title"])
 ```
+
+## 4. Filter on the name of the organizational unit
+
+The `filters` parameter of a list accepts a condition in JSON format. To find the requests whose organizational unit has a name that contains a text, filter on the `Area.Label` field:
+
+| Field | Values |
+| --- | --- |
+| `field` | `Area.Label` |
+| `operator` | `contains`, `doesNotContains`, `equal` or `notEqual` |
+| `value` | The text to compare, required: a condition without a value is ignored and the list is returned without this filter. |
+
+The comparison ignores case and accents, and applies only to the name of the unit attached to the request. The result is the same as in the advanced filters of the application (see [Advanced filters](../features/general/filters.md)).
+
+```python
+import json
+
+def list_requests_of_unit(name_part):
+    condition = {"field": "Area.Label", "operator": "contains", "value": name_part}
+    response = requests.get(
+        f"{API_URL}/v1/ws/{WORKSPACE_ID}/DataSubjectRequests",
+        headers=HEADERS,
+        params={"filters": json.dumps(condition), "size": 50},
+    )
+    response.raise_for_status()
+    return response.json()["items"]
+```
+
+The same condition works on the other API lists that expose the organizational unit, for example `/v1/ws/{workspaceId}/DataProcessings` or `/v1/ws/{workspaceId}/Assets`.
 
 The full list of endpoints and parameters is in the [API reference](https://api.dastra.eu/swagger/index.html).
